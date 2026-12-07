@@ -11,6 +11,12 @@ on:
       - 'package.json'
       - '.github/workflows/deploy.yml'
   workflow_dispatch:
+  # Fallback in case a push does not trigger a run: rebuild every morning.
+  # Cron is UTC: 05:15 + 06:00 = 06:15 + 07:00 Prague winter time,
+  # 04:15 + 05:00 = 06:15 + 07:00 Prague summer time. Extra runs are harmless.
+  schedule:
+    - cron: '15 4,5 * * *'
+    - cron: '0 5,6 * * *'
 
 # Nothing by default; each job asks only for what it needs.
 permissions: {}
