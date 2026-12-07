@@ -169,9 +169,9 @@ export function renderEditionPage({ edition, base, ctx }) {
     lead: 'Dobré ráno. Přehled toho, co hýbe světem, každý den v 6:00. Podklady připravuje Grok, ke každé zprávě vede odkaz na zdroj.',
   })}
   ${notice}
-  <nav id="temata" class="tabs" aria-label="Filtr témat" data-filter>${tabs}</nav>
   ${meta}
   ${brief}
+  <nav id="temata" class="tabs" aria-label="Filtr témat" data-filter>${tabs}</nav>
   ${sections}
   <section class="strip" aria-labelledby="archiv-h">
     <h2 id="archiv-h" class="strip-title">Archiv vydání</h2>
