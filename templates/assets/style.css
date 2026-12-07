@@ -71,8 +71,9 @@ h1, h2, h3 {
 .site-brand, .site-nav a { display: inline-flex; align-items: center; min-height: 44px; }
 .site-brand { gap: 10px; font: 750 21px/1 var(--fd); letter-spacing: -.035em; }
 .site-brand .tld { color: var(--ada); }
-.site-mark { flex: none; fill: var(--ada); }
-.site-mark .hole { fill: var(--bg); }
+.site-mark { flex: none; }
+.site-mark .sun { fill: var(--fg); }
+.site-mark .arc { fill: #f39c1f; }
 .site-nav {
   margin-left: auto;
   display: flex;

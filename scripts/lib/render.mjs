@@ -37,7 +37,7 @@ const entry = (title, summary) => `<strong>${esc(/[.!?…]$/.test(title) ? title
 
 const ARROW = '<span class="obs-arrow" aria-hidden="true"></span>';
 const MARK =
-  '<svg class="site-mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false"><path d="M16 1.5 30.5 16 16 30.5 1.5 16Z"/><path class="hole" d="M16 10.5 21.5 16 16 21.5 10.5 16Z"/></svg>';
+  '<svg class="site-mark" viewBox="300 420 810 580" width="42" height="30" aria-hidden="true" focusable="false"><g class="sun"><path d="M330 774 526 842 511 879 312 859ZM388 591 580 778 552 805 350 676ZM487 552 564 516 647 744 617 756ZM651 428 754 459 721 736 688 736ZM845 516 921 552 792 756 762 744ZM1020 591 1058 676 857 805 829 778ZM1078 774 1097 859 898 879 882 842ZM524 970V936A180.5 180.5 0 0 1 885 936V970Z"/></g><path class="arc" d="M418 990Q705 700 990 990Q705 820 418 990Z"/></svg>';
 
 /** Page shell shared by all pages. `base` is the relative prefix to the site root ("" or "../"). */
 function layout({ base, title, description, canonical, active, ctx, body, absoluteAssets = false }) {
