@@ -73,7 +73,7 @@
         "title": { "type": "string", "minLength": 1, "maxLength": 300 },
         "summary": { "description": "2–3 věty: co se stalo, proč je to důležité, co sledovat.", "type": "string", "maxLength": 1500 },
         "sources": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/source" } },
-        "image": { "description": "URL obrázku. Když chybí, zkusí se og:image prvního zdroje, jinak placeholder tématu.", "$ref": "#/$defs/url" }
+        "image": { "description": "Nepovinné a ignorované (web je textový, obrázky nezobrazuje); pole zůstává kvůli kompatibilitě s Grokbotem.", "$ref": "#/$defs/url" }
       }
     },
     "item": {
@@ -84,7 +84,7 @@
         "summary": { "type": "string", "maxLength": 1500 },
         "source": { "$ref": "#/$defs/source" },
         "published_at": { "description": "ISO 8601 včetně zóny. Volitelné; zobrazí se v Europe/Prague.", "type": "string", "format": "date-time" },
-        "image": { "description": "URL obrázku. Když chybí, zkusí se og:image ze source.url, jinak placeholder tématu.", "$ref": "#/$defs/url" }
+        "image": { "description": "Nepovinné a ignorované (web je textový, obrázky nezobrazuje); pole zůstává kvůli kompatibilitě s Grokbotem.", "$ref": "#/$defs/url" }
       }
     }
   }

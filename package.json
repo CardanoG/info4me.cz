@@ -6,7 +6,6 @@
   "scripts": {
     "validate": "node scripts/validate.mjs",
     "build": "node scripts/build.mjs",
-    "build:offline": "node scripts/build.mjs --no-fetch",
     "serve": "node scripts/serve.mjs"
   }
 }

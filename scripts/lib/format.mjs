@@ -26,6 +26,12 @@ export function longDate(str) {
   return `${WEEKDAYS[p.weekday]} ${p.d}. ${MONTHS_GEN[p.m - 1]} ${p.y}`;
 }
 
+/** "pondělí 7. prosince" (lowercase weekday, no year) */
+export function dayMonthLong(str) {
+  const p = parseDate(str);
+  return `${WEEKDAYS[p.weekday].toLowerCase()} ${p.d}. ${MONTHS_GEN[p.m - 1]}`;
+}
+
 /** "7. 12." */
 export function shortDate(str) {
   const p = parseDate(str);
@@ -36,6 +42,11 @@ export function shortDate(str) {
 export function monthLabel(str) {
   const p = parseDate(str);
   return `${MONTHS_NOM[p.m - 1]} ${p.y}`;
+}
+
+/** "Pondělí", ... */
+export function weekdayLong(str) {
+  return WEEKDAYS[parseDate(str).weekday];
 }
 
 /** "Po", "Út", ... */

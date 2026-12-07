@@ -19,12 +19,14 @@ Osobní agregátor zpráv. Každé ráno v 6:00 dodá Grok souhrn zpráv ke stan
 
 ## Stav
 
-- [x] Návrh designu (tmavý styl, obrázkové karty, filtr témat, archiv)
-- [x] Generátor webu: validace vydání, archiv, og:image, deploy workflow (data nahrává Grokbot sám – viz `docs/GROK_ROUTINE.md`)
+- [x] Vzhled ve stylu 45b.cz (tmavá „noční observatoř“, textový briefing, segmentový přepínač témat, archiv); původní návrh v `design/` je jen historický podklad
+- [x] Generátor webu: validace vydání, archiv, deploy workflow (data nahrává Grokbot sám – viz `docs/GROK_ROUTINE.md`)
 - [ ] Zapnout GitHub Pages (Source = GitHub Actions) a nasměrovat doménu info4me.cz
 
 ## Vývoj a nasazení
 
 - Vstup: `data/editions/YYYY-MM-DD.json` (kontrakt viz `schema/edition.schema.json`), témata v `config/topics.json`.
-- Validace: `node scripts/validate.mjs` · Build: `node scripts/build.mjs` (`--no-fetch` = bez stahování og:image) · Náhled: `node scripts/serve.mjs` → http://localhost:8080/
+- Validace: `node scripts/validate.mjs` · Build: `node scripts/build.mjs` (`--validate` = jen validace) · Náhled: `node scripts/serve.mjs [port]` → http://localhost:8080/ (nejdřív spusť build)
+- Web je čistě textový, bez obrázků a bez síťových kroků při buildu; pole `image` v datech se ignoruje. Žádné npm závislosti, Node 20.
+- Vzhled: `templates/assets/style.css` (paleta a typografie v `:root`; písma Inter Tight, Manrope a IBM Plex Mono z Google Fonts), HTML šablony v `scripts/lib/render.mjs`, filtr témat (volitelné vylepšení, bez JS fungují záložky jako kotvy) v `templates/assets/filter.js`.
 - Výstup jde do `dist/`; po pushi na `main` ho nasadí `.github/workflows/deploy.yml` na GitHub Pages (v nastavení repozitáře musí být Pages source = „GitHub Actions“).

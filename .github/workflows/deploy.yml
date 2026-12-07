@@ -32,14 +32,6 @@ jobs:
         with:
           node-version: 20
 
-      # og:image lookups are cached between runs (data/.og-cache.json is git-ignored)
-      - name: Restore og:image cache
-        uses: actions/cache@v6
-        with:
-          path: data/.og-cache.json
-          key: og-cache-${{ github.run_id }}
-          restore-keys: og-cache-
-
       - name: Validate editions
         run: node scripts/validate.mjs
 

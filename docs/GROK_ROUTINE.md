@@ -46,7 +46,7 @@ Seznam přesně odpovídá `config/topics.json`. Pořadí na webu určuje tento 
 |------|---------|-------|
 | `date` | ano | Datum vydání `YYYY-MM-DD`, shodné s názvem souboru. |
 | `generated_at` | ne | Čas vygenerování, ISO 8601 včetně zóny (např. `2026-12-08T06:01:00+01:00`). |
-| `headline` | ne (doporučeno) | Zpráva dne (velká karta). Objekt: `topic`, `title`, `summary`, `sources` (pole, min. 1 objekt `{name, url}`), volitelně `image`. |
+| `headline` | ne (doporučeno) | Zpráva dne (zvýrazněný první bod v „Klíčových bodech dne“). Objekt: `topic`, `title`, `summary`, `sources` (pole, min. 1 objekt `{name, url}`), volitelně `image` (ignoruje se). |
 | `brief` | ne | Pole objektů `{topic, text}`, jedna věta za téma. |
 | `topics` | ne (v praxi nutné) | Pole bloků `{id, items}`. Každá položka v `items` je zpráva (viz 3.2). |
 
@@ -59,7 +59,7 @@ Seznam přesně odpovídá `config/topics.json`. Pořadí na webu určuje tento 
 | `source` | ano | Objekt `{name, url}`. `url` musí být `http://` nebo `https://` a bez přihlašovacích údajů v URL. |
 | `source.name` | ne | Název zdroje, např. `Reuters`. Když chybí, doplní se doména z URL. |
 | `published_at` | ne | ISO 8601 se zónou (`+01:00` nebo `Z`). Bez zóny se ignoruje. |
-| `image` | ne | URL obrázku (`http`/`https`). Když chybí nebo je neplatné, použije se náhradní obrázek tématu. |
+| `image` | ne | Ignoruje se: web je čistě textový a obrázky nezobrazuje. Pole můžeš posílat (kompatibilita), ale nemusíš. |
 
 ### 3.3 Co způsobí selhání buildu
 

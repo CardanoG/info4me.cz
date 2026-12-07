@@ -1,21 +1,18 @@
 #!/usr/bin/env node
 // Static site generator: data/editions/*.json + config/topics.json -> dist/
-// Usage: node scripts/build.mjs [--no-fetch] [--validate]
-//   --no-fetch  do not download og:image (cache only, offline build)
+// Usage: node scripts/build.mjs [--validate]
 //   --validate  only validate, do not build
 
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, loadAllEditions, report } from './lib/editions.mjs';
 import { todayPrague } from './lib/format.mjs';
-import { resolveImages } from './lib/images.mjs';
-import { placeholderSvg } from './lib/placeholders.mjs';
 import { renderEditionPage, renderArchivePage, render404 } from './lib/render.mjs';
 
 const args = new Set(process.argv.slice(2));
-const unknown = [...args].filter((a) => !['--no-fetch', '--validate'].includes(a));
+const unknown = [...args].filter((a) => !['--validate'].includes(a));
 if (unknown.length) {
-  console.error(`Neznámý argument: ${unknown.join(' ')}\nPoužití: node scripts/build.mjs [--no-fetch] [--validate]`);
+  console.error(`Neznámý argument: ${unknown.join(' ')}\nPoužití: node scripts/build.mjs [--validate]`);
   process.exit(2);
 }
 
@@ -42,18 +39,14 @@ if (!report(results)) {
 }
 if (args.has('--validate')) process.exit(0);
 
-const stats = await resolveImages(editions, { fetchEnabled: !args.has('--no-fetch') });
-console.log(`Obrázky: ${stats.assigned} z cache/stažení přiřazeno, staženo ${stats.fetched} stránek (nalezeno ${stats.found}).`);
-
 const today = todayPrague();
 const dates = editions.map((e) => e.date);
 const ctx = { today, latestDate: dates[0], dates, topics };
 
 fs.rmSync(DIST, { recursive: true, force: true });
 
-// static assets (css, js, favicon) + generated per-topic placeholders
+// static assets (css, js, favicon)
 fs.cpSync(path.join(ROOT, 'templates', 'assets'), path.join(DIST, 'assets'), { recursive: true });
-for (const t of topics) write(`assets/ph/${t.id}.svg`, placeholderSvg(t.id));
 
 write('index.html', renderEditionPage({ edition: editions[0], base: '', ctx }));
 for (const ed of editions) write(`${ed.date}/index.html`, renderEditionPage({ edition: ed, base: '../', ctx }));

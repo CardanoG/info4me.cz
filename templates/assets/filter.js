@@ -1,5 +1,5 @@
 /* Progressive enhancement only: the page is fully usable without this file.
-   1) topic filter: pills are plain anchors (jump to section); here they become a filter.
+   1) topic filter: tabs are plain anchors (jump to section); here they become a filter.
    2) freshness: static HTML is rendered at build time; after midnight the "today" wording
       would be wrong, so elements with data-fresh-date are toggled against today's date in Prague. */
 (function () {
@@ -7,21 +7,21 @@
 
   var bar = document.querySelector('[data-filter]');
   if (bar) {
-    var pills = Array.prototype.slice.call(bar.querySelectorAll('a[data-topic]'));
+    var tabs = Array.prototype.slice.call(bar.querySelectorAll('a[data-topic]'));
     var sections = Array.prototype.slice.call(document.querySelectorAll('section[data-topic]'));
 
     var apply = function (id) {
       var known = id === 'all' || sections.some(function (s) { return s.getAttribute('data-topic') === id; });
       if (!known) id = 'all';
       sections.forEach(function (s) { s.hidden = id !== 'all' && s.getAttribute('data-topic') !== id; });
-      pills.forEach(function (p) {
+      tabs.forEach(function (p) {
         var on = p.getAttribute('data-topic') === id;
-        p.classList.toggle('pill-on', on);
+        p.classList.toggle('tab-on', on);
         p.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
     };
 
-    pills.forEach(function (p) {
+    tabs.forEach(function (p) {
       p.setAttribute('role', 'button');
       p.addEventListener('click', function (e) {
         e.preventDefault();
