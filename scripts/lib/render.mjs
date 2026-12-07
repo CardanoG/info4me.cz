@@ -37,7 +37,7 @@ const entry = (title, summary) => `<strong>${esc(/[.!?…]$/.test(title) ? title
 
 const ARROW = '<span class="obs-arrow" aria-hidden="true"></span>';
 const MARK =
-  '<svg class="site-mark" viewBox="300 420 810 580" width="42" height="30" aria-hidden="true" focusable="false"><g class="sun"><path d="M330 774 526 842 511 879 312 859ZM388 591 580 778 552 805 350 676ZM487 552 564 516 647 744 617 756ZM651 428 754 459 721 736 688 736ZM845 516 921 552 792 756 762 744ZM1020 591 1058 676 857 805 829 778ZM1078 774 1097 859 898 879 882 842ZM524 970V936A180.5 180.5 0 0 1 885 936V970Z"/></g><path class="arc" d="M418 990Q705 700 990 990Q705 820 418 990Z"/></svg>';
+  '<svg class="site-mark" viewBox="285 385 838 632" width="40" height="30" aria-hidden="true" focusable="false"><g class="sun"><path d="M704 390 737 655 672 655ZM613 563 661 655 628 664ZM794 563 780 664 746 655ZM445 485 619 669 566 703ZM962 485 843 703 789 669ZM468 661 557 712 535 738ZM940 661 873 738 851 712ZM292 690 527 746 500 805ZM1115 690 908 805 881 746ZM399 826 497 817 491 851ZM1009 826 917 851 911 817ZM508 898V864A196 196 0 0 1 900 864V898Z"/></g><path class="arc" d="M416 850Q705 1175 993 850Q705 1130 416 850Z"/></svg>';
 
 /** Page shell shared by all pages. `base` is the relative prefix to the site root ("" or "../"). */
 function layout({ base, title, description, canonical, active, ctx, body, absoluteAssets = false }) {

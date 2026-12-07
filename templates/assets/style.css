@@ -73,7 +73,7 @@ h1, h2, h3 {
 .site-brand .tld { color: var(--ada); }
 .site-mark { flex: none; }
 .site-mark .sun { fill: var(--fg); }
-.site-mark .arc { fill: #f39c1f; }
+.site-mark .arc { fill: #f68b2c; }
 .site-nav {
   margin-left: auto;
   display: flex;
