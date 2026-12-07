@@ -40,7 +40,7 @@ function layout({ base, title, description, canonical, active, ctx, body, absolu
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<meta name="theme-color" content="#101121">
+<meta name="theme-color" content="#0b1424">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="info4me.cz">

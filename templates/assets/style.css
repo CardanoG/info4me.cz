@@ -1,18 +1,18 @@
-/* info4me.cz – dark editorial theme ("noční observatoř" palette, same visual language as 45b.cz). */
+/* info4me.cz – dark editorial theme (navy + gold palette, same layout language as 45b.cz). */
 :root {
   color-scheme: dark;
-  --bg: #101121;
-  --fg: #f7f6ff;
-  --muted: #b9b9d3;
-  --panel: #1c1930;
-  --panel2: #241e40;
-  --line: #333552;
-  --line-strong: #524873;
+  --bg: #0b1424;
+  --fg: #f4f1e8;
+  --muted: #a9b4c6;
+  --panel: #12203a;
+  --panel2: #18294a;
+  --line: #24365a;
+  --line-strong: #3a5180;
   --radius: 6px;
-  --ada: #c9b7ff;
-  --night: #b6c6ff;
-  --signal: #f6d590;
-  --accent-ink: #1b1432;
+  --ada: #e2b857;
+  --night: #9db8e8;
+  --signal: #e8a15a;
+  --accent-ink: #1a1404;
   --fd: 'Inter Tight', 'Segoe UI', system-ui, sans-serif;
   --fb: 'Manrope', 'Segoe UI', system-ui, sans-serif;
   --fm: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
@@ -112,9 +112,9 @@ h1, h2, h3 {
 .page-intro::before, .page-intro::after { content: ''; position: absolute; z-index: -1; pointer-events: none; }
 .page-intro::before {
   inset: 0 0 0 22%;
-  background: linear-gradient(#b09df71f 1px, transparent 1px),
-              linear-gradient(90deg, #b09df71f 1px, transparent 1px),
-              radial-gradient(ellipse at 76% 44%, #2c2352, transparent 69%);
+  background: linear-gradient(#e2b8571a 1px, transparent 1px),
+              linear-gradient(90deg, #e2b8571a 1px, transparent 1px),
+              radial-gradient(ellipse at 76% 44%, #15284a, transparent 69%);
   background-size: 25px 25px, 25px 25px, auto;
   mask-image: linear-gradient(90deg, transparent, #000 56%, #000);
 }
@@ -124,7 +124,7 @@ h1, h2, h3 {
   width: 395px;
   height: 270px;
   transform: rotate(-26deg);
-  background: repeating-radial-gradient(ellipse at center, transparent 0 16px, #b09df72b 17px 18px);
+  background: repeating-radial-gradient(ellipse at center, transparent 0 16px, #e2b85726 17px 18px);
   mask-image: radial-gradient(ellipse, #000, transparent 70%);
 }
 .page-intro > .stack { gap: 12px; }
