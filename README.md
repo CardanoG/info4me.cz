@@ -20,5 +20,11 @@ Osobní agregátor zpráv. Každé ráno v 6:00 dodá Grok souhrn zpráv ke stan
 ## Stav
 
 - [x] Návrh designu (tmavý styl, obrázkové karty, filtr témat, archiv)
-- [ ] Backend: ranní import z Grok API (6:00), validace, archiv vydání
-- [ ] Statický web a nasazení
+- [x] Generátor webu: validace vydání, archiv, og:image, deploy workflow (data nahrává Grokbot sám – viz `docs/GROK_ROUTINE.md`)
+- [ ] Zapnout GitHub Pages (Source = GitHub Actions) a nasměrovat doménu info4me.cz
+
+## Vývoj a nasazení
+
+- Vstup: `data/editions/YYYY-MM-DD.json` (kontrakt viz `schema/edition.schema.json`), témata v `config/topics.json`.
+- Validace: `node scripts/validate.mjs` · Build: `node scripts/build.mjs` (`--no-fetch` = bez stahování og:image) · Náhled: `node scripts/serve.mjs` → http://localhost:8080/
+- Výstup jde do `dist/`; po pushi na `main` ho nasadí `.github/workflows/deploy.yml` na GitHub Pages (v nastavení repozitáře musí být Pages source = „GitHub Actions“).

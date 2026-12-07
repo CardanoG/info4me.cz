@@ -1,0 +1,61 @@
+name: Deploy info4me.cz
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'scripts/**'
+      - 'templates/**'
+      - 'config/**'
+      - 'package.json'
+      - '.github/workflows/deploy.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; a newer run waits instead of cancelling a running deploy.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 20
+
+      # og:image lookups are cached between runs (data/.og-cache.json is git-ignored)
+      - name: Restore og:image cache
+        uses: actions/cache@v6
+        with:
+          path: data/.og-cache.json
+          key: og-cache-${{ github.run_id }}
+          restore-keys: og-cache-
+
+      - name: Validate editions
+        run: node scripts/validate.mjs
+
+      - name: Build site
+        run: node scripts/build.mjs
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

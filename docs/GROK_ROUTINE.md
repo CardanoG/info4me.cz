@@ -1,0 +1,207 @@
+# Grok rutina: ranní vydání info4me.cz
+
+Tento návod je určen externímu botu **Grokbot**. Každé ráno připraví ranní vydání zpráv a sám ho commitne do repozitáře `CardanoG/info4me.cz` na větev `main`.
+
+Zdroje pravdy: `schema/edition.schema.json`, `config/topics.json`, `scripts/lib/editions.mjs` (validace) a `scripts/validate.mjs`. Pokud se tyto soubory změní, platí jejich znění.
+
+---
+
+## 1. Kam a jak zapsat vydání
+
+- **Spuštění:** každý den v 06:00, časové pásmo `Europe/Prague`.
+- **Datum vydání:** dnešní datum v Praze, formát `YYYY-MM-DD`.
+- **Cesta souboru:** `data/editions/YYYY-MM-DD.json`. Jeden soubor na den, kódování UTF-8.
+- **Obsah pole `date`:** musí být shodný s názvem souboru (např. soubor `2026-12-08.json` musí mít `"date": "2026-12-08"`).
+- **Existující soubor:** pokud soubor pro dnešek už existuje, přepiš ho.
+- **Rozsah změn:** zapisuj jen soubor pro dnešní den. Žádný jiný soubor v repozitáři neměň.
+- **Kontrola před commitem (pokud to tvé prostředí umožňuje):** spusť `node scripts/validate.mjs` v kořeni repozitáře. Pokud skončí s kódem 1 (chyba), necommituj. Oprav soubor a validuj znovu.
+- **Commit message:** `edition: YYYY-MM-DD` (např. `edition: 2026-12-08`).
+- **Větev:** push jde přímo na `main`.
+
+**Upozornění k autentizaci:** push musí jít přes osobní přístupový token (PAT, typ fine-grained, pouze pro tento repozitář, oprávnění `Contents: read and write`) nebo přes deploy key. **Nepoužívej `GITHUB_TOKEN` jiného workflow.** Commit provedený tímto tokenem nespustí navazující nasazení.
+
+---
+
+## 2. Témata
+
+Seznam přesně odpovídá `config/topics.json`. Pořadí na webu určuje tento soubor, ne pořadí v JSONu vydání. Používej jen tato `id`. Neznámé `id` se na webu přeskočí s varováním.
+
+| id | Název | Popis |
+|----|-------|-------|
+| `macro` | TradFi a makro | Akcie, dluhopisy, měnová politika, centrální banky |
+| `reg` | Regulace EU a USA | Ekonomická a finanční regulace |
+| `aicorp` | AI korporace | OpenAI, Anthropic, Google, Nvidia a další |
+| `aiprax` | AI v praxi a novinky | Nasazení, nástroje, vývoj oboru |
+| `ua` | Válka na Ukrajině | Fronta, diplomacie, pomoc |
+| `world` | Světová ekonomika | Růst, obchod, regiony |
+| `sci` | Věda a výzkum | Objevy, studie, vesmír, medicína |
+
+---
+
+## 3. Datový formát
+
+### 3.1 Struktura souboru
+
+| Pole | Povinné | Popis |
+|------|---------|-------|
+| `date` | ano | Datum vydání `YYYY-MM-DD`, shodné s názvem souboru. |
+| `generated_at` | ne | Čas vygenerování, ISO 8601 včetně zóny (např. `2026-12-08T06:01:00+01:00`). |
+| `headline` | ne (doporučeno) | Zpráva dne (velká karta). Objekt: `topic`, `title`, `summary`, `sources` (pole, min. 1 objekt `{name, url}`), volitelně `image`. |
+| `brief` | ne | Pole objektů `{topic, text}`, jedna věta za téma. |
+| `topics` | ne (v praxi nutné) | Pole bloků `{id, items}`. Každá položka v `items` je zpráva (viz 3.2). |
+
+### 3.2 Položka zprávy (`topics[].items[]`)
+
+| Pole | Povinné | Popis |
+|------|---------|-------|
+| `title` | ano | Titulek česky, max. 300 znaků. |
+| `summary` | ano (schéma) | Shrnutí česky, max. 1500 znaků. |
+| `source` | ano | Objekt `{name, url}`. `url` musí být `http://` nebo `https://` a bez přihlašovacích údajů v URL. |
+| `source.name` | ne | Název zdroje, např. `Reuters`. Když chybí, doplní se doména z URL. |
+| `published_at` | ne | ISO 8601 se zónou (`+01:00` nebo `Z`). Bez zóny se ignoruje. |
+| `image` | ne | URL obrázku (`http`/`https`). Když chybí nebo je neplatné, použije se náhradní obrázek tématu. |
+
+### 3.3 Co způsobí selhání buildu
+
+Vydání je **neplatné** a build/validace skončí chybou (kód 1) jen v těchto případech:
+
+- JSON nejde parsovat;
+- chybí pole `date`, nebo není platné datum `YYYY-MM-DD`;
+- `date` nesedí s názvem souboru;
+- po validaci nezůstane žádná platná zpráva.
+
+### 3.4 Co se vynechá nebo opraví (pouze varování, build neselže)
+
+- **Položka bez platného `title` nebo bez platné `source.url`** se vynechá.
+- **Headline, který není platný** (neznámé téma, chybí `title`, nebo chybí platný zdroj s `url`), se ignoruje. Zprávou dne se stane první platná zpráva z témat.
+- **Položka bez `summary`:** schéma ho vyžaduje, validátor jen vypíše varování. Podle redakčních pravidel (kapitola 4) ji vždy vyplň.
+- **Neplatné `published_at`, `generated_at` nebo `image`** se ignorují.
+- **Neznámé téma** v `topics`, `brief` nebo `headline` se přeskočí.
+- **Duplicitní téma** v `topics` se sloučí.
+- **Délky:** delší `title` nebo `summary` se zkrátí a na konci dostanou `…`.
+- **Texty:** piš čistý text bez HTML značek. Řídicí znaky se odstraní a bílé znaky se sloučí.
+
+---
+
+## 4. Redakční pravidla
+
+1. Zprávy jsou **jen z posledních 24 hodin** před spuštěním v 06:00 (Praha).
+2. **Každé téma z kapitoly 2:** 3 až 5 zpráv. Pokud na téma nenajdeš tolik zpráv, uveď jen ty, které skutečně našel. Nedoplňuj je.
+3. **URL každé zprávy** musí vést na **konkrétní článek**, ne na hlavní stránku zdroje (`https://www.reuters.com/` nevyhovuje).
+4. **Žádná vymyšlená fakta, čísla, citace ani zdroje.** Pokud si nejsi jistý faktem nebo URL, zprávu vynech.
+5. **Shrnutí:** 2 až 3 věty česky. Co se stalo, proč je to důležité, co sledovat dál.
+6. **Titulek:** česky, max. 300 znaků.
+7. **`headline`:** jedna nejdůležitější zpráva dne. Její `topic` musí být z tabulky v kapitole 2.
+8. **`brief`:** jedna věta za každé téma (typicky 7 řádků).
+9. **`published_at`:** ISO 8601 se zónou, čas publikace u zdroje.
+10. **`source.name`:** název zdroje (např. `Reuters`, `ČT24`).
+
+---
+
+## 5. Prompt pro Grok
+
+Text níže vlož do Grokovy rutiny. Bot nahradí `{DATUM}` a `{CAS}` dnešním datem a časem v Praze.
+
+```text
+Jsi redakční asistent zpravodajského webu info4me.cz. Dnes je {DATUM} (časové pásmo Europe/Prague), připravujeme ranní vydání zpráv za posledních 24 hodin před {CAS}.
+
+TÉMATA (použij jen tato id, v JSONu je uveď přesně):
+- macro: TradFi a makro – akcie, dluhopisy, měnová politika, centrální banky
+- reg: Regulace EU a USA – ekonomická a finanční regulace
+- aicorp: AI korporace – OpenAI, Anthropic, Google, Nvidia a další
+- aiprax: AI v praxi a novinky – nasazení, nástroje, vývoj oboru
+- ua: Válka na Ukrajině – fronta, diplomacie, pomoc
+- world: Světová ekonomika – růst, obchod, regiony
+- sci: Věda a výzkum – objevy, studie, vesmír, medicína
+
+PRAVIDLA:
+1. Pouze zprávy z posledních 24 hodin.
+2. Pro každé téma 3 až 5 zpráv. Pokud jich nenajdeš tolik, uveď jen skutečně nalezené. Nic nedoplňuj.
+3. Každá zpráva musí mít URL konkrétního článku, ne hlavní stránku zdroje. Pokud URL nemáš ověřenou, zprávu vynech.
+4. Nevymýšlej fakta, čísla, citace ani zdroje. Pokud si nejsi jistý, zprávu vynech.
+5. Titulky a shrnutí piš česky. Shrnutí má 2 až 3 věty: co se stalo, proč je to důležité, co sledovat dál.
+6. Titulek max. 300 znaků, shrnutí max. 1500 znaků. Piš čistý text bez HTML.
+7. "headline" je jedna nejdůležitější zpráva dne (jedno téma z výše uvedených id).
+8. "brief" obsahuje jednu větu za každé téma.
+9. "published_at" uveď v ISO 8601 se zónou, např. 2026-12-08T05:40:00+01:00.
+10. "source.name" je název zdroje (např. Reuters).
+
+VÝSTUP:
+Vrať POUZE platný JSON v tomto tvaru. Žádný markdown, žádné ```, žádný text před ani za JSON, žádné komentáře, žádné koncové čárky.
+
+{
+  "date": "{DATUM}",
+  "generated_at": "{DATUM}T{CAS}:00+01:00",
+  "headline": {
+    "topic": "macro",
+    "title": "...",
+    "summary": "...",
+    "sources": [ { "name": "...", "url": "https://..." } ]
+  },
+  "brief": [
+    { "topic": "macro", "text": "..." }
+  ],
+  "topics": [
+    {
+      "id": "macro",
+      "items": [
+        {
+          "title": "...",
+          "summary": "...",
+          "source": { "name": "...", "url": "https://..." },
+          "published_at": "YYYY-MM-DDTHH:MM:SS+01:00"
+        }
+      ]
+    }
+  ]
+}
+
+"brief" musí mít jednu položku za každé téma (7 položek). "topics" musí obsahovat všech 7 témat, u každého alespoň jednu zprávu, pokud ji máš ověřenou.
+```
+
+---
+
+## 6. Minimální příklad JSON (2 témata)
+
+Příklad projde validací (`node scripts/validate.mjs`) pro datum `2026-12-08`. URL jsou jen ukázkové (`example.com`). V ostrém vydání musí vést na skutečné články.
+
+```json
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T06:01:00+01:00",
+  "headline": {
+    "topic": "macro",
+    "title": "Příklad: titulek nejdůležitější zprávy dne",
+    "summary": "Příklad: dvě až tři věty o tom, co se stalo, proč je to důležité a co sledovat dál.",
+    "sources": [ { "name": "Reuters", "url": "https://www.example.com/clanek-1" } ]
+  },
+  "brief": [
+    { "topic": "macro", "text": "Příklad: hlavní bod tématu TradFi a makro v jedné větě." },
+    { "topic": "aicorp", "text": "Příklad: hlavní bod tématu AI korporace v jedné větě." }
+  ],
+  "topics": [
+    {
+      "id": "macro",
+      "items": [
+        {
+          "title": "Příklad: výnosy dluhopisů",
+          "summary": "Příklad shrnutí ve dvou větách. Druhá věta říká, proč na tom záleží.",
+          "source": { "name": "Bloomberg", "url": "https://www.example.com/clanek-2" },
+          "published_at": "2026-12-08T05:40:00+01:00"
+        }
+      ]
+    },
+    {
+      "id": "aicorp",
+      "items": [
+        {
+          "title": "Příklad: oznámení AI firmy",
+          "summary": "Příklad shrnutí ve dvou větách. Druhá věta říká, co sledovat dál.",
+          "source": { "name": "CNBC", "url": "https://www.example.com/clanek-3" },
+          "published_at": "2026-12-08T05:00:00+01:00"
+        }
+      ]
+    }
+  ]
+}
+```

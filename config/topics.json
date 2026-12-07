@@ -1,0 +1,11 @@
+{
+  "topics": [
+    { "id": "macro",  "name": "TradFi a makro",         "desc": "Akcie, dluhopisy, měnová politika, centrální banky" },
+    { "id": "reg",    "name": "Regulace EU a USA",      "desc": "Ekonomická a finanční regulace" },
+    { "id": "aicorp", "name": "AI korporace",           "desc": "OpenAI, Anthropic, Google, Nvidia a další" },
+    { "id": "aiprax", "name": "AI v praxi a novinky",   "desc": "Nasazení, nástroje, vývoj oboru" },
+    { "id": "ua",     "name": "Válka na Ukrajině",      "desc": "Fronta, diplomacie, pomoc" },
+    { "id": "world",  "name": "Světová ekonomika",      "desc": "Růst, obchod, regiony" },
+    { "id": "sci",    "name": "Věda a výzkum",          "desc": "Objevy, studie, vesmír, medicína" }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T06:01:12+01:00",
+  "headline": {
+    "topic": "macro",
+    "title": "Ukázka: centrální banky před prosincovými zasedáními",
+    "summary": "Ukázkový obsah: nejdůležitější zpráva dne, kterou Grok označí jako hlavní. Dvě až tři věty o tom, co se stalo, proč je to důležité a co sledovat dál.",
+    "sources": [
+      { "name": "Reuters", "url": "https://www.reuters.com/" },
+      { "name": "Bloomberg", "url": "https://www.bloomberg.com/" },
+      { "name": "FT", "url": "https://www.ft.com/" }
+    ]
+  },
+  "brief": [
+    { "topic": "macro", "text": "Ukázka: hlavní bod tématu TradFi a makro v jedné větě." },
+    { "topic": "reg", "text": "Ukázka: hlavní bod tématu Regulace EU a USA v jedné větě." },
+    { "topic": "aicorp", "text": "Ukázka: hlavní bod tématu AI korporace v jedné větě." },
+    { "topic": "aiprax", "text": "Ukázka: hlavní bod tématu AI v praxi a novinky v jedné větě." },
+    { "topic": "ua", "text": "Ukázka: hlavní bod tématu Válka na Ukrajině v jedné větě." },
+    { "topic": "world", "text": "Ukázka: hlavní bod tématu Světová ekonomika v jedné větě." },
+    { "topic": "sci", "text": "Ukázka: hlavní bod tématu Věda a výzkum v jedné větě." }
+  ],
+  "topics": [
+    {
+      "id": "macro",
+      "items": [
+        { "title": "Ukázka: výnosy dluhopisů před daty o inflaci", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Bloomberg", "url": "https://www.bloomberg.com/" }, "published_at": "2026-12-07T05:40:00+01:00" },
+        { "title": "Ukázka: ECB a Fed – co čekají trhy", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Reuters", "url": "https://www.reuters.com/" }, "published_at": "2026-12-07T05:15:00+01:00" },
+        { "title": "Ukázka: akciové indexy po včerejší seanci", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Kurzy.cz", "url": "https://www.kurzy.cz/" }, "published_at": "2026-12-07T04:50:00+01:00" }
+      ]
+    },
+    {
+      "id": "reg",
+      "items": [
+        { "title": "Ukázka: nový návrh regulace v Bruselu", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Politico EU", "url": "https://www.politico.eu/" }, "published_at": "2026-12-07T05:30:00+01:00" },
+        { "title": "Ukázka: americký regulátor a nová pravidla", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "SEC", "url": "https://www.sec.gov/" }, "published_at": "2026-12-07T04:20:00+01:00" },
+        { "title": "Ukázka: dopady na banky a fintech", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "FT", "url": "https://www.ft.com/" }, "published_at": "2026-12-07T03:55:00+01:00" }
+      ]
+    },
+    {
+      "id": "aicorp",
+      "items": [
+        { "title": "Ukázka: oznámení velkých AI firem", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "The Information", "url": "https://www.theinformation.com/" }, "published_at": "2026-12-07T05:45:00+01:00" },
+        { "title": "Ukázka: Nvidia a poptávka po čipech", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "CNBC", "url": "https://www.cnbc.com/" }, "published_at": "2026-12-07T05:00:00+01:00" },
+        { "title": "Ukázka: investice a akvizice v AI", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "The Verge", "url": "https://www.theverge.com/" }, "published_at": "2026-12-07T03:30:00+01:00" }
+      ]
+    },
+    {
+      "id": "aiprax",
+      "items": [
+        { "title": "Ukázka: nový nástroj pro vývojáře", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Ars Technica", "url": "https://arstechnica.com/" }, "published_at": "2026-12-07T05:20:00+01:00" },
+        { "title": "Ukázka: jak firmy nasazují AI", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Lupa.cz", "url": "https://www.lupa.cz/" }, "published_at": "2026-12-07T04:35:00+01:00" },
+        { "title": "Ukázka: výzkum a nové modely", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "MIT Technology Review", "url": "https://www.technologyreview.com/" } }
+      ]
+    },
+    {
+      "id": "ua",
+      "items": [
+        { "title": "Ukázka: situace na frontě přes noc", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "ČT24", "url": "https://ct24.ceskatelevize.cz/" }, "published_at": "2026-12-07T05:50:00+01:00" },
+        { "title": "Ukázka: diplomatická jednání", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Reuters", "url": "https://www.reuters.com/" }, "published_at": "2026-12-07T05:10:00+01:00" },
+        { "title": "Ukázka: pomoc a sankce", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Kyiv Independent", "url": "https://kyivindependent.com/" }, "published_at": "2026-12-07T04:00:00+01:00" }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        { "title": "Ukázka: Čína a globální obchod", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "WSJ", "url": "https://www.wsj.com/" }, "published_at": "2026-12-07T05:35:00+01:00" },
+        { "title": "Ukázka: výhled růstu eurozóny", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "The Economist", "url": "https://www.economist.com/" }, "published_at": "2026-12-07T04:45:00+01:00" },
+        { "title": "Ukázka: Asie a dodavatelské řetězce", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Nikkei Asia", "url": "https://asia.nikkei.com/" }, "published_at": "2026-12-07T03:15:00+01:00" }
+      ]
+    },
+    {
+      "id": "sci",
+      "items": [
+        { "title": "Ukázka: průlomová studie tohoto týdne", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Nature", "url": "https://www.nature.com/" }, "published_at": "2026-12-07T05:25:00+01:00" },
+        { "title": "Ukázka: novinky z vesmírného výzkumu", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Science", "url": "https://www.science.org/" }, "published_at": "2026-12-07T04:15:00+01:00" },
+        { "title": "Ukázka: český výzkum ve světě", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Vesmír", "url": "https://vesmir.cz/" }, "published_at": "2026-12-07T02:30:00+01:00" }
+      ]
+    }
+  ]
+}

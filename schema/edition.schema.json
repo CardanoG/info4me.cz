@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://info4me.cz/schema/edition.schema.json",
+  "title": "info4me.cz – ranní vydání",
+  "description": "Soubor data/editions/YYYY-MM-DD.json. Pole date MUSÍ odpovídat názvu souboru. Generátor (scripts/build.mjs) je tolerantní: neznámá témata přeskočí s varováním, neplatné položky vynechá, chybějící volitelná pole doplní. Vydání je neplatné (build selže) jen když: JSON nejde parsovat, chybí/je špatné date, date nesedí s názvem souboru, nebo nezůstane žádná platná zpráva. Povolené jsou jen URL s http/https. Texty jsou čistý text (HTML se escapuje). Délky: title max 300 znaků, summary/text max 1500 (delší se zkrátí). Seznam platných id témat je v config/topics.json (jediný zdroj pravdy). Položka je platná, když má neprázdný title a platnou http(s) URL zdroje; headline stejně a navíc známé téma.",
+  "type": "object",
+  "required": ["date"],
+  "properties": {
+    "date": {
+      "description": "Kalendářní datum vydání (Europe/Prague), shodné s názvem souboru.",
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "examples": ["2026-12-08"]
+    },
+    "generated_at": {
+      "description": "Okamžik vygenerování vydání, ISO 8601 včetně časové zóny. Volitelné.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "headline": {
+      "description": "Zpráva dne (velká karta). Volitelná; když chybí nebo je neplatná, použije se první platná zpráva z témat.",
+      "$ref": "#/$defs/headline"
+    },
+    "brief": {
+      "description": "Briefing v kostce – jedna věta za téma (typicky 5–7 řádků). Volitelné.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["topic", "text"],
+        "properties": {
+          "topic": { "$ref": "#/$defs/topicId" },
+          "text": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "topics": {
+      "description": "Zprávy po tématech. Pořadí na webu určuje config/topics.json, ne pořadí zde. Téma se smí v poli vyskytnout i vícekrát (položky se sloučí).",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "items"],
+        "properties": {
+          "id": { "$ref": "#/$defs/topicId" },
+          "items": { "type": "array", "items": { "$ref": "#/$defs/item" } }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "topicId": {
+      "description": "Id tématu z config/topics.json (macro, reg, aicorp, aiprax, ua, world, sci).",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]*$"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "source": {
+      "type": "object",
+      "required": ["name", "url"],
+      "properties": {
+        "name": { "description": "Název zdroje, např. Reuters. Když chybí, použije se doména z URL.", "type": "string" },
+        "url": { "$ref": "#/$defs/url" }
+      }
+    },
+    "headline": {
+      "type": "object",
+      "required": ["topic", "title", "summary", "sources"],
+      "properties": {
+        "topic": { "$ref": "#/$defs/topicId" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "summary": { "description": "2–3 věty: co se stalo, proč je to důležité, co sledovat.", "type": "string", "maxLength": 1500 },
+        "sources": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/source" } },
+        "image": { "description": "URL obrázku. Když chybí, zkusí se og:image prvního zdroje, jinak placeholder tématu.", "$ref": "#/$defs/url" }
+      }
+    },
+    "item": {
+      "type": "object",
+      "required": ["title", "summary", "source"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "summary": { "type": "string", "maxLength": 1500 },
+        "source": { "$ref": "#/$defs/source" },
+        "published_at": { "description": "ISO 8601 včetně zóny. Volitelné; zobrazí se v Europe/Prague.", "type": "string", "format": "date-time" },
+        "image": { "description": "URL obrázku. Když chybí, zkusí se og:image ze source.url, jinak placeholder tématu.", "$ref": "#/$defs/url" }
+      }
+    }
+  }
+}
