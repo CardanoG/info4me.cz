@@ -18,7 +18,14 @@ Zdroje pravdy: `schema/edition.schema.json`, `config/topics.json`, `scripts/lib/
 - **Commit message:** `edition: YYYY-MM-DD` (např. `edition: 2026-12-08`).
 - **Větev:** push jde přímo na `main`.
 
-**Upozornění k autentizaci:** push musí jít přes osobní přístupový token (PAT, typ fine-grained, pouze pro tento repozitář, oprávnění `Contents: read and write`) nebo přes deploy key. **Nepoužívej `GITHUB_TOKEN` jiného workflow.** Commit provedený tímto tokenem nespustí navazující nasazení.
+**Autentizace a oprávnění bota:** push jde přes **GitHub App** (Grokbot), ne přes osobní token.
+
+- App instaluj **jen na repozitář `CardanoG/info4me.cz`** (ne "All repositories").
+- Oprávnění: **Contents: Read and write**, `Metadata: Read` (povinné, jen čtení). Nic dalšího: žádné `Workflows`, `Actions`, `Pages`, `Administration`, `Secrets`, `Pull requests` ani `Issues`. Bez `Workflows` bot nemůže změnit `.github/workflows/`.
+- Instalační token (krátká platnost) se generuje z privátního klíče App. Klíč patří jen botovi, nikdy do repozitáře, promptu ani logů. Při podezření na únik klíč v nastavení App okamžitě zruš a vygeneruj nový.
+- Osobní přístupový token (PAT) nepoužívej. Pokud by byl dočasně nutný, jen fine-grained, jen tento repozitář, `Contents: Read and write`, krátká expirace.
+- Push provedený App tokenem (na rozdíl od `GITHUB_TOKEN`) spustí navazující workflow, takže nasazení proběhne samo.
+- Contents: write umožňuje změnit i `scripts/` a `templates/`, tedy kód, který sestavuje web. Bot proto smí zapisovat **jen** `data/editions/YYYY-MM-DD.json`. Majitel repozitáře by měl v nastavení (Rules, Rulesets) omezit cesty, které smí bot měnit, pokud to jeho plán GitHubu umožňuje, a změny mimo `data/editions/` v historii `main` občas zkontrolovat.
 
 ---
 
@@ -46,7 +53,7 @@ Seznam přesně odpovídá `config/topics.json`. Pořadí na webu určuje tento 
 |------|---------|-------|
 | `date` | ano | Datum vydání `YYYY-MM-DD`, shodné s názvem souboru. |
 | `generated_at` | ne | Čas vygenerování, ISO 8601 včetně zóny (např. `2026-12-08T06:01:00+01:00`). |
-| `headline` | ne (doporučeno) | Zpráva dne (zvýrazněný první bod v „Klíčových bodech dne“). Objekt: `topic`, `title`, `summary`, `sources` (pole, min. 1 objekt `{name, url}`), volitelně `image` (ignoruje se). |
+| `headline` | ne (doporučeno) | Zpráva dne (zvýrazněný první bod v „Klíčových bodech dne“). Objekt: `topic`, `title`, `summary`, `sources` (pole, min. 1 a max. 5 objektů `{name, url}`). |
 | `brief` | ne | Pole objektů `{topic, text}`, jedna věta za téma. |
 | `topics` | ne (v praxi nutné) | Pole bloků `{id, items}`. Každá položka v `items` je zpráva (viz 3.2). |
 
@@ -56,10 +63,9 @@ Seznam přesně odpovídá `config/topics.json`. Pořadí na webu určuje tento 
 |------|---------|-------|
 | `title` | ano | Titulek česky, max. 300 znaků. |
 | `summary` | ano (schéma) | Shrnutí česky, max. 1500 znaků. |
-| `source` | ano | Objekt `{name, url}`. `url` musí být `http://` nebo `https://` a bez přihlašovacích údajů v URL. |
-| `source.name` | ne | Název zdroje, např. `Reuters`. Když chybí, doplní se doména z URL. |
+| `source` | ano | Objekt `{name, url}`. `url` musí být absolutní `http://` nebo `https://` URL (max. 2048 znaků, bez mezer a řídicích znaků, bez přihlašovacích údajů). |
+| `source.name` | ne | Název zdroje, např. `Reuters`, max. 80 znaků. Když chybí, doplní se doména z URL. |
 | `published_at` | ne | ISO 8601 se zónou (`+01:00` nebo `Z`). Bez zóny se ignoruje. |
-| `image` | ne | Ignoruje se: web je čistě textový a obrázky nezobrazuje. Pole můžeš posílat (kompatibilita), ale nemusíš. |
 
 ### 3.3 Co způsobí selhání buildu
 
@@ -68,6 +74,7 @@ Vydání je **neplatné** a build/validace skončí chybou (kód 1) jen v těcht
 - JSON nejde parsovat;
 - chybí pole `date`, nebo není platné datum `YYYY-MM-DD`;
 - `date` nesedí s názvem souboru;
+- název souboru nemá tvar `YYYY-MM-DD.json`, soubor není běžný soubor (odkaz, složka) nebo je větší než 1 MB;
 - po validaci nezůstane žádná platná zpráva.
 
 ### 3.4 Co se vynechá nebo opraví (pouze varování, build neselže)
@@ -75,11 +82,12 @@ Vydání je **neplatné** a build/validace skončí chybou (kód 1) jen v těcht
 - **Položka bez platného `title` nebo bez platné `source.url`** se vynechá.
 - **Headline, který není platný** (neznámé téma, chybí `title`, nebo chybí platný zdroj s `url`), se ignoruje. Zprávou dne se stane první platná zpráva z témat.
 - **Položka bez `summary`:** schéma ho vyžaduje, validátor jen vypíše varování. Podle redakčních pravidel (kapitola 4) ji vždy vyplň.
-- **Neplatné `published_at`, `generated_at` nebo `image`** se ignorují.
+- **Neplatné `published_at` nebo `generated_at`** se ignorují. Neznámá pole (např. `image`) se ignorují také.
 - **Neznámé téma** v `topics`, `brief` nebo `headline` se přeskočí.
 - **Duplicitní téma** v `topics` se sloučí.
-- **Délky:** delší `title` nebo `summary` se zkrátí a na konci dostanou `…`.
-- **Texty:** piš čistý text bez HTML značek. Řídicí znaky se odstraní a bílé znaky se sloučí.
+- **Délky a počty:** delší `title` (300), `summary`/`text` (1500) nebo `source.name` (80) se zkrátí a na konci dostanou `…`. Na téma se zpracuje nejvýše 30 zpráv, v `brief` 30 řádků, v `topics` 50 bloků. Zbytek se vynechá.
+- **Texty:** piš čistý text bez HTML značek (HTML se na webu zobrazí jako text, ne jako značky). Řídicí a neviditelné znaky (včetně obousměrných a nulové šířky) se odstraní a bílé znaky se sloučí.
+- **Odkazy na webu** se otevírají v nové záložce s `rel="noopener noreferrer nofollow ugc"`; skutečná doména se ukáže v tooltipu.
 
 ---
 

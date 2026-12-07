@@ -5,12 +5,12 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, loadAllEditions, report } from './lib/editions.mjs';
+import { ROOT, loadAllEditions, publicEdition, report } from './lib/editions.mjs';
 import { todayPrague } from './lib/format.mjs';
 import { renderEditionPage, renderArchivePage, render404 } from './lib/render.mjs';
 
 const args = new Set(process.argv.slice(2));
-const unknown = [...args].filter((a) => !['--validate'].includes(a));
+const unknown = [...args].filter((a) => a !== '--validate');
 if (unknown.length) {
   console.error(`Neznámý argument: ${unknown.join(' ')}\nPoužití: node scripts/build.mjs [--validate]`);
   process.exit(2);
@@ -30,10 +30,10 @@ try {
   console.error(`CHYBA    ${e.message}`);
   process.exit(1);
 }
-const { topics, results, editions } = loaded;
+const { topics, editions } = loaded;
 
 // Any invalid edition aborts the build before dist/ is touched, so the deployed site stays as it was.
-if (!report(results)) {
+if (!report(loaded)) {
   console.error('\nBuild přerušen: vydání jsou neplatná (viz výše). dist/ nebyl změněn.');
   process.exit(1);
 }
@@ -53,7 +53,8 @@ for (const ed of editions) write(`${ed.date}/index.html`, renderEditionPage({ ed
 write('archiv/index.html', renderArchivePage({ ctx, editions }));
 write('404.html', render404({ ctx }));
 write('CNAME', 'info4me.cz\n');
-fs.copyFileSync(path.join(ROOT, 'data', 'editions', `${editions[0].date}.json`), path.join(DIST, 'latest.json'));
+// latest.json is regenerated from the validated data, never copied from the untrusted input file
+write('latest.json', JSON.stringify(publicEdition(editions[0]), null, 2) + '\n');
 
 const label = editions[0].date < today ? `poslední dostupné vydání ${editions[0].date}, dnes je ${today}` : `vydání ${editions[0].date}`;
 console.log(`Hotovo: ${editions.length} vydání, na titulní straně ${label}. Výstup: dist/`);

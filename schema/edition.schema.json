@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://info4me.cz/schema/edition.schema.json",
   "title": "info4me.cz – ranní vydání",
-  "description": "Soubor data/editions/YYYY-MM-DD.json. Pole date MUSÍ odpovídat názvu souboru. Generátor (scripts/build.mjs) je tolerantní: neznámá témata přeskočí s varováním, neplatné položky vynechá, chybějící volitelná pole doplní. Vydání je neplatné (build selže) jen když: JSON nejde parsovat, chybí/je špatné date, date nesedí s názvem souboru, nebo nezůstane žádná platná zpráva. Povolené jsou jen URL s http/https. Texty jsou čistý text (HTML se escapuje). Délky: title max 300 znaků, summary/text max 1500 (delší se zkrátí). Seznam platných id témat je v config/topics.json (jediný zdroj pravdy). Položka je platná, když má neprázdný title a platnou http(s) URL zdroje; headline stejně a navíc známé téma.",
+  "description": "Soubor data/editions/YYYY-MM-DD.json. Pole date MUSÍ odpovídat názvu souboru. Generátor (scripts/build.mjs) je tolerantní: neznámá témata přeskočí s varováním, neplatné položky vynechá, chybějící volitelná pole doplní. Vydání je neplatné (build selže) jen když: JSON nejde parsovat, chybí/je špatné date, date nesedí s názvem souboru, nebo nezůstane žádná platná zpráva. Vydání je neplatné i když soubor není běžný soubor nebo je větší než 1 MB. Povolené jsou jen absolutní URL s http/https (max 2048 znaků, bez mezer a řídicích znaků). Texty jsou čistý text (HTML se escapuje, řídicí a neviditelné znaky se odstraní). Délky: title max 300 znaků, summary/text max 1500, source.name max 80 (delší se zkrátí). Počty: max 30 zpráv na téma, 30 řádků briefu, 50 bloků topics, 5 zdrojů headline (zbytek se vynechá). Neznámá pole se ignorují. Seznam platných id témat je v config/topics.json (jediný zdroj pravdy). Položka je platná, když má neprázdný title a platnou http(s) URL zdroje; headline stejně a navíc známé téma.",
   "type": "object",
   "required": ["date"],
   "properties": {
@@ -72,8 +72,7 @@
         "topic": { "$ref": "#/$defs/topicId" },
         "title": { "type": "string", "minLength": 1, "maxLength": 300 },
         "summary": { "description": "2–3 věty: co se stalo, proč je to důležité, co sledovat.", "type": "string", "maxLength": 1500 },
-        "sources": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/source" } },
-        "image": { "description": "Nepovinné a ignorované (web je textový, obrázky nezobrazuje); pole zůstává kvůli kompatibilitě s Grokbotem.", "$ref": "#/$defs/url" }
+        "sources": { "type": "array", "minItems": 1, "maxItems": 5, "items": { "$ref": "#/$defs/source" } }
       }
     },
     "item": {
@@ -83,8 +82,7 @@
         "title": { "type": "string", "minLength": 1, "maxLength": 300 },
         "summary": { "type": "string", "maxLength": 1500 },
         "source": { "$ref": "#/$defs/source" },
-        "published_at": { "description": "ISO 8601 včetně zóny. Volitelné; zobrazí se v Europe/Prague.", "type": "string", "format": "date-time" },
-        "image": { "description": "Nepovinné a ignorované (web je textový, obrázky nezobrazuje); pole zůstává kvůli kompatibilitě s Grokbotem.", "$ref": "#/$defs/url" }
+        "published_at": { "description": "ISO 8601 včetně zóny. Volitelné; zobrazí se v Europe/Prague.", "type": "string", "format": "date-time" }
       }
     }
   }

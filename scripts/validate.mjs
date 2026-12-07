@@ -3,8 +3,7 @@
 import { loadAllEditions, report } from './lib/editions.mjs';
 
 try {
-  const { results } = loadAllEditions();
-  process.exit(report(results) ? 0 : 1);
+  process.exit(report(loadAllEditions()) ? 0 : 1);
 } catch (e) {
   console.error(`CHYBA    ${e.message}`);
   process.exit(1);

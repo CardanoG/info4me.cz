@@ -5,7 +5,7 @@ const WEEKDAYS = ['Neděle', 'Pondělí', 'Úterý', 'Středa', 'Čtvrtek', 'Pá
 const MONTHS_GEN = ['ledna', 'února', 'března', 'dubna', 'května', 'června', 'července', 'srpna', 'září', 'října', 'listopadu', 'prosince'];
 const MONTHS_NOM = ['Leden', 'Únor', 'Březen', 'Duben', 'Květen', 'Červen', 'Červenec', 'Srpen', 'Září', 'Říjen', 'Listopad', 'Prosinec'];
 
-export const TIMEZONE = 'Europe/Prague';
+const TIMEZONE = 'Europe/Prague';
 
 /** Parses a strict YYYY-MM-DD string. Returns {y, m, d, weekday} or null for anything invalid. */
 export function parseDate(str) {
@@ -47,12 +47,6 @@ export function monthLabel(str) {
 /** "Pondělí", ... */
 export function weekdayLong(str) {
   return WEEKDAYS[parseDate(str).weekday];
-}
-
-/** "Po", "Út", ... */
-export function weekdayShort(str) {
-  const p = parseDate(str);
-  return ['Ne', 'Po', 'Út', 'St', 'Čt', 'Pá', 'So'][p.weekday];
 }
 
 const partsFormatter = new Intl.DateTimeFormat('en-GB', {

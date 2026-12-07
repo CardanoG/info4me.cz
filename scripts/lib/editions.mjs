@@ -1,6 +1,7 @@
-// Loading, validating and normalizing edition files. The loader is deliberately tolerant:
-// only a handful of problems make an edition invalid (see loadEdition), everything else
-// produces a warning and the offending piece is dropped or defaulted.
+// Loading, validating and normalizing edition files. Edition files are written by an LLM bot, so
+// everything in them is untrusted input. The loader is deliberately tolerant: only a handful of
+// problems make an edition invalid (see loadEdition), everything else produces a warning and the
+// offending piece is dropped, defaulted or truncated. Hard limits below bound the work and the output.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -8,37 +9,43 @@ import { fileURLToPath } from 'node:url';
 import { parseDate } from './format.mjs';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
-export const EDITIONS_DIR = path.join(ROOT, 'data', 'editions');
-export const TOPICS_FILE = path.join(ROOT, 'config', 'topics.json');
+const EDITIONS_DIR = path.join(ROOT, 'data', 'editions');
+const TOPICS_FILE = path.join(ROOT, 'config', 'topics.json');
 
+const FILE_RE = /^(\d{4}-\d{2}-\d{2})\.json$/;
+const MAX_FILE_BYTES = 1024 * 1024; // one edition file
+const MAX_EDITIONS = 2000; // newest N editions are built (~5.5 years)
 const MAX_TITLE = 300;
 const MAX_TEXT = 1500;
-const FILE_RE = /^(\d{4}-\d{2}-\d{2})\.json$/;
+const MAX_NAME = 80;
+const MAX_URL = 2048;
+const MAX_BLOCKS = 50; // entries in topics[]
+const MAX_ITEMS_PER_TOPIC = 30;
+const MAX_BRIEF = 30;
+const MAX_SOURCES = 5; // sources of the headline
 
+/** Plain text only: collapse whitespace, drop control, format (bidi, zero-width, tag), private-use and lone-surrogate characters. */
 function clean(value, max) {
   if (typeof value !== 'string') return '';
-  // strip control characters, collapse whitespace
-  let s = value.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, '').replace(/\s+/g, ' ').trim();
-  if (max && s.length > max) s = s.slice(0, max - 1).trimEnd() + '…';
-  return s;
+  const s = value.replace(/\s+/g, ' ').replace(/[\p{Cc}\p{Cf}\p{Co}\p{Cs}]/gu, '').trim();
+  const chars = [...s]; // count code points, never cut a surrogate pair
+  return chars.length > max ? chars.slice(0, max - 1).join('').trimEnd() + '…' : s;
 }
 
-/** Returns the normalized href of an http(s) URL, or null. */
-export function safeUrl(value) {
+/** Normalized href of an absolute http(s) URL without credentials, or null. */
+function safeUrl(value) {
   if (typeof value !== 'string') return null;
+  const raw = value.trim();
+  // The URL parser silently removes tabs/newlines and fixes up "https:host"; reject such input instead.
+  if (raw.length > MAX_URL || !/^https?:\/\//i.test(raw) || /[\s\p{Cc}\p{Cf}]/u.test(raw)) return null;
   let u;
   try {
-    u = new URL(value.trim());
+    u = new URL(raw);
   } catch {
     return null;
   }
-  if (u.protocol !== 'http:' && u.protocol !== 'https:') return null;
   if (u.username || u.password) return null;
   return u.href;
-}
-
-function hostLabel(url) {
-  return new URL(url).hostname.replace(/^www\./, '');
 }
 
 export function loadTopics() {
@@ -61,28 +68,53 @@ export function loadTopics() {
   });
 }
 
+/** Strict ISO 8601 instant with an explicit zone (a bare local time would be ambiguous), or null. */
+function toDate(value) {
+  if (typeof value !== 'string') return null;
+  if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:?\d{2})$/.test(value.trim())) return null;
+  const d = new Date(value.trim());
+  return Number.isNaN(d.getTime()) ? null : d;
+}
+
+/** Reads and parses one edition file; returns {data} or {error}. Never echoes file content into messages (CI logs are public). */
+function readEditionFile(filePath) {
+  let st;
+  try {
+    st = fs.lstatSync(filePath);
+  } catch {
+    return { error: 'soubor nelze přečíst' };
+  }
+  if (!st.isFile()) return { error: 'musí to být běžný soubor (ne odkaz ani složka)' };
+  if (st.size > MAX_FILE_BYTES) return { error: `soubor je příliš velký (${st.size} B, limit ${MAX_FILE_BYTES} B)` };
+  try {
+    return { data: JSON.parse(fs.readFileSync(filePath, 'utf8').replace(/^﻿/, '')) };
+  } catch (e) {
+    const pos = /position (\d+)/.exec(e.message);
+    return { error: `neparsovatelný JSON${pos ? ` (pozice ${pos[1]})` : ''}` };
+  }
+}
+
 /**
  * Loads one edition file.
  * @returns {{file: string, errors: string[], warnings: string[], edition: object|null}}
  */
 export function loadEdition(filePath, topics) {
-  const file = path.basename(filePath);
+  const name = path.basename(filePath);
+  const file = name.replace(/[^\w.-]/g, '?'); // for logs: no control characters (CI log commands) from odd file names
   const errors = [];
   const warnings = [];
   const fail = () => ({ file, errors, warnings, edition: null });
   const topicIds = new Set(topics.map((t) => t.id));
 
-  const nameMatch = FILE_RE.exec(file);
+  const nameMatch = FILE_RE.exec(name);
   if (!nameMatch) {
     errors.push('název souboru musí mít tvar YYYY-MM-DD.json');
     return fail();
   }
 
-  let data;
-  try {
-    data = JSON.parse(fs.readFileSync(filePath, 'utf8').replace(/^\uFEFF/, ''));
-  } catch (e) {
-    errors.push(`neparsovatelný JSON: ${e.message}`);
+  const { data, error } = readEditionFile(filePath);
+  if (error) {
+    errors.push(error);
     return fail();
   }
   if (!data || typeof data !== 'object' || Array.isArray(data)) {
@@ -96,7 +128,7 @@ export function loadEdition(filePath, topics) {
     return fail();
   }
   if (!parseDate(data.date)) {
-    errors.push(`pole "date" není platné datum YYYY-MM-DD: ${JSON.stringify(data.date)}`);
+    errors.push('pole "date" není platné datum YYYY-MM-DD');
     return fail();
   }
   if (data.date !== nameMatch[1]) {
@@ -108,21 +140,16 @@ export function loadEdition(filePath, topics) {
   let generatedAt = null;
   if (data.generated_at !== undefined) {
     generatedAt = toDate(data.generated_at);
-    if (!generatedAt) warnings.push(`generated_at není platné ISO 8601, ignoruji: ${JSON.stringify(data.generated_at)}`);
+    if (!generatedAt) warnings.push('generated_at není platné ISO 8601 se zónou, ignoruji');
   }
-
-  const readImage = (value, where) => {
-    if (value === undefined || value === null || value === '') return null;
-    const url = safeUrl(value);
-    if (!url) warnings.push(`${where}: image není http(s) URL, ignoruji`);
-    return url;
-  };
 
   const readSource = (src) => {
     if (!src || typeof src !== 'object') return null;
     const url = safeUrl(src.url);
     if (!url) return null;
-    return { name: clean(src.name, 80) || hostLabel(url), url };
+    // Hostname is already punycode for IDNs, so a homoglyph domain is never shown as the real one.
+    const host = new URL(url).hostname.replace(/^www\./, '');
+    return { name: clean(src.name, MAX_NAME) || host, url, host };
   };
 
   const readItem = (raw, where, topic) => {
@@ -143,11 +170,11 @@ export function loadEdition(filePath, topics) {
     let publishedAt = null;
     if (raw.published_at !== undefined) {
       publishedAt = toDate(raw.published_at);
-      if (!publishedAt) warnings.push(`${where} ("${title}"): published_at není platné ISO 8601, ignoruji`);
+      if (!publishedAt) warnings.push(`${where} ("${title}"): published_at není platné ISO 8601 se zónou, ignoruji`);
     }
     const summary = clean(raw.summary, MAX_TEXT);
     if (!summary) warnings.push(`${where} ("${title}"): chybí summary`);
-    return { topic, title, summary, source, publishedAt, image: readImage(raw.image, `${where} ("${title}")`) };
+    return { topic, title, summary, source, publishedAt };
   };
 
   // --- headline ---
@@ -157,16 +184,16 @@ export function loadEdition(filePath, topics) {
     if (!h || typeof h !== 'object' || Array.isArray(h)) {
       warnings.push('headline není objekt, ignoruji');
     } else if (typeof h.topic !== 'string' || !topicIds.has(h.topic)) {
-      warnings.push(`headline: neznámé téma ${JSON.stringify(h.topic)}, ignoruji`);
+      warnings.push('headline: neznámé téma, ignoruji');
     } else {
       const title = clean(h.title, MAX_TITLE);
-      const sources = (Array.isArray(h.sources) ? h.sources : []).map(readSource).filter(Boolean);
+      const sources = (Array.isArray(h.sources) ? h.sources.slice(0, MAX_SOURCES) : []).map(readSource).filter(Boolean);
       if (!title) warnings.push('headline: chybí title, ignoruji');
       else if (sources.length === 0) warnings.push('headline: chybí platný zdroj (sources[].url, http/https), ignoruji');
       else {
         const summary = clean(h.summary, MAX_TEXT);
         if (!summary) warnings.push('headline: chybí summary');
-        headline = { topic: h.topic, title, summary, sources, image: readImage(h.image, 'headline') };
+        headline = { topic: h.topic, title, summary, sources };
       }
     }
   }
@@ -177,13 +204,15 @@ export function loadEdition(filePath, topics) {
   if (data.topics !== undefined && !Array.isArray(data.topics)) {
     warnings.push('topics musí být pole, ignoruji');
   } else {
-    (data.topics || []).forEach((block, bi) => {
+    const blocks = data.topics || [];
+    if (blocks.length > MAX_BLOCKS) warnings.push(`topics má ${blocks.length} bloků, zpracuji prvních ${MAX_BLOCKS}`);
+    blocks.slice(0, MAX_BLOCKS).forEach((block, bi) => {
       if (!block || typeof block !== 'object') {
         warnings.push(`topics[${bi}]: není objekt, přeskakuji`);
         return;
       }
       if (typeof block.id !== 'string' || !topicIds.has(block.id)) {
-        warnings.push(`topics[${bi}]: neznámé téma ${JSON.stringify(block.id)}, přeskakuji`);
+        warnings.push(`topics[${bi}]: neznámé téma, přeskakuji`);
         return;
       }
       if (!Array.isArray(block.items)) {
@@ -192,10 +221,15 @@ export function loadEdition(filePath, topics) {
       }
       if (seenBlocks.has(block.id)) warnings.push(`topics[${bi}]: téma "${block.id}" je uvedeno vícekrát, položky se sloučí`);
       seenBlocks.add(block.id);
-      block.items.forEach((raw, ii) => {
-        const item = readItem(raw, `topics[${bi}].items[${ii}] (${block.id})`, block.id);
-        if (item) byTopic.get(block.id).push(item);
-      });
+      const list = byTopic.get(block.id);
+      for (let ii = 0; ii < block.items.length; ii++) {
+        if (list.length >= MAX_ITEMS_PER_TOPIC) {
+          warnings.push(`topics[${bi}] (${block.id}): limit ${MAX_ITEMS_PER_TOPIC} zpráv na téma, zbytek vynechávám`);
+          break;
+        }
+        const item = readItem(block.items[ii], `topics[${bi}].items[${ii}] (${block.id})`, block.id);
+        if (item) list.push(item);
+      }
     });
   }
 
@@ -205,9 +239,8 @@ export function loadEdition(filePath, topics) {
       const list = byTopic.get(t.id);
       if (list.length) {
         const first = list.shift();
-        headline = { topic: t.id, title: first.title, summary: first.summary, sources: [first.source], image: first.image };
-        if (data.headline === undefined) warnings.push('chybí headline, jako zprávu dne použita první platná zpráva');
-        else warnings.push('jako zpráva dne použita první platná zpráva z témat');
+        headline = { topic: t.id, title: first.title, summary: first.summary, sources: [first.source] };
+        warnings.push(data.headline === undefined ? 'chybí headline, jako zprávu dne použita první platná zpráva' : 'jako zpráva dne použita první platná zpráva z témat');
         break;
       }
     }
@@ -218,15 +251,16 @@ export function loadEdition(filePath, topics) {
   if (data.brief !== undefined && !Array.isArray(data.brief)) {
     warnings.push('brief musí být pole, ignoruji');
   } else {
-    (data.brief || []).forEach((b, i) => {
-      const text = b && typeof b === 'object' ? clean(b.text, MAX_TEXT) : '';
-      if (!b || typeof b.topic !== 'string' || !topicIds.has(b.topic)) {
-        warnings.push(`brief[${i}]: neznámé téma ${JSON.stringify(b && b.topic)}, přeskakuji`);
-      } else if (!text) {
-        warnings.push(`brief[${i}]: chybí text, přeskakuji`);
-      } else {
-        brief.push({ topic: b.topic, text });
+    const rows = data.brief || [];
+    if (rows.length > MAX_BRIEF) warnings.push(`brief má ${rows.length} řádků, zpracuji prvních ${MAX_BRIEF}`);
+    rows.slice(0, MAX_BRIEF).forEach((b, i) => {
+      if (!b || typeof b !== 'object' || typeof b.topic !== 'string' || !topicIds.has(b.topic)) {
+        warnings.push(`brief[${i}]: neznámé téma, přeskakuji`);
+        return;
       }
+      const text = clean(b.text, MAX_TEXT);
+      if (text) brief.push({ topic: b.topic, text });
+      else warnings.push(`brief[${i}]: chybí text, přeskakuji`);
     });
   }
 
@@ -237,34 +271,44 @@ export function loadEdition(filePath, topics) {
     return fail();
   }
 
+  return { file, errors, warnings, edition: { date: data.date, generatedAt, headline, brief, sections, count } };
+}
+
+/** Sanitized edition in the shape of the input files (only validated, normalized values) for dist/latest.json. */
+export function publicEdition(ed) {
+  const source = (s) => ({ name: s.name, url: s.url });
   return {
-    file,
-    errors,
-    warnings,
-    edition: { date: data.date, generatedAt, headline, brief, sections, count },
+    date: ed.date,
+    generated_at: ed.generatedAt ? ed.generatedAt.toISOString() : undefined,
+    headline: ed.headline && { topic: ed.headline.topic, title: ed.headline.title, summary: ed.headline.summary, sources: ed.headline.sources.map(source) },
+    brief: ed.brief,
+    topics: ed.sections.map((s) => ({
+      id: s.id,
+      items: s.items.map((i) => ({ title: i.title, summary: i.summary, source: source(i.source), published_at: i.publishedAt ? i.publishedAt.toISOString() : undefined })),
+    })),
   };
 }
 
-function toDate(value) {
-  if (typeof value !== 'string') return null;
-  // require an explicit zone; a bare local time would be ambiguous
-  if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:?\d{2})$/.test(value.trim())) return null;
-  const d = new Date(value.trim());
-  return Number.isNaN(d.getTime()) ? null : d;
-}
-
-/** Loads every *.json in data/editions. Editions come back newest first. */
+/** Loads every *.json in data/editions (newest MAX_EDITIONS only). Editions come back newest first. */
 export function loadAllEditions() {
   const topics = loadTopics();
-  const files = fs.existsSync(EDITIONS_DIR) ? fs.readdirSync(EDITIONS_DIR).filter((f) => f.toLowerCase().endsWith('.json')).sort() : [];
+  let files = fs.existsSync(EDITIONS_DIR) ? fs.readdirSync(EDITIONS_DIR).filter((f) => f.toLowerCase().endsWith('.json')).sort() : [];
+  const notes = [];
+  const dated = files.filter((f) => FILE_RE.test(f));
+  if (dated.length > MAX_EDITIONS) {
+    const skip = new Set(dated.slice(0, dated.length - MAX_EDITIONS));
+    files = files.filter((f) => !skip.has(f));
+    notes.push(`data/editions obsahuje ${dated.length} vydání, zpracuji jen nejnovějších ${MAX_EDITIONS}`);
+  }
   const results = files.map((f) => loadEdition(path.join(EDITIONS_DIR, f), topics));
   const editions = results.filter((r) => r.edition).map((r) => r.edition).sort((a, b) => (a.date < b.date ? 1 : -1));
-  return { topics, results, editions };
+  return { topics, results, editions, notes };
 }
 
 /** Prints a validation report; returns true if everything is valid. */
-export function report(results, log = console.log) {
+export function report({ results, notes }, log = console.log) {
   let ok = true;
+  for (const n of notes) log(`VAROVÁNÍ ${n}`);
   for (const r of results) {
     for (const e of r.errors) {
       ok = false;
@@ -276,8 +320,8 @@ export function report(results, log = console.log) {
     ok = false;
     log('CHYBA    data/editions neobsahuje žádné vydání');
   }
-  const errors = results.filter((r) => r.errors.length).length;
-  const warns = results.reduce((n, r) => n + r.warnings.length, 0);
-  log(`Zkontrolováno ${results.length} vydání: ${results.length - errors} platných, ${errors} neplatných, ${warns} varování.`);
+  const invalid = results.filter((r) => r.errors.length).length;
+  const warns = results.reduce((n, r) => n + r.warnings.length, 0) + notes.length;
+  log(`Zkontrolováno ${results.length} vydání: ${results.length - invalid} platných, ${invalid} neplatných, ${warns} varování.`);
   return ok;
 }

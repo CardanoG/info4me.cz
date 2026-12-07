@@ -3,13 +3,25 @@
 
 import { longDate, shortDate, dayMonthLong, monthLabel, weekdayLong, itemTimeLabel, pragueParts } from './format.mjs';
 
-export const SITE_URL = 'https://info4me.cz';
+const SITE_URL = 'https://info4me.cz';
 const ARCHIVE_STRIP_DAYS = 14;
 const FONTS =
   'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@600..800&family=Manrope:wght@400..800&display=swap';
-const EXT = 'target="_blank" rel="noopener noreferrer"';
+// GitHub Pages cannot send headers, so the policy is a <meta> tag: no inline scripts or styles, only own files
+// plus Google Fonts (CSS from fonts.googleapis.com, font files from fonts.gstatic.com).
+const CSP = [
+  "default-src 'none'",
+  "script-src 'self'",
+  "style-src 'self' https://fonts.googleapis.com",
+  "font-src https://fonts.gstatic.com",
+  "img-src 'self'",
+  "connect-src 'none'",
+  "base-uri 'none'",
+  "form-action 'none'",
+  "object-src 'none'",
+].join('; ');
 
-export const esc = (value) =>
+const esc = (value) =>
   String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 
 function plural(n, one, few, many) {
@@ -17,8 +29,11 @@ function plural(n, one, few, many) {
   return `${n} ${n >= 2 && n <= 4 ? few : many}`;
 }
 
-/** Headline-style title as a sentence: "Title." (no double punctuation). */
-const sentence = (text) => (/[.!?…]$/.test(text) ? text : `${text}.`);
+/** Link to an external source. The host in the tooltip shows where the link really goes, whatever the link text says. */
+const sourceLink = (s) => `<a href="${esc(s.url)}" title="${esc(s.host)}" target="_blank" rel="noopener noreferrer nofollow ugc">${esc(s.name)}</a>`;
+
+/** Bold title as a sentence ("Title." without double punctuation) followed by the summary. */
+const entry = (title, summary) => `<strong>${esc(/[.!?…]$/.test(title) ? title : `${title}.`)}</strong>${summary ? ` ${esc(summary)}` : ''}`;
 
 const ARROW = '<span class="obs-arrow" aria-hidden="true"></span>';
 const MARK =
@@ -37,6 +52,8 @@ function layout({ base, title, description, canonical, active, ctx, body, absolu
 <html lang="cs">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="${CSP}">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
@@ -93,7 +110,7 @@ function intro({ eyebrow, title, lead = '' }) {
 
 function renderItem(item, edition) {
   const time = itemTimeLabel(item.publishedAt, edition.date);
-  return `<li><strong>${esc(sentence(item.title))}</strong>${item.summary ? ` ${esc(item.summary)}` : ''} <a href="${esc(item.source.url)}" ${EXT}>${esc(item.source.name)}</a>${time ? ` <time class="mono" datetime="${item.publishedAt.toISOString()}">${esc(time)}</time>` : ''}</li>`;
+  return `<li>${entry(item.title, item.summary)} ${sourceLink(item.source)}${time ? ` <time class="mono" datetime="${item.publishedAt.toISOString()}">${esc(time)}</time>` : ''}</li>`;
 }
 
 /**
@@ -112,9 +129,9 @@ export function renderEditionPage({ edition, base, ctx }) {
   let notice;
   if (isLatest) {
     const stale = edition.date < ctx.today;
-    notice = `<p class="panel s small notice" role="status" data-fresh-date="${edition.date}" data-fresh-when="stale"${stale ? '' : ' hidden'}>Vydání pro dnešek ještě nevyšlo. Zobrazuji poslední dostupné vydání: ${esc(heading.toLowerCase())}.</p>`;
+    notice = `<p class="panel s small" role="status" data-fresh-date="${edition.date}" data-fresh-when="stale"${stale ? '' : ' hidden'}>Vydání pro dnešek ještě nevyšlo. Zobrazuji poslední dostupné vydání: ${esc(heading.toLowerCase())}.</p>`;
   } else {
-    notice = `<p class="panel s small notice" role="status">Archivní vydání: ${esc(heading.toLowerCase())}. <a href="${base || './'}">Přejít na nejnovější vydání</a></p>`;
+    notice = `<p class="panel s small" role="status">Archivní vydání: ${esc(heading.toLowerCase())}. <a href="${base || './'}">Přejít na nejnovější vydání</a></p>`;
   }
 
   const generated = edition.generatedAt ? pragueParts(edition.generatedAt).time : '';
@@ -132,7 +149,7 @@ export function renderEditionPage({ edition, base, ctx }) {
   const points = [];
   if (h) {
     points.push(
-      `<li class="lead-point"><strong>${esc(sentence(h.title))}</strong>${h.summary ? ` ${esc(h.summary)}` : ''} ${h.sources.map((s) => `<a href="${esc(s.url)}" ${EXT}>${esc(s.name)}</a>`).join(' ')}</li>`,
+      `<li class="lead-point">${entry(h.title, h.summary)} ${h.sources.map(sourceLink).join(' ')}</li>`,
     );
   }
   for (const b of edition.brief) points.push(`<li><span class="pt-topic mono">${esc(topicName[b.topic])}</span> ${esc(b.text)}</li>`);

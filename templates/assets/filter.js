@@ -31,8 +31,9 @@
       });
     });
 
-    var m = /^#t-(.+)$/.exec(location.hash);
-    apply(m ? decodeURIComponent(m[1]) : 'all');
+    var m = /^#t-(.+)$/.exec(location.hash), initial = 'all';
+    try { if (m) initial = decodeURIComponent(m[1]); } catch (e) { /* malformed hash: show all */ }
+    apply(initial);
   }
 
   var fresh = document.querySelectorAll('[data-fresh-date]');
