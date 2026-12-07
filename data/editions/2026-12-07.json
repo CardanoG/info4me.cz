@@ -1,80 +1,410 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T06:01:12+01:00",
+  "generated_at": "2026-12-07T20:05:52+01:00",
   "headline": {
     "topic": "macro",
-    "title": "Ukázka: centrální banky před prosincovými zasedáními",
-    "summary": "Ukázkový obsah: nejdůležitější zpráva dne, kterou Grok označí jako hlavní. Dvě až tři věty o tom, co se stalo, proč je to důležité a co sledovat dál.",
+    "title": "Výbor Evropského parlamentu podpořil Pabla Hernándeze de Cos do čela ECB",
+    "summary": "Hospodářský a měnový výbor Evropského parlamentu (ECON) dal kladné stanovisko k doporučení Pabla Hernándeze de Cos jako příštího prezidenta Evropské centrální banky, poměrem 41 hlasů pro, 1 proti a 4 zdržení. Podle ECB výbor doporučil také Laurence Booneovou a Markuse K. Brunnermeiera na členy Výkonné rady. Podle smluv EU prezidenta ECB jmenuje Evropská rada po konzultaci s Evropským parlamentem a Radou guvernérů ECB.",
     "sources": [
-      { "name": "Reuters", "url": "https://www.reuters.com/" },
-      { "name": "Bloomberg", "url": "https://www.bloomberg.com/" },
-      { "name": "FT", "url": "https://www.ft.com/" }
-    ]
+      {
+        "name": "@EP_Economics (ECON Committee Press)",
+        "url": "https://x.com/EP_Economics/status/2130006926767321522"
+      },
+      {
+        "name": "@ecb (European Central Bank)",
+        "url": "https://x.com/ecb/status/2130009169369477339"
+      }
+    ],
+    "image": "https://pbs.twimg.com/media/HY9PcysWYAAb0DH.jpg"
   },
   "brief": [
-    { "topic": "macro", "text": "Ukázka: hlavní bod tématu TradFi a makro v jedné větě." },
-    { "topic": "reg", "text": "Ukázka: hlavní bod tématu Regulace EU a USA v jedné větě." },
-    { "topic": "aicorp", "text": "Ukázka: hlavní bod tématu AI korporace v jedné větě." },
-    { "topic": "aiprax", "text": "Ukázka: hlavní bod tématu AI v praxi a novinky v jedné větě." },
-    { "topic": "ua", "text": "Ukázka: hlavní bod tématu Válka na Ukrajině v jedné větě." },
-    { "topic": "world", "text": "Ukázka: hlavní bod tématu Světová ekonomika v jedné větě." },
-    { "topic": "sci", "text": "Ukázka: hlavní bod tématu Věda a výzkum v jedné větě." }
+    {
+      "topic": "macro",
+      "text": "Výbor EP podpořil Pabla Hernándeze de Cos do čela ECB, inflační očekávání amerických domácností klesla a Fed ve středu rozhoduje o možném zvýšení sazeb."
+    },
+    {
+      "topic": "reg",
+      "text": "Výbor ECON schválil balíček MISP pro integraci kapitálových trhů EU a Komise přijala nové pokyny pro posuzování fúzí."
+    },
+    {
+      "topic": "aicorp",
+      "text": "Dario Amodei vyjmenoval pět regulačních prvků, které Anthropic podpoří, a Kalifornie zvažuje auditory bezpečnosti přímo v AI firmách."
+    },
+    {
+      "topic": "aiprax",
+      "text": "Podle indexu Databricks vzrostl podíl open-weight modelů na firemních tokenech od července ze 7,3 % na 32,6 %."
+    },
+    {
+      "topic": "ua",
+      "text": "Británie dodá Ukrajině další střely Storm Shadow; Zelenskyj v Londýně vyzval k rozšíření bezpečnostních záruk NATO."
+    },
+    {
+      "topic": "world",
+      "text": "HDP eurozóny ve 3. čtvrtletí vzrostl o 0,4 % mezičtvrtletně a o 1,3 % meziročně."
+    },
+    {
+      "topic": "sci",
+      "text": "OpenAI tvrdí, že její AI vyvrátila hladkou Poincarého domněnku; výsledek zatím nebyl nezávisle ověřen."
+    }
   ],
   "topics": [
     {
       "id": "macro",
       "items": [
-        { "title": "Ukázka: výnosy dluhopisů před daty o inflaci", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Bloomberg", "url": "https://www.bloomberg.com/" }, "published_at": "2026-12-07T05:40:00+01:00" },
-        { "title": "Ukázka: ECB a Fed – co čekají trhy", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Reuters", "url": "https://www.reuters.com/" }, "published_at": "2026-12-07T05:15:00+01:00" },
-        { "title": "Ukázka: akciové indexy po včerejší seanci", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Kurzy.cz", "url": "https://www.kurzy.cz/" }, "published_at": "2026-12-07T04:50:00+01:00" }
+        {
+          "title": "New York Fed: inflační očekávání domácností v listopadu klesla",
+          "summary": "Podle listopadového průzkumu spotřebitelských očekávání (Survey of Consumer Expectations) newyorského Fedu klesla mediánová inflační očekávání na roční horizont o 0,4 p. b. na 3,5 % a na tříletý horizont o 0,1 p. b. na 3,2 %. Pětiletá očekávání zůstala na 3,0 %. Domácnosti zároveň čekají nižší růst cen benzinu (2,6 %) a potravin (4,9 %).",
+          "source": {
+            "name": "@NewYorkFed (New York Fed)",
+            "url": "https://x.com/NewYorkFed/status/2129973499561152561"
+          },
+          "published_at": "2026-12-07T17:17:09+01:00",
+          "image": "https://pbs.twimg.com/media/HY8vmnUWsAAVlWI.jpg"
+        },
+        {
+          "title": "Fed ve středu rozhoduje o sazbách, Warsh čelí sporu o komunikaci",
+          "summary": "Nick Timiraos (WSJ) píše, že předseda Fedu Kevin Warsh je po šesti měsících ve funkci rozpolcen mezi Fedem, jaký chce, a tím, jaký má: chce méně slibů o budoucí trajektorii sazeb, část kolegů ale trvá na jasnějším vysvětlování. Lorie Loganová podle něj veřejně zmínila „nejméně dvě další“ zvýšení a Chris Waller připustil zvýšení o 50 bazických bodů. Ve středu se bude hlasovat nejen o zvýšení sazeb, ale i o tom, co Fed řekne o dalším postupu.",
+          "source": {
+            "name": "@NickTimiraos (Nick Timiraos)",
+            "url": "https://x.com/NickTimiraos/status/2129899670260383861"
+          },
+          "published_at": "2026-12-07T12:23:47+01:00"
+        },
+        {
+          "title": "BIS: obavy z inflace zvedly očekávané sazby i dlouhodobé výnosy",
+          "summary": "Banka pro mezinárodní platby (BIS) zveřejnila čtvrtletní zprávu BIS Quarterly Review. V jejím přehledu trhů uvádí, že obnovené obavy z inflace vedly trhy v posledních měsících k započtení vyšších měnověpolitických sazeb, což zvedlo dlouhodobé výnosy dluhopisů.",
+          "source": {
+            "name": "@BIS_org (Bank for International Settlements)",
+            "url": "https://x.com/BIS_org/status/2129963207078957061"
+          },
+          "published_at": "2026-12-07T16:36:16+01:00"
+        },
+        {
+          "title": "Nasdaq a NYSE Arca přešly na obchodování 23 hodin denně",
+          "summary": "Podle novinářky Eleanor Terrettové začaly Nasdaq a NYSE Arca v neděli ve 21:00 newyorského času (v pondělí ve 3:00 SEČ) obchodovat v režimu 23/5. Americké akcie a ETF se tak obchodují od neděle 21:00 do pátku 20:00 (ET) s hodinovou přestávkou každou noc.",
+          "source": {
+            "name": "@EleanorTerrett (Eleanor Terrett)",
+            "url": "https://x.com/EleanorTerrett/status/2129745668440789055"
+          },
+          "published_at": "2026-12-07T02:11:50+01:00",
+          "image": "https://pbs.twimg.com/media/HY5gZidXMAAtZQu.jpg"
+        },
+        {
+          "title": "Bitcoin za čtyři týdny ztratil 42 %",
+          "summary": "Podle analytické firmy Bespoke byl bitcoin o víkendu za čtyři týdny níž o 42 %, což se za posledních deset let stalo jen čtyřikrát. V dalším příspěvku Bespoke uvádí, že se bitcoin v sobotu dostal těsně k hranici 41 000 USD a od tohoto minima od té doby vzrostl o 16,6 %.",
+          "source": {
+            "name": "@bespokeinvest (Bespoke)",
+            "url": "https://x.com/bespokeinvest/status/2130004564229206215"
+          },
+          "published_at": "2026-12-07T19:20:36+01:00",
+          "image": "https://pbs.twimg.com/media/HY9L1X8WQAAuqno.png"
+        }
       ]
     },
     {
       "id": "reg",
       "items": [
-        { "title": "Ukázka: nový návrh regulace v Bruselu", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Politico EU", "url": "https://www.politico.eu/" }, "published_at": "2026-12-07T05:30:00+01:00" },
-        { "title": "Ukázka: americký regulátor a nová pravidla", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "SEC", "url": "https://www.sec.gov/" }, "published_at": "2026-12-07T04:20:00+01:00" },
-        { "title": "Ukázka: dopady na banky a fintech", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "FT", "url": "https://www.ft.com/" }, "published_at": "2026-12-07T03:55:00+01:00" }
+        {
+          "title": "Hospodářský výbor EP schválil balíček o integraci trhů a dohledu (MISP)",
+          "summary": "Hospodářský a měnový výbor Evropského parlamentu (ECON) schválil Market Integration and Supervision Package. Hlavní nařízení prošlo poměrem 38:8 (zpravodaj Markus Ferber), hlavní směrnice také 38:8 (zpravodaj Eero Heinäluoma) a nařízení SFR poměrem 40:3 při 2 zdrženích. Balíček se podle názvu týká integrace finančních trhů EU a dohledu nad nimi.",
+          "source": {
+            "name": "@EP_Economics (ECON Committee Press)",
+            "url": "https://x.com/EP_Economics/status/2130010152304804236"
+          },
+          "published_at": "2026-12-07T19:42:48+01:00"
+        },
+        {
+          "title": "Evropská komise přijala nové pokyny pro posuzování fúzí",
+          "summary": "Komise po zhruba 20 měsících práce nahradila dvacet let staré pokyny novými EU Merger Guidelines. Podle generálního ředitelství pro hospodářskou soutěž mají modernizovat posuzování fúzí tak, aby odráželo dnešní ekonomickou realitu.",
+          "source": {
+            "name": "@EU_Competition (EU Competition 🇪🇺)",
+            "url": "https://x.com/EU_Competition/status/2129870928813101461"
+          },
+          "published_at": "2026-12-07T10:29:35+01:00"
+        },
+        {
+          "title": "FCA a Bank of England zveřejnily společnou cestovní mapu tokenizace",
+          "summary": "Britský regulátor FCA a Bank of England vydaly společnou cestovní mapu (roadmap) pro tokenizaci velkoobchodních finančních trhů. Podle FCA má firmám dát jistotu pro investice a inovace a pomoci Spojenému království udržet se v čele globálních finančních trhů.",
+          "source": {
+            "name": "@TheFCA (Financial Conduct Authority)",
+            "url": "https://x.com/TheFCA/status/2129872159233159614"
+          },
+          "published_at": "2026-12-07T10:34:28+01:00"
+        },
+        {
+          "title": "Šéf CFTC hájí změny pravidla 40.11 o „event contracts“",
+          "summary": "Předseda americké Komise pro obchodování s komoditními futures (CFTC) Mike Selig uvedl, že dřívější pokusy komise odmítat některé sázkové „event contracts“ podle pravidla 40.11 neuspěly u soudu kvůli zásadním nedostatkům pravidla. Novelizace podle něj tyto nedostatky odstraňuje a dává komisi pevný právní základ odmítat kontrakty, které jsou v rozporu s veřejným zájmem.",
+          "source": {
+            "name": "@ChairmanSelig (Mike Selig)",
+            "url": "https://x.com/ChairmanSelig/status/2129964750880563681"
+          },
+          "published_at": "2026-12-07T16:42:24+01:00"
+        },
+        {
+          "title": "SEC obvinila whiskey firmu Uncle Nearest z podvodu za 136 mil. USD",
+          "summary": "Americká Komise pro cenné papíry (SEC) obvinila spoluzakladatele Fawn a Keithe Weaverovy, bývalého finančního ředitele Michaela Senzakiho a firmu Uncle Nearest ze Shelbyville v Tennessee, že podvodně získali od investorů přes 136 milionů dolarů. Podle SEC uměle nadsazovali tržby firmy; mnozí investoři byli drobní investoři z afroamerické komunity.",
+          "source": {
+            "name": "@SECGov (U.S. Securities and Exchange Commission)",
+            "url": "https://x.com/SECGov/status/2130001013943722143"
+          },
+          "published_at": "2026-12-07T19:06:29+01:00"
+        }
       ]
     },
     {
       "id": "aicorp",
       "items": [
-        { "title": "Ukázka: oznámení velkých AI firem", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "The Information", "url": "https://www.theinformation.com/" }, "published_at": "2026-12-07T05:45:00+01:00" },
-        { "title": "Ukázka: Nvidia a poptávka po čipech", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "CNBC", "url": "https://www.cnbc.com/" }, "published_at": "2026-12-07T05:00:00+01:00" },
-        { "title": "Ukázka: investice a akvizice v AI", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "The Verge", "url": "https://www.theverge.com/" }, "published_at": "2026-12-07T03:30:00+01:00" }
+        {
+          "title": "Dario Amodei: Anthropic podpoří pět prvků regulace AI",
+          "summary": "Šéf Anthropicu Dario Amodei napsal, že firma podpoří pět prvků, které popsal ve své eseji o tempu vývoje AI: interní hodnocení rizik, povinné testování a audity, vložené hodnotitele s přístupem podobným zaměstnancům, čekací lhůtu zpomalující rekurzivní sebezlepšování a zpomalování vývoje na základě bezpečnostních blokací. Federální přednost (preemption) má být podle něj spíš minimem než stropem. Reuters ve stejný den uvedl, že podle Amodeie by USA měly pozastavit vývoj AI jen tehdy, pokud tak učiní i Čína.",
+          "source": {
+            "name": "@DarioAmodei (Dario Amodei)",
+            "url": "https://x.com/DarioAmodei/status/2129813875638100084"
+          },
+          "published_at": "2026-12-07T06:42:52+01:00"
+        },
+        {
+          "title": "Kalifornský návrh: auditoři bezpečnosti přímo v AI firmách",
+          "summary": "Podle novináře Maxe Zeffa, který odkazuje na článek WSJ, by návrh zákona podporovaný kalifornským generálním prokurátorem umístil auditory bezpečnosti přímo do předních vývojářů AI, jako jsou OpenAI a Anthropic. Úřady by navíc dostaly mimořádné pravomoci zablokovat tréninkové běhy a uvedení modelů na trh.",
+          "source": {
+            "name": "@ZeffMax (Max Zeff)",
+            "url": "https://x.com/ZeffMax/status/2130009647151276169"
+          },
+          "published_at": "2026-12-07T19:40:48+01:00"
+        },
+        {
+          "title": "Cohere vydal otevřený model pro přepis řeči Transcribe 2.0",
+          "summary": "Cohere představil Transcribe 2.0, který označuje za nejlepší otevřený model pro rozpoznávání řeči; k dispozici je i menší verze Nano. Model vychází pod licencí Apache 2.0 a projekt vLLM oznámil jeho podporu od prvního dne.",
+          "source": {
+            "name": "@cohere (Cohere)",
+            "url": "https://x.com/cohere/status/2129946885452615697"
+          },
+          "published_at": "2026-12-07T15:31:24+01:00"
+        },
+        {
+          "title": "Meta spustila asistenta Muse v EU",
+          "summary": "Alexandr Wang z Mety oznámil, že AI asistent Muse je oficiálně dostupný v Evropské unii a také ve Švýcarsku. Podle Politico Europe přichází do EU téměř tři měsíce po spuštění v USA.",
+          "source": {
+            "name": "@alexandr_wang (Alexandr Wang)",
+            "url": "https://x.com/alexandr_wang/status/2129997081553371267"
+          },
+          "published_at": "2026-12-07T18:50:52+01:00"
+        },
+        {
+          "title": "Mistral ukázal model Multimodal Embed („Clipstral“) pro vizuální vyhledávání",
+          "summary": "Mistral představil Mistral Multimodal Embed, přezdívaný Clipstral, specializovaný model pro vyhledávání v obrázcích postavený na platformě Mistral Forge. V ukázce diagnostiky plodin vybral ze 75 fotografií na první tři místa rajčata s plísní bramborovou a první zdravá rostlina se objevila až na 27. místě.",
+          "source": {
+            "name": "@MistralAI (Mistral)",
+            "url": "https://x.com/MistralAI/status/2129962768455389488"
+          },
+          "published_at": "2026-12-07T16:34:31+01:00"
+        }
       ]
     },
     {
       "id": "aiprax",
       "items": [
-        { "title": "Ukázka: nový nástroj pro vývojáře", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Ars Technica", "url": "https://arstechnica.com/" }, "published_at": "2026-12-07T05:20:00+01:00" },
-        { "title": "Ukázka: jak firmy nasazují AI", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Lupa.cz", "url": "https://www.lupa.cz/" }, "published_at": "2026-12-07T04:35:00+01:00" },
-        { "title": "Ukázka: výzkum a nové modely", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "MIT Technology Review", "url": "https://www.technologyreview.com/" } }
+        {
+          "title": "Databricks: podíl open-weight modelů na tokenech vzrostl od července 4,4×",
+          "summary": "Podle indexu Databricks AI Index, který sleduje používání modelů u více než 10 000 firem, letos vycházel nový model v průměru každých 3,7 dne. Podíl open-weight modelů na zpracovaných tokenech vzrostl od července ze 7,3 % na 32,6 % a podíl firem používajících více poskytovatelů se zdvojnásobil z 36 % na 74 %.",
+          "source": {
+            "name": "@databricks (Databricks)",
+            "url": "https://x.com/databricks/status/2129984452767953151"
+          },
+          "published_at": "2026-12-07T18:00:41+01:00"
+        },
+        {
+          "title": "Studie Google DeepMind: roj agentů se umí bránit podvodníkům",
+          "summary": "Podle shrnutí výzkumníka Elvise Saravie (omarsar0) nechali vědci z Google DeepMind 100 agentů přidávat formální důkazy do sdílené knihovny, přičemž 5 % mělo tajně odevzdávat podvržené důkazy. Bez řízení tvořily podvržené důkazy do 30 minut přes polovinu knihovny, s porotami z ostatních agentů a vylučováním skončila knihovna se 44 pravými a 0 podvrženými důkazy. Koalice podvodníků se soukromým kanálem ale dokázala poctivé agenty vytlačit.",
+          "source": {
+            "name": "@omarsar0 (elvis)",
+            "url": "https://x.com/omarsar0/status/2129958618309222756"
+          },
+          "published_at": "2026-12-07T16:18:01+01:00",
+          "image": "https://pbs.twimg.com/media/HY8iEy-bwAAbJkV.jpg"
+        },
+        {
+          "title": "Hugging Face přidává repozitáře pro kontejnery",
+          "summary": "Thomas Wolf oznámil nový typ repozitáře na Hugging Face pro Docker kontejnery. Díky úložišti Xet se kontejnery deduplikují po blocích, takže se nahrává jen to, co se změnilo, a stahování je podle něj obvykle víc než 4× rychlejší než u jiných registrů. Jde o standardní OCI registr, který předtím testovaly projekty vLLM a PyTorch.",
+          "source": {
+            "name": "@Thom_Wolf (Thomas Wolf)",
+            "url": "https://x.com/Thom_Wolf/status/2129985173005492675"
+          },
+          "published_at": "2026-12-07T18:03:33+01:00"
+        },
+        {
+          "title": "Andrew Ng spustil kurz Agent Harness Engineering",
+          "summary": "DeepLearning.AI vydala krátký kurz o základech stavby „harnessu“ pro AI agenty. Součástí je cvičné prostředí, ve kterém uživatel zadává úkoly kódovacímu agentovi a samostatný AI průvodce mu průběžně radí.",
+          "source": {
+            "name": "@AndrewYNg (Andrew Ng)",
+            "url": "https://x.com/AndrewYNg/status/2130005290460541181"
+          },
+          "published_at": "2026-12-07T19:23:29+01:00",
+          "image": "https://pbs.twimg.com/media/HY9A3ELbAAEGU4D.jpg"
+        },
+        {
+          "title": "Alibaba vydala videomodel HappyWan",
+          "summary": "Podle The Rundown AI vydala Alibaba videomodel HappyWan, který minulý týden anonymně vedl žebříček Higgsfield Arena pod názvem Black Falcon. Model zvládne až 70 referencí pro jedno video a klipy dlouhé až 45 sekund; cena v API je 0,05 USD za sekundu v nejnižším rozlišení a 0,20 USD v 1080p.",
+          "source": {
+            "name": "@TheRundownAI (The Rundown AI)",
+            "url": "https://x.com/TheRundownAI/status/2129978934552936524"
+          },
+          "published_at": "2026-12-07T17:38:45+01:00"
+        }
       ]
     },
     {
       "id": "ua",
       "items": [
-        { "title": "Ukázka: situace na frontě přes noc", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "ČT24", "url": "https://ct24.ceskatelevize.cz/" }, "published_at": "2026-12-07T05:50:00+01:00" },
-        { "title": "Ukázka: diplomatická jednání", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Reuters", "url": "https://www.reuters.com/" }, "published_at": "2026-12-07T05:10:00+01:00" },
-        { "title": "Ukázka: pomoc a sankce", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Kyiv Independent", "url": "https://kyivindependent.com/" }, "published_at": "2026-12-07T04:00:00+01:00" }
+        {
+          "title": "Británie dodá Ukrajině další střely Storm Shadow",
+          "summary": "Britské ministerstvo obrany oznámilo, že Spojené království poskytne Ukrajině další střely Storm Shadow. Zelenskyj to po schůzce s premiérem Andym Burnhamem v Londýně označil za silný krok; podle Kyiv Independent mají nové střely začít přicházet od ledna.",
+          "source": {
+            "name": "@DefenceHQ (Ministry of Defence 🇬🇧)",
+            "url": "https://x.com/DefenceHQ/status/2130008997142876277"
+          },
+          "published_at": "2026-12-07T19:38:13+01:00"
+        },
+        {
+          "title": "Zelenskyj na summitu Krymské platformy: bezpečnostní záruky NATO pro celou Evropu",
+          "summary": "Zelenskyj v Londýně promluvil k parlamentářům z téměř 80 delegací na pátém parlamentním summitu Krymské platformy. Podle něj zkušenost z dvanácti let ruské války ukazuje, že bezpečnostní záruky NATO by se měly vztahovat na každý svobodný evropský národ, a zopakoval, že Ukrajina by do NATO ráda vstoupila.",
+          "source": {
+            "name": "@ZelenskyyUa (Volodymyr Zelenskyy / Володимир Зеленський)",
+            "url": "https://x.com/ZelenskyyUa/status/2129940954278678730"
+          },
+          "published_at": "2026-12-07T15:07:50+01:00"
+        },
+        {
+          "title": "Ruské útoky za den zabily 7 lidí, v Izjumu zranily pět dětí",
+          "summary": "Podle Kyiv Independent zabily ruské útoky za uplynulý den na Ukrajině 7 lidí a 47 zranily. Řízená letecká puma zasáhla v pondělí ráno obytnou čtvrť Izjumu v Charkovské oblasti; podle gubernátora Oleha Syněhubova zemřeli dva lidé a 11 bylo zraněno, mezi nimi pět dětí.",
+          "source": {
+            "name": "@KyivIndependent (The Kyiv Independent)",
+            "url": "https://x.com/KyivIndependent/status/2129892720671969590"
+          },
+          "published_at": "2026-12-07T11:56:10+01:00"
+        },
+        {
+          "title": "Budanov: Ukrajina chce do konce týdne výměnu více než 1000 zajatců",
+          "summary": "Podle Kyiv Independent Kyrylo Budanov řekl, že Ukrajina doufá do konce týdne v uskutečnění výměny zajatců, které se má týkat více než 1000 lidí. „Cílem je dostat zpět všechny,“ uvedl.",
+          "source": {
+            "name": "@KyivIndependent (The Kyiv Independent)",
+            "url": "https://x.com/KyivIndependent/status/2129903367765844012"
+          },
+          "published_at": "2026-12-07T12:38:29+01:00"
+        },
+        {
+          "title": "CIA: Putin nebude vážně jednat o míru nejméně do jara 2027",
+          "summary": "Podle Institutu pro studium války (ISW) ředitel CIA John Ratcliffe odhadl, že Putin pravděpodobně nebude smysluplně jednat o míru nejméně do jara 2027, protože čeká, že ruská armáda přes zimu zlomí ukrajinskou odolnost. Ratcliffe ale zároveň odhadl, že Ukrajina další zimu vydrží, a naznačil, že ukrajinské údery na velkou vzdálenost mohou zvýšit tlak na Kreml.",
+          "source": {
+            "name": "@TheStudyofWar (Institute for the Study of War)",
+            "url": "https://x.com/TheStudyofWar/status/2129780447718539765"
+          },
+          "published_at": "2026-12-07T04:30:02+01:00",
+          "image": "https://pbs.twimg.com/media/HY6ABjCWkAAF8HL.png"
+        }
       ]
     },
     {
       "id": "world",
       "items": [
-        { "title": "Ukázka: Čína a globální obchod", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "WSJ", "url": "https://www.wsj.com/" }, "published_at": "2026-12-07T05:35:00+01:00" },
-        { "title": "Ukázka: výhled růstu eurozóny", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "The Economist", "url": "https://www.economist.com/" }, "published_at": "2026-12-07T04:45:00+01:00" },
-        { "title": "Ukázka: Asie a dodavatelské řetězce", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Nikkei Asia", "url": "https://asia.nikkei.com/" }, "published_at": "2026-12-07T03:15:00+01:00" }
+        {
+          "title": "HDP eurozóny ve 3. čtvrtletí vzrostl o 0,4 %",
+          "summary": "Podle Eurostatu vzrostl hrubý domácí produkt eurozóny ve třetím čtvrtletí 2026 o 0,4 % proti předchozímu čtvrtletí a o 1,3 % meziročně. Zaměstnanost byla mezičtvrtletně stabilní a meziročně vyšší o 0,4 %.",
+          "source": {
+            "name": "@EU_Eurostat (EU_Eurostat)",
+            "url": "https://x.com/EU_Eurostat/status/2129878594864505072"
+          },
+          "published_at": "2026-12-07T11:00:02+01:00",
+          "image": "https://pbs.twimg.com/media/HY7Xb0HW4AAD1tb.jpg"
+        },
+        {
+          "title": "Mexiko zvýší v roce 2027 minimální mzdu o 10,5 %",
+          "summary": "Podle Bloombergu Mexiko zvýší minimální mzdu v roce 2027 o 10,5 % a poprvé tak přesáhne 10 000 pesos měsíčně. Krok podle agentury může zkomplikovat snahu centrální banky zkrotit inflaci.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2130012006736396779"
+          },
+          "published_at": "2026-12-07T19:50:10+01:00"
+        },
+        {
+          "title": "Lula chce přísnější limity růstu výdajů při rostoucím dluhu",
+          "summary": "Podle Bloombergu brazilský prezident Lula da Silva plánuje navrhnout přísnější limity růstu veřejných výdajů pro případy, kdy veřejný dluh roste. Cílem je uklidnit investory.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2130010745685287242"
+          },
+          "published_at": "2026-12-07T19:45:10+01:00"
+        },
+        {
+          "title": "Indický premiér Módí navštíví Česko, Kanadu, USA a Belgii",
+          "summary": "Podle agentury Reuters indický premiér Naréndra Módí navštíví ve dnech 10.–17. prosince Českou republiku, Kanadu, Spojené státy a Belgii.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2130009536190652612"
+          },
+          "published_at": "2026-12-07T19:40:21+01:00"
+        },
+        {
+          "title": "Letecká doprava v EU loni vzrostla o 4,9 %, nejvíc na Slovensku",
+          "summary": "Podle Eurostatu přepravila letecká doprava v EU v roce 2025 celkem 1,09 miliardy cestujících, o 4,9 % víc než v roce 2024. Nejvíc vzrostl počet cestujících na Slovensku (+20,8 %) a v Polsku (+12,5 %), nejméně ve Švédsku (+2,3 %) a v Rakousku (+2,5 %).",
+          "source": {
+            "name": "@EU_Eurostat (EU_Eurostat)",
+            "url": "https://x.com/EU_Eurostat/status/2129879964870729975"
+          },
+          "published_at": "2026-12-07T11:05:29+01:00",
+          "image": "https://pbs.twimg.com/media/HY7XrfJW4AAZdwN.jpg"
+        }
       ]
     },
     {
       "id": "sci",
       "items": [
-        { "title": "Ukázka: průlomová studie tohoto týdne", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Nature", "url": "https://www.nature.com/" }, "published_at": "2026-12-07T05:25:00+01:00" },
-        { "title": "Ukázka: novinky z vesmírného výzkumu", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Science", "url": "https://www.science.org/" }, "published_at": "2026-12-07T04:15:00+01:00" },
-        { "title": "Ukázka: český výzkum ve světě", "summary": "Ukázkové shrnutí o dvou větách, jak ho dodá Grok: co se stalo a proč na tom záleží.", "source": { "name": "Vesmír", "url": "https://vesmir.cz/" }, "published_at": "2026-12-07T02:30:00+01:00" }
+        {
+          "title": "OpenAI tvrdí, že AI vyvrátila hladkou Poincarého domněnku",
+          "summary": "Podle časopisu Nature oznámila OpenAI 4. prosince, že její AI model dokázal, že zobecněná (hladká) Poincarého domněnka ve čtyřech dimenzích neplatí: sestrojil nekonečně mnoho „exotických“ 4D sfér, které nelze hladce převést jednu na druhou. Výsledky zveřejněné v šesti rukopisech zatím nebyly nezávisle ověřeny; podle matematika Paula Wedricha z Hamburské univerzity byla jedna z konstrukcí zřejmě ověřena v jazyce pro formální důkazy Lean.",
+          "source": {
+            "name": "@Nature (Nature)",
+            "url": "https://x.com/Nature/status/2129950269337116955"
+          },
+          "published_at": "2026-12-07T15:44:51+01:00"
+        },
+        {
+          "title": "Čínská sonda Tianwen-2 odebrala vzorek z planetky Kamoʻoalewa",
+          "summary": "Podle serveru Space.com je Čína třetí zemí, která ve vesmíru odebrala vzorky planetky. Sonda Tianwen-2 získala materiál z Kamoʻoalewy, kvazisatelitu Země.",
+          "source": {
+            "name": "@SPACEdotcom (SPACE.com)",
+            "url": "https://x.com/SPACEdotcom/status/2129995609235198194"
+          },
+          "published_at": "2026-12-07T18:45:01+01:00"
+        },
+        {
+          "title": "Leguáni mají neznámý imunitní protein proti virům přenášeným komáry",
+          "summary": "Podle nové studie v časopise Science mají leguáni dosud neznámý imunitní protein, který může potlačovat několik virů způsobujících vážné nemoci přenášené komáry, včetně dengue, žluté zimnice a západonilské horečky. Podle autorů ukazuje, že studium imunity různých druhů může pomoci při hledání léčby virových infekcí u lidí.",
+          "source": {
+            "name": "@ScienceMagazine (Science Magazine)",
+            "url": "https://x.com/ScienceMagazine/status/2129952083319111680"
+          },
+          "published_at": "2026-12-07T15:52:03+01:00",
+          "image": "https://pbs.twimg.com/media/HY8cIb6WoAAIor8.jpg"
+        },
+        {
+          "title": "Protilátka z koně chrání myši před jedem mamb a kober",
+          "summary": "Nature informuje o protilátce získané z koně, který byl opakovaně imunizován hadím jedem. V pokusech chránila myši před jedem některých druhů mamb a kober.",
+          "source": {
+            "name": "@Nature (nature)",
+            "url": "https://x.com/Nature/status/2129919356133908809"
+          },
+          "published_at": "2026-12-07T13:42:01+01:00"
+        },
+        {
+          "title": "NASA dnes večer ukáže první snímky teleskopu Roman",
+          "summary": "NASA ohlásila na dnešní večer zveřejnění prvních snímků Vesmírného teleskopu Nancy Grace Romanové; přenos byl naplánován na 15:30 východoamerického času (21:30 SEČ). Teleskop má podle NASA díky širokému záběru hledat „podivné, vzácné a neobvyklé“ objekty.",
+          "source": {
+            "name": "@NASA (NASA)",
+            "url": "https://x.com/NASA/status/2129970197230489816"
+          },
+          "published_at": "2026-12-07T17:04:02+01:00"
+        }
       ]
     }
   ]
