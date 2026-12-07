@@ -60,7 +60,6 @@ ${canonical ? `<link rel="canonical" href="${esc(canonical)}">\n<meta property="
     <a class="site-brand" href="${root}">${MARK}<span>info4me<span class="tld">.cz</span></span></a>
     <nav class="site-nav" aria-label="Hlavní navigace">
       <a href="${root}"${cur('today')}>${navLabel}</a>
-      <a href="${active === 'today' ? '#temata' : `${root}#temata`}">Témata</a>
       <a class="site-start" href="${root}archiv/"${cur('archive')}>Archiv ${ARROW}</a>
     </nav>
   </div>
