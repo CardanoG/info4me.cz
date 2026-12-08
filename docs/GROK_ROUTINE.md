@@ -42,7 +42,7 @@ Seznam přesně odpovídá `config/topics.json`. Pořadí na webu určuje tento 
 | `ua` | Válka na Ukrajině | Fronta, diplomacie, pomoc |
 | `world` | Světová ekonomika | Růst, obchod, regiony |
 | `sci` | Věda a výzkum | Objevy, studie, vesmír, medicína |
-| `sport` | Sport: Premier League a LaLiga | Ranní novinky z anglické Premier League a španělské LaLigy |
+| `sport` | Sport | Ranní novinky z anglické Premier League a španělské LaLigy |
 
 ---
 
@@ -122,7 +122,7 @@ TÉMATA (použij jen tato id, v JSONu je uveď přesně):
 - ua: Válka na Ukrajině – fronta, diplomacie, pomoc
 - world: Světová ekonomika – růst, obchod, regiony
 - sci: Věda a výzkum – objevy, studie, vesmír, medicína
-- sport: Sport: Premier League a LaLiga – ranní novinky z anglické Premier League a španělské LaLigy
+- sport: Sport – ranní novinky z anglické Premier League a španělské LaLigy
 
 PRAVIDLA:
 1. Pouze zprávy z posledních 24 hodin.

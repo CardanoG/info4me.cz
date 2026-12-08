@@ -18,6 +18,11 @@
         var on = p.getAttribute('data-topic') === id;
         p.classList.toggle('tab-on', on);
         p.setAttribute('aria-pressed', on ? 'true' : 'false');
+        if (on) {
+          // The tabs are one scrollable row: keep the active one visible.
+          var r = p.getBoundingClientRect(), b = bar.getBoundingClientRect();
+          if (r.left < b.left || r.right > b.right) bar.scrollLeft += r.left - b.left - 4;
+        }
       });
     };
 
