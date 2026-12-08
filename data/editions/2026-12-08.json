@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T04:18:56+01:00",
+  "generated_at": "2026-12-08T07:59:10+01:00",
   "headline": {
     "topic": "macro",
     "title": "Nvidia a Tesla stáhly Wall Street dolů, Nvidia stále nepodala čtvrtletní výkaz",
@@ -52,6 +52,10 @@
     {
       "topic": "sci",
       "text": "NASA ukázala první snímky teleskopu Nancy Grace Roman, ozonová díra nad Antarktidou se uzavřela jako třetí největší v historii a BepiColombo míří k oddělení sond u Merkuru."
+    },
+    {
+      "topic": "sport",
+      "text": "Sevilla rozdrtila Málagu 6:1, regulátor zkoumá způsobilost vedení Manchesteru City po zveřejnění 958stránkového verdiktu a investice 1892 Holdings do Liverpoolu získala regulační schválení."
     }
   ],
   "topics": [
@@ -1077,6 +1081,146 @@
             "url": "https://x.com/ScienceNews/status/2130063603529060683"
           },
           "published_at": "2026-12-07T23:15:12+01:00"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "items": [
+        {
+          "title": "Sevilla rozdrtila v andaluském derby Málagu 6:1 a drží páté místo v LaLize",
+          "summary": "V utkání LaLigy na stadionu Ramón Sánchez-Pizjuán zvítězila Sevilla nad Málagou 6:1, výsledek potvrdil oficiální účet LaLigy. Podle El Partidazo de COPE skórovali za Sevillu dvakrát Vargas (8. a 68. minuta), dále Suazo (30.), Fofana (50.), Peque (81.) a Isaac Romero (85.); branku Málagy ve 13. minutě uvádí jako vlastní gól Salase. EFE dodává, že Málaga prohrála popáté v řadě a má už 34 inkasovaných gólů, a podle Marcy je Málaga trenéra Funese jediným klubem z pěti velkých evropských lig, který stále nevyhrál.",
+          "source": {
+            "name": "@LaLiga (LALIGA)",
+            "url": "https://x.com/LaLiga/status/2130058708616954188"
+          },
+          "published_at": "2026-12-07T22:55:45+01:00"
+        },
+        {
+          "title": "Verdikt k Manchesteru City: regulátor zkoumá způsobilost vedení klubu",
+          "summary": "Nezávislý fotbalový regulátor (IFR) zahájil „formální posuzování způsobilosti“ vedoucích představitelů Manchesteru City, které jmenuje rozhodnutí nezávislé komise Premier League. Premier League v neděli odpoledne zveřejnila úplný 958stránkový dokument komise, podle něhož je City vinen z více než 100 porušení finančních pravidel ligy. Podle verdiktu klíčové osoby v klubu v letech 2009–2018 provozovaly systém „fiktivních plateb“, který uměle navyšoval příjmy a snižoval náklady o více než 900 milionů liber; jako silně zapletení jsou jmenováni předseda klubu Chaldún al-Mubárak, generální ředitel City Football Group Ferran Soriano a člen představenstva Simon Pearce.",
+          "source": {
+            "name": "@TheAthleticFC (The Athletic | Football)",
+            "url": "https://x.com/TheAthleticFC/status/2129942758857085167"
+          },
+          "published_at": "2026-12-07T15:15:00+01:00"
+        },
+        {
+          "title": "Liverpool: menšinová investice 1892 Holdings získala potřebná regulační schválení",
+          "summary": "Liverpool FC v pondělí oznámil, že strategická menšinová investice společnosti 1892 Holdings získala potřebná regulační schválení. ESPN FC uvádí, že konsorcium, jehož součástí je zakladatel Amazonu Jeff Bezos, tak může dokončit nákup 38 % klubu. Podle ESPN se neočekává, že by Bezos zasedl v představenstvu Liverpoolu.",
+          "source": {
+            "name": "@LFC (Liverpool FC)",
+            "url": "https://x.com/LFC/status/2129893977054916906"
+          },
+          "published_at": "2026-12-07T12:01:10+01:00"
+        },
+        {
+          "title": "Leny Yoro bude několik týdnů chybět, United viní Premier League z nedostatku času na přípravu",
+          "summary": "Obránce Manchesteru United Leny Yoro bude podle The Athletic pravděpodobně několik týdnů mimo hru kvůli zranění, které utrpěl v úvodu sobotního utkání s Coventry; to začalo v 16:35 místo ve 15:00, protože protestující zablokovali týmový autobus United. Klub se podle zdrojů domnívá, že ke zranění přispěl nedostatek času na rozcvičení, a je rozhořčený, že představitelé Premier League odmítli jeho žádost o více času na přípravu. Trenér Mauricio Pochettino řekl, že je z přístupu ligy „velmi zklamaný“: „Je to velmi smutné, protože teď přicházíme o hráče.“",
+          "source": {
+            "name": "@TheAthleticFC (The Athletic | Football)",
+            "url": "https://x.com/TheAthleticFC/status/2129926126319333659"
+          },
+          "published_at": "2026-12-07T14:08:55+01:00"
+        },
+        {
+          "title": "Los 3. kola FA Cupu: Chelsea hostí Manchester United, Arsenal jede do Bradfordu",
+          "summary": "Premier League zveřejnila, s kým se utkají všechny její kluby ve 3. kole FA Cupu; hlavním lákadlem je duel Chelsea – Manchester United na Stamford Bridge, který potvrdila i oficiální Chelsea. Arsenal hraje venku v Bradfordu, Manchester City jede do Exeteru, Liverpool se utká s Nottinghamem Forest a Leeds hostí Crystal Palace. Zápasy se hrají o víkendu 9.–10. ledna.",
+          "source": {
+            "name": "@premierleague (Premier League)",
+            "url": "https://x.com/premierleague/status/2130016485519102203"
+          },
+          "published_at": "2026-12-07T20:07:58+01:00"
+        },
+        {
+          "title": "Celta: kapitán Iago Aspas má podezření na natržení zadního stehenního svalu",
+          "summary": "Celta ve své lékařské zprávě uvedla, že kapitán Iago Aspas má po akutní bolesti v zadní části stehna během pondělního tréninku „možné natržení vláken“ zadního stehenního svalu pravé nohy. Hráč podstoupí v příštích 24–48 hodinách zobrazovací vyšetření, které určí rozsah zranění. Podle El Partidazo de COPE bude Aspas chybět v Evropské lize.",
+          "source": {
+            "name": "@RCCelta (Celta)",
+            "url": "https://x.com/RCCelta/status/2129949072127582410"
+          },
+          "published_at": "2026-12-07T15:40:05+01:00"
+        },
+        {
+          "title": "Sevilla a Málaga odsoudily hromadnou rvačku ultras před andaluským derby",
+          "summary": "Sevilla FC v pondělí uvedla, že s ohledem na vážné incidenty, k nimž došlo ráno, odsuzuje a odmítá jakýkoli druh násilí, který podle klubu do fotbalu ani do společnosti nepatří. EFE po večerním utkání, které Sevilla vyhrála 6:1, informovala o „důrazném odsouzení“ hromadné rvačky mezi ultras ze strany obou klubů.",
+          "source": {
+            "name": "@SevillaFC (Sevilla FC)",
+            "url": "https://x.com/SevillaFC/status/2129946536687923583"
+          },
+          "published_at": "2026-12-07T15:30:01+01:00"
+        },
+        {
+          "title": "Spekulace: Haaland chce v roce 2027 jen do Barcelony",
+          "summary": "Podle rubriky fotbalových spekulací BBC Match of the Day má Erling Haaland říct svému okolí, aby nejednalo s žádnými kluby kromě Barcelony, protože v roce 2027 chce přestoupit jen do katalánského klubu. Jde o nepotvrzenou spekulaci, kterou BBC uvádí se slovy „said to“ („údajně“).",
+          "source": {
+            "name": "@BBCMOTD (Match of the Day)",
+            "url": "https://x.com/BBCMOTD/status/2130188140380029242"
+          },
+          "published_at": "2026-12-08T07:30:04+01:00"
+        },
+        {
+          "title": "Spekulace: Racing Santander se v Santanderu sešel s Loftusem-Cheekem",
+          "summary": "Podle informace El Partidazo de COPE podepsané redaktorem @agarciamuniz se anglický reprezentační záložník Ruben Loftus-Cheek sešel v Santanderu se sportovním ředitelem Racingu Chemou Aragónem. Hráči končí v červnu smlouva v AC Milán a Racing ho chce získat v zimním přestupovém období. Zpráva není oficiálně potvrzena.",
+          "source": {
+            "name": "@partidazocope (El Partidazo de COPE)",
+            "url": "https://x.com/partidazocope/status/2130077395327603196"
+          },
+          "published_at": "2026-12-08T00:10:00+01:00"
+        },
+        {
+          "title": "Flick o zranění Pedriho: „Před zápasem s Celtou neměl žádné potíže“",
+          "summary": "Trenér Barcelony Hansi Flick na tiskové konferenci před zápasem Ligy mistrů s Manchesterem City řekl, že Pedri před utkáním s Celtou žádné potíže neměl a že „je těžké takovému zranění předejít“. Dodal, že by nikdy nenutil hrát hráče, který je zraněný nebo má nějaký fyzický problém, a že při zápasech každé tři dny jsou zranění běžná.",
+          "source": {
+            "name": "@carrusel (Carrusel Deportivo)",
+            "url": "https://x.com/carrusel/status/2129916607250280852"
+          },
+          "published_at": "2026-12-07T13:31:05+01:00"
+        },
+        {
+          "title": "Valencia: Aliou Dieng má svalové zranění zadní strany stehna",
+          "summary": "Valencia CF zveřejnila lékařskou zprávu k záložníkovi Aliouovi Diengovi. Podle El Partidazo de COPE, který se na oficiální zprávu odvolává, jde o svalové zranění zadního stehenního svalu pravé nohy, které si hráč přivodil v zápase Copa del Rey proti Realu Jaén; jeho stav se bude dále sledovat.",
+          "source": {
+            "name": "@valenciacf (Valencia CF)",
+            "url": "https://x.com/valenciacf/status/2129979676030566816"
+          },
+          "published_at": "2026-12-07T17:41:42+01:00"
+        },
+        {
+          "title": "Maresca podle deníku Telegraph nemá ve smlouvě s Manchesterem City únikovou klauzuli pro případ sankcí",
+          "summary": "Podle novináře deníku The Telegraph Matta Lawa trenér Manchesteru City Enzo Maresca zřejmě nemá ve smlouvě žádné únikové klauzule pro případ sankcí ze strany Premier League. Formulace „is not believed to“ („nepředpokládá se“) znamená, že jde o nepotvrzenou informaci. The Athletic dříve v pondělí uvedl, že Maresca při nástupu do funkce v červnu s klubem o obviněních Premier League nemluvil; dostal tříletou smlouvu.",
+          "source": {
+            "name": "@Matt_Law_DT (Matt Law)",
+            "url": "https://x.com/Matt_Law_DT/status/2130014488619278843"
+          },
+          "published_at": "2026-12-07T20:00:02+01:00"
+        },
+        {
+          "title": "Manchester United: Mainoo byl nemocný, Martínez má drobný problém, Rashford se vrátil do tréninku",
+          "summary": "Trenér Manchesteru United Mauricio Pochettino podle Simona Stona řekl, že Harry Maguire pracoval uvnitř a jeho stav je třeba posoudit druhý den. Kobbie Mainoo byl nemocný a Lisandro Martínez má „malý problém“, u kterého Pochettino doufá, že se brzy vyřeší. Podle Roba Dawsona z ESPN se do tréninku zapojil i Luke Shaw a poprvé také Marcus Rashford.",
+          "source": {
+            "name": "@sistoney67 (Simon Stone)",
+            "url": "https://x.com/sistoney67/status/2129943263398531476"
+          },
+          "published_at": "2026-12-07T15:17:01+01:00"
+        },
+        {
+          "title": "Celta: Álvaro Núñez podstoupil operaci slepého střeva",
+          "summary": "Celta v lékařské zprávě oznámila, že její hráč Álvaro Núñez byl operován kvůli zánětu slepého střeva. Zákrok proběhl v pondělí ráno v nemocnici Povisa a klub hráči popřál brzké uzdravení.",
+          "source": {
+            "name": "@RCCelta (Celta)",
+            "url": "https://x.com/RCCelta/status/2129946591725224074"
+          },
+          "published_at": "2026-12-07T15:30:14+01:00"
+        },
+        {
+          "title": "Espanyol hledá v zimě defenzivního záložníka, brzdí ho omezený mzdový limit",
+          "summary": "Podle deníku Mundo Deportivo je zimní prioritou Espanyolu defenzivní záložník s dobrou technikou, kterým chce sportovní ředitel Monchi nahradit chybějící Calu a Moscarda. Nejdřív by ale klub musel uvolnit omezený mzdový limit, který mu zbyl po letním přestupovém období.",
+          "source": {
+            "name": "@mundodeportivo (Mundo Deportivo)",
+            "url": "https://x.com/mundodeportivo/status/2129995597989961737"
+          },
+          "published_at": "2026-12-07T18:44:58+01:00"
         }
       ]
     }
