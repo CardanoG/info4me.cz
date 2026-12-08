@@ -11,6 +11,7 @@ Osobní agregátor zpráv. Každé ráno v 6:00 dodá Grok souhrn zpráv ke stan
 5. Válka na Ukrajině
 6. Světová ekonomika – růst, obchod, regiony
 7. Věda a výzkum – objevy, studie, vesmír, medicína
+8. Sport: Premier League a LaLiga – ranní novinky z obou lig
 
 ## Struktura
 

@@ -22,7 +22,7 @@
       "$ref": "#/$defs/headline"
     },
     "brief": {
-      "description": "Briefing v kostce – jedna věta za téma (typicky 5–7 řádků). Volitelné.",
+      "description": "Briefing v kostce – jedna věta za téma (typicky 5–8 řádků). Volitelné.",
       "type": "array",
       "items": {
         "type": "object",
@@ -48,7 +48,7 @@
   },
   "$defs": {
     "topicId": {
-      "description": "Id tématu z config/topics.json (macro, reg, aicorp, aiprax, ua, world, sci).",
+      "description": "Id tématu z config/topics.json (macro, reg, aicorp, aiprax, ua, world, sci, sport).",
       "type": "string",
       "pattern": "^[a-z][a-z0-9_-]*$"
     },

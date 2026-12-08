@@ -42,6 +42,7 @@ Seznam přesně odpovídá `config/topics.json`. Pořadí na webu určuje tento 
 | `ua` | Válka na Ukrajině | Fronta, diplomacie, pomoc |
 | `world` | Světová ekonomika | Růst, obchod, regiony |
 | `sci` | Věda a výzkum | Objevy, studie, vesmír, medicína |
+| `sport` | Sport: Premier League a LaLiga | Ranní novinky z anglické Premier League a španělské LaLigy |
 
 ---
 
@@ -100,7 +101,7 @@ Vydání je **neplatné** a build/validace skončí chybou (kód 1) jen v těcht
 5. **Shrnutí:** 2 až 3 věty česky. Co se stalo, proč je to důležité, co sledovat dál.
 6. **Titulek:** česky, max. 300 znaků.
 7. **`headline`:** jedna nejdůležitější zpráva dne. Její `topic` musí být z tabulky v kapitole 2.
-8. **`brief`:** jedna věta za každé téma (typicky 7 řádků).
+8. **`brief`:** jedna věta za každé téma (typicky 8 řádků).
 9. **`published_at`:** ISO 8601 se zónou, čas publikace u zdroje.
 10. **`source.name`:** název zdroje (např. `Reuters`, `ČT24`).
 
@@ -121,6 +122,7 @@ TÉMATA (použij jen tato id, v JSONu je uveď přesně):
 - ua: Válka na Ukrajině – fronta, diplomacie, pomoc
 - world: Světová ekonomika – růst, obchod, regiony
 - sci: Věda a výzkum – objevy, studie, vesmír, medicína
+- sport: Sport: Premier League a LaLiga – ranní novinky z anglické Premier League a španělské LaLigy
 
 PRAVIDLA:
 1. Pouze zprávy z posledních 24 hodin.
@@ -164,7 +166,7 @@ Vrať POUZE platný JSON v tomto tvaru. Žádný markdown, žádné ```, žádn�
   ]
 }
 
-"brief" musí mít jednu položku za každé téma (7 položek). "topics" musí obsahovat všech 7 témat, u každého alespoň jednu zprávu, pokud ji máš ověřenou.
+"brief" musí mít jednu položku za každé téma (8 položek). "topics" musí obsahovat všech 8 témat, u každého alespoň jednu zprávu, pokud ji máš ověřenou.
 ```
 
 ---

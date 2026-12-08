@@ -6,6 +6,7 @@
     { "id": "aiprax", "name": "AI v praxi a novinky",   "desc": "Nasazení, nástroje, vývoj oboru" },
     { "id": "ua",     "name": "Válka na Ukrajině",      "desc": "Fronta, diplomacie, pomoc" },
     { "id": "world",  "name": "Světová ekonomika",      "desc": "Růst, obchod, regiony" },
-    { "id": "sci",    "name": "Věda a výzkum",          "desc": "Objevy, studie, vesmír, medicína" }
+    { "id": "sci",    "name": "Věda a výzkum",          "desc": "Objevy, studie, vesmír, medicína" },
+    { "id": "sport",  "name": "Sport: Premier League a LaLiga", "desc": "Ranní novinky z anglické Premier League a španělské LaLigy" }
   ]
 }
