@@ -13,11 +13,13 @@ Osobní agregátor zpráv. Každé ráno v 6:00 dodá Grok souhrn zpráv ke stan
 7. Věda a výzkum – objevy, studie, vesmír, medicína
 8. Sport – ranní novinky z Premier League a LaLigy
 
+Navíc dvě skrytá témata (`"hidden": true` v `config/topics.json`): `barca` (FC Barcelona) a `spurs` (Tottenham Hotspur). Zobrazují se jen na neodkazované stránce `/kluby/` spolu se zprávami o obou klubech z tématu Sport (posledních 7 vydání); jinde na webu ani v `latest.json` nejsou.
+
 ## Struktura
 
 ```
 data/editions/YYYY-MM-DD.json   vstup: ranní vydání (zapisuje Grokbot), jeden soubor na den
-config/topics.json              seznam a pořadí témat (jediný zdroj pravdy)
+config/topics.json              seznam a pořadí témat, i skrytých (jediný zdroj pravdy)
 schema/edition.schema.json      kontrakt vstupních dat
 scripts/build.mjs               generátor: data -> dist/
 scripts/validate.mjs            jen validace dat
@@ -25,6 +27,7 @@ scripts/serve.mjs               lokální náhled dist/ (jen 127.0.0.1)
 scripts/lib/editions.mjs        načtení, validace a normalizace dat, limity
 scripts/lib/render.mjs          HTML šablony (escapování, CSP)
 scripts/lib/format.mjs          české datum a čas (Europe/Prague)
+scripts/lib/clubs.mjs           výběr zpráv o klubech (skrytá témata a zmínky ve Sportu)
 templates/assets/               style.css, filter.js (filtr témat), favicon.svg -> dist/assets/
 docs/GROK_ROUTINE.md            návod a prompt pro Grokbota
 design/canvas/                  původní návrh titulní strany (Claude Design), jen historický podklad

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://info4me.cz/schema/edition.schema.json",
   "title": "info4me.cz – ranní vydání",
-  "description": "Soubor data/editions/YYYY-MM-DD.json. Pole date MUSÍ odpovídat názvu souboru. Generátor (scripts/build.mjs) je tolerantní: neznámá témata přeskočí s varováním, neplatné položky vynechá, chybějící volitelná pole doplní. Vydání je neplatné (build selže) jen když: JSON nejde parsovat, chybí/je špatné date, date nesedí s názvem souboru, nebo nezůstane žádná platná zpráva. Vydání je neplatné i když soubor není běžný soubor nebo je větší než 1 MB. Povolené jsou jen absolutní URL s http/https (max 2048 znaků, bez mezer a řídicích znaků). Texty jsou čistý text (HTML se escapuje, řídicí a neviditelné znaky se odstraní). Délky: title max 300 znaků, summary/text max 1500, source.name max 80 (delší se zkrátí). Počty: max 30 zpráv na téma, 30 řádků briefu, 50 bloků topics, 5 zdrojů headline (zbytek se vynechá). Neznámá pole se ignorují. Seznam platných id témat je v config/topics.json (jediný zdroj pravdy). Položka je platná, když má neprázdný title a platnou http(s) URL zdroje; headline stejně a navíc známé téma.",
+  "description": "Soubor data/editions/YYYY-MM-DD.json. Pole date MUSÍ odpovídat názvu souboru. Generátor (scripts/build.mjs) je tolerantní: neznámá témata přeskočí s varováním, neplatné položky vynechá, chybějící volitelná pole doplní. Vydání je neplatné (build selže) jen když: JSON nejde parsovat, chybí/je špatné date, date nesedí s názvem souboru, nebo nezůstane žádná platná zpráva. Vydání je neplatné i když soubor není běžný soubor nebo je větší než 1 MB. Povolené jsou jen absolutní URL s http/https (max 2048 znaků, bez mezer a řídicích znaků). Texty jsou čistý text (HTML se escapuje, řídicí a neviditelné znaky se odstraní). Délky: title max 300 znaků, summary/text max 1500, source.name max 80 (delší se zkrátí). Počty: max 30 zpráv na téma, 30 řádků briefu, 50 bloků topics, 5 zdrojů headline (zbytek se vynechá). Neznámá pole se ignorují. Seznam platných id témat je v config/topics.json (jediný zdroj pravdy). Položka je platná, když má neprázdný title a platnou http(s) URL zdroje; headline stejně a navíc známé veřejné téma. Skrytá témata (hidden: true v config/topics.json, nyní barca a spurs) se zobrazují jen na neodkazované stránce klubů: v headline a brief se ignorují a vydání se zprávami jen v nich je neplatné.",
   "type": "object",
   "required": ["date"],
   "properties": {
@@ -18,11 +18,11 @@
       "format": "date-time"
     },
     "headline": {
-      "description": "Zpráva dne (velká karta). Volitelná; když chybí nebo je neplatná, použije se první platná zpráva z témat.",
+      "description": "Zpráva dne (velká karta). Volitelná; když chybí nebo je neplatná (i se skrytým tématem), použije se první platná zpráva z veřejných témat.",
       "$ref": "#/$defs/headline"
     },
     "brief": {
-      "description": "Briefing v kostce – jedna věta za téma (typicky 5–8 řádků). Volitelné.",
+      "description": "Briefing v kostce – jedna věta za veřejné téma (typicky 5–8 řádků). Řádky se skrytým tématem se ignorují. Volitelné.",
       "type": "array",
       "items": {
         "type": "object",
@@ -48,7 +48,7 @@
   },
   "$defs": {
     "topicId": {
-      "description": "Id tématu z config/topics.json (macro, reg, aicorp, aiprax, ua, world, sci, sport).",
+      "description": "Id tématu z config/topics.json. Veřejná: macro, reg, aicorp, aiprax, ua, world, sci, sport. Skrytá (jen v topics): barca, spurs.",
       "type": "string",
       "pattern": "^[a-z][a-z0-9_-]*$"
     },

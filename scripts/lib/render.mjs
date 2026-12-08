@@ -1,6 +1,7 @@
 // HTML rendering. All text coming from data/config goes through esc(); URLs are
 // pre-validated (http/https only) in editions.mjs and still escaped as attributes.
 
+import { CLUB_EDITIONS } from './clubs.mjs';
 import { longDate, shortDate, dayMonthLong, monthLabel, weekdayLong, itemTimeLabel, pragueParts } from './format.mjs';
 
 const SITE_URL = 'https://info4me.cz';
@@ -40,7 +41,7 @@ const MARK =
   '<svg class="site-mark" viewBox="285 385 838 632" width="40" height="30" aria-hidden="true" focusable="false"><g class="sun"><path d="M704 390 737 655 672 655ZM613 563 661 655 628 664ZM794 563 780 664 746 655ZM445 485 619 669 566 703ZM962 485 843 703 789 669ZM468 661 557 712 535 738ZM940 661 873 738 851 712ZM292 690 527 746 500 805ZM1115 690 908 805 881 746ZM399 826 497 817 491 851ZM1009 826 917 851 911 817ZM508 898V864A196 196 0 0 1 900 864V898Z"/></g><path class="arc" d="M416 850Q705 1175 993 850Q705 1130 416 850Z"/></svg>';
 
 /** Page shell shared by all pages. `base` is the relative prefix to the site root ("" or "../"). */
-function layout({ base, title, description, canonical, active, ctx, body, absoluteAssets = false }) {
+function layout({ base, title, description, canonical, active, ctx, body, absoluteAssets = false, noindex = false }) {
   const assets = absoluteAssets ? '/assets/' : `${base}assets/`;
   const root = absoluteAssets ? '/' : base || './';
   const latest = ctx.latestDate;
@@ -54,7 +55,7 @@ function layout({ base, title, description, canonical, active, ctx, body, absolu
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="${CSP}">
 <meta name="referrer" content="no-referrer">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+${noindex ? '<meta name="robots" content="noindex, nofollow">\n' : ''}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <meta name="theme-color" content="#0b1424">
@@ -113,6 +114,20 @@ function renderItem(item, edition) {
   return `<li>${entry(item.title, item.summary)} ${sourceLink(item.source)}${time ? ` <time class="mono" datetime="${item.publishedAt.toISOString()}">${esc(time)}</time>` : ''}</li>`;
 }
 
+/** One topic block; `edition` sets the day item times are relative to, `empty` is shown when there are no items. */
+function topicSection(s, edition, empty = '') {
+  const list = s.items.length
+    ? `<ul class="news">
+      ${s.items.map((it) => renderItem(it, edition)).join('\n      ')}
+    </ul>`
+    : `<p class="topic-desc small">${esc(empty)}</p>`;
+  return `<section class="topic" id="t-${esc(s.id)}" data-topic="${esc(s.id)}" aria-labelledby="h-${esc(s.id)}">
+    <h2 id="h-${esc(s.id)}" class="topic-title">${esc(s.name)}</h2>
+    ${s.desc ? `<p class="topic-desc small muted">${esc(s.desc)}</p>` : ''}
+    ${list}
+  </section>`;
+}
+
 /**
  * @param {object} p
  * @param {object} p.edition   normalized edition
@@ -162,17 +177,7 @@ export function renderEditionPage({ edition, base, ctx }) {
   </section>`
     : '';
 
-  const sections = edition.sections
-    .map(
-      (s) => `<section class="topic" id="t-${esc(s.id)}" data-topic="${esc(s.id)}" aria-labelledby="h-${esc(s.id)}">
-    <h2 id="h-${esc(s.id)}" class="topic-title">${esc(s.name)}</h2>
-    ${s.desc ? `<p class="topic-desc small muted">${esc(s.desc)}</p>` : ''}
-    <ul class="news">
-      ${s.items.map((it) => renderItem(it, edition)).join('\n      ')}
-    </ul>
-  </section>`,
-    )
-    .join('\n  ');
+  const sections = edition.sections.map((s) => topicSection(s, edition)).join('\n  ');
 
   const strip = ctx.dates.slice(0, ARCHIVE_STRIP_DAYS);
   const days =
@@ -244,6 +249,28 @@ export function renderArchivePage({ ctx, editions }) {
     active: 'archive',
     ctx,
     body,
+  });
+}
+
+/** Unlisted page: nothing on the site links to it and it asks not to be indexed. */
+export function renderClubsPage({ ctx, clubs }) {
+  // Times as on the front page: bare for the day of the newest edition (named in the lead), with a date otherwise.
+  const newest = { date: ctx.latestDate };
+  const body = `  ${intro({
+    eyebrow: `Fotbal · posledních ${CLUB_EDITIONS} vydání`,
+    title: 'Kluby',
+    lead: esc(`Novinky o klubech z posledních ranních vydání. Nejnovější: ${longDate(ctx.latestDate).toLowerCase()}.`),
+  })}
+  ${clubs.map((c) => topicSection(c, newest, 'Zatím tu nic není.')).join('\n  ')}`;
+  return layout({
+    base: '../',
+    title: 'Kluby – info4me.cz',
+    description: `Novinky: ${clubs.map((c) => c.name).join(', ')}.`,
+    canonical: '',
+    active: '',
+    ctx,
+    body,
+    noindex: true,
   });
 }
 

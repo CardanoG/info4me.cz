@@ -6,8 +6,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, loadAllEditions, publicEdition, report } from './lib/editions.mjs';
+import { collectClubNews } from './lib/clubs.mjs';
 import { todayPrague } from './lib/format.mjs';
-import { renderEditionPage, renderArchivePage, render404 } from './lib/render.mjs';
+import { renderEditionPage, renderArchivePage, renderClubsPage, render404 } from './lib/render.mjs';
 
 const args = new Set(process.argv.slice(2));
 const unknown = [...args].filter((a) => a !== '--validate');
@@ -51,6 +52,7 @@ fs.cpSync(path.join(ROOT, 'templates', 'assets'), path.join(DIST, 'assets'), { r
 write('index.html', renderEditionPage({ edition: editions[0], base: '', ctx }));
 for (const ed of editions) write(`${ed.date}/index.html`, renderEditionPage({ edition: ed, base: '../', ctx }));
 write('archiv/index.html', renderArchivePage({ ctx, editions }));
+write('kluby/index.html', renderClubsPage({ ctx, clubs: collectClubNews(editions, topics) }));
 write('404.html', render404({ ctx }));
 write('CNAME', 'info4me.cz\n');
 // latest.json is regenerated from the validated data, never copied from the untrusted input file

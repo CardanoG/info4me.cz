@@ -64,7 +64,8 @@ export function loadTopics() {
     if (seen.has(t.id)) throw new Error(`config/topics.json: duplicitní id "${t.id}"`);
     seen.add(t.id);
     if (typeof t.name !== 'string' || !t.name.trim()) throw new Error(`config/topics.json: téma "${t.id}" nemá name`);
-    return { id: t.id, name: t.name.trim(), desc: typeof t.desc === 'string' ? t.desc.trim() : '' };
+    // hidden: kept out of every public page and file, see loadEdition
+    return { id: t.id, name: t.name.trim(), desc: typeof t.desc === 'string' ? t.desc.trim() : '', hidden: t.hidden === true };
   });
 }
 
@@ -95,7 +96,8 @@ function readEditionFile(filePath) {
 }
 
 /**
- * Loads one edition file.
+ * Loads one edition file. In the result, headline, brief, sections and count are public and never contain
+ * hidden topics; only allItems (every valid item) does.
  * @returns {{file: string, errors: string[], warnings: string[], edition: object|null}}
  */
 export function loadEdition(filePath, topics) {
@@ -105,6 +107,8 @@ export function loadEdition(filePath, topics) {
   const warnings = [];
   const fail = () => ({ file, errors, warnings, edition: null });
   const topicIds = new Set(topics.map((t) => t.id));
+  const publicTopics = topics.filter((t) => !t.hidden);
+  const hiddenIds = new Set(topics.filter((t) => t.hidden).map((t) => t.id));
 
   const nameMatch = FILE_RE.exec(name);
   if (!nameMatch) {
@@ -185,6 +189,8 @@ export function loadEdition(filePath, topics) {
       warnings.push('headline není objekt, ignoruji');
     } else if (typeof h.topic !== 'string' || !topicIds.has(h.topic)) {
       warnings.push('headline: neznámé téma, ignoruji');
+    } else if (hiddenIds.has(h.topic)) {
+      warnings.push('headline: skryté téma nemůže být zprávou dne, ignoruji');
     } else {
       const title = clean(h.title, MAX_TITLE);
       const sources = (Array.isArray(h.sources) ? h.sources.slice(0, MAX_SOURCES) : []).map(readSource).filter(Boolean);
@@ -233,9 +239,12 @@ export function loadEdition(filePath, topics) {
     });
   }
 
-  // --- fallback headline: first valid item (removed from its topic to avoid duplicates) ---
+  // taken before the fallback headline below removes an item from its topic
+  const allItems = topics.flatMap((t) => byTopic.get(t.id));
+
+  // --- fallback headline: first valid public item (removed from its topic to avoid duplicates) ---
   if (!headline) {
-    for (const t of topics) {
+    for (const t of publicTopics) {
       const list = byTopic.get(t.id);
       if (list.length) {
         const first = list.shift();
@@ -258,20 +267,25 @@ export function loadEdition(filePath, topics) {
         warnings.push(`brief[${i}]: neznámé téma, přeskakuji`);
         return;
       }
+      if (hiddenIds.has(b.topic)) {
+        warnings.push(`brief[${i}]: skryté téma do briefu nepatří, přeskakuji`);
+        return;
+      }
       const text = clean(b.text, MAX_TEXT);
       if (text) brief.push({ topic: b.topic, text });
       else warnings.push(`brief[${i}]: chybí text, přeskakuji`);
     });
   }
 
-  const sections = topics.map((t) => ({ ...t, items: byTopic.get(t.id) })).filter((s) => s.items.length > 0);
+  // An edition with news in hidden topics only counts as empty: it must not become a blank public edition.
+  const sections = publicTopics.map((t) => ({ ...t, items: byTopic.get(t.id) })).filter((s) => s.items.length > 0);
   const count = (headline ? 1 : 0) + sections.reduce((n, s) => n + s.items.length, 0);
   if (count === 0) {
     errors.push('po validaci nezůstala žádná platná zpráva');
     return fail();
   }
 
-  return { file, errors, warnings, edition: { date: data.date, generatedAt, headline, brief, sections, count } };
+  return { file, errors, warnings, edition: { date: data.date, generatedAt, headline, brief, sections, count, allItems } };
 }
 
 /** Sanitized edition in the shape of the input files (only validated, normalized values) for dist/latest.json. */
