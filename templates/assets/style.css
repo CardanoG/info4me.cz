@@ -157,7 +157,7 @@ h1, h2, h3 {
   overflow-x: auto;
   scrollbar-width: thin;
   gap: 2px;
-  align-self: flex-start;
+  align-self: stretch;
   padding: 4px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -166,7 +166,8 @@ h1, h2, h3 {
 }
 .tab {
   display: inline-flex;
-  flex: none;
+  flex: 1 0 auto;
+  justify-content: center;
   white-space: nowrap;
   align-items: center;
   min-height: 44px;
