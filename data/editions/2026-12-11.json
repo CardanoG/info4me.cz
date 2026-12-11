@@ -1,0 +1,1391 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T04:18:40+01:00",
+  "headline": {
+    "topic": "macro",
+    "title": "Wall Street ve čtvrtek prudce klesla: Dow, S&P 500, Nasdaq i Russell 2000 skončily mezi −2,91 % a −3,13 %",
+    "summary": "Americké akcie ve čtvrtek 10. prosince zažily prudký výprodej. Podle Ryana Detricka všechny čtyři hlavní indexy – Dow, S&P 500, Nasdaq i Russell 2000 – uzavřely se ztrátou mezi 2,91 % a 3,13 %; od roku 1987 se to podle něj stalo jen třikrát. First Squawk spojil propad technologických akcií s obavami z financování AI a rostoucími sazbami a uvedl, že Nvidia klesla o 5,5 % a velké banky se dostaly do medvědího trhu. CNBC napsala, že Dow klesl o 1 500 bodů a šlo o nejhorší den od začátku listopadu, zatímco MarketWatch uvedl pokles Dow téměř o 1 600 bodů; údaje o bodech se mezi médii liší.",
+    "sources": [
+      {
+        "name": "@RyanDetrick (Ryan Detrick, CMT)",
+        "url": "https://x.com/RyanDetrick/status/2131143770242535714"
+      },
+      {
+        "name": "@FirstSquawk (First Squawk)",
+        "url": "https://x.com/FirstSquawk/status/2131144204294463840"
+      },
+      {
+        "name": "@CNBC (CNBC)",
+        "url": "https://x.com/CNBC/status/2131133410429034939"
+      },
+      {
+        "name": "@MarketWatch (MarketWatch)",
+        "url": "https://x.com/MarketWatch/status/2131133318875807871"
+      }
+    ]
+  },
+  "brief": [
+    {
+      "topic": "macro",
+      "text": "Wall Street ve čtvrtek prudce klesla a všechny čtyři hlavní indexy skončily mezi −2,91 % a −3,13 %, listopadová americká inflace byla meziročně 3,7 % a Trump obvinil Fed z propadu akcií."
+    },
+    {
+      "topic": "reg",
+      "text": "FSOC obnovuje dohled podle činností, FDIC schválila pravidlo pro stablecoiny podle zákona GENIUS a Sněmovna neposunula obranný zákon s kontrolami exportu čipů."
+    },
+    {
+      "topic": "aicorp",
+      "text": "Jensen Huang na tajném slyšení řekl, že si Nvidia ponechá vlastnictví AI čipů dodávaných regionálním cloudům, TIME vyhlásil Daria Amodeie osobností roku a Rogo získal 400 milionů dolarů."
+    },
+    {
+      "topic": "aiprax",
+      "text": "Claude Duet je dostupný ve více než 150 zemích, Google DeepMind představil AlphaFold Kinome a GPT-6.2 Astra podle OpenAI za hodiny vytvořil 3D mapu proteinu z cryo-EM snímků."
+    },
+    {
+      "topic": "ua",
+      "text": "Guvernér ukrajinské centrální banky Pyšnyj rezignoval, Rusko vypálilo na Kyjev a Dnipro 16 balistických raket a ruští představitelé nyní uvádějí 14 mrtvých po úderu na Taganrog."
+    },
+    {
+      "topic": "world",
+      "text": "Indie cílí na obchod s Českem za 8 miliard dolarů, Trump řekl, že USA prodlouží obchodní příměří s Čínou, a Gadi Eisenkot se stal izraelským premiérem."
+    },
+    {
+      "topic": "sci",
+      "text": "Listopad 2026 byl prvním měsícem s globální teplotou přes 2 °C nad předindustriální úrovní, aliance ověřuje důkaz Riemannovy hypotézy a velociraptoři jsou podle PNAS pravděpodobně čtyři druhy."
+    },
+    {
+      "topic": "sport",
+      "text": "Unai Emery prodloužil smlouvu s Aston Villou do roku 2031, Crystal Palace a Brighton v Evropě remizovaly 2:2 a kluby Premier League tento týden nevyhrály ani jeden z devíti evropských zápasů."
+    }
+  ],
+  "topics": [
+    {
+      "id": "macro",
+      "items": [
+        {
+          "title": "Wall Street ve čtvrtek prudce klesla: Dow, S&P 500, Nasdaq i Russell 2000 skončily mezi −2,91 % a −3,13 %",
+          "summary": "Americké akcie ve čtvrtek 10. prosince zažily prudký výprodej. Podle Ryana Detricka všechny čtyři hlavní indexy – Dow, S&P 500, Nasdaq i Russell 2000 – uzavřely se ztrátou mezi 2,91 % a 3,13 %; od roku 1987 se to podle něj stalo jen třikrát, naposledy dnes. First Squawk spojil propad s obavami z financování AI a rostoucími sazbami a uvedl, že Nvidia klesla o 5,5 % a velké banky se dostaly do medvědího trhu.",
+          "source": {
+            "name": "@RyanDetrick (Ryan Detrick, CMT)",
+            "url": "https://x.com/RyanDetrick/status/2131143770242535714"
+          },
+          "published_at": "2026-12-10T22:47:24+01:00"
+        },
+        {
+          "title": "Americká spotřebitelská inflace v listopadu klesla o 0,1 % měsíčně, meziročně je 3,7 %",
+          "summary": "Listopadová inflace v USA odpovídala očekáváním: celková CPI klesla o 0,1 % meziměsíčně kvůli prudkému poklesu cen energií a meziročně zůstala na 3,7 %, uvedl Mohamed El-Erian. Jádrová CPI vzrostla o 0,2 % meziměsíčně na 2,9 % meziročně. Reuters dodal, že pokles cen benzinu částečně vyrovnaly dražší potraviny a inflace zůstává dost vysoká na to, aby Fed mohl začátkem roku 2027 znovu zvýšit sazby.",
+          "source": {
+            "name": "@elerianm (Mohamed A. El-Erian)",
+            "url": "https://x.com/elerianm/status/2131064380884226543"
+          },
+          "published_at": "2026-12-10T17:31:56+01:00"
+        },
+        {
+          "title": "Trump obviňuje sazbovou politiku Fedu z poklesu akcií o 1 500 bodů a žádá výrazně nižší sazby",
+          "summary": "Prezident Donald Trump na síti Truth Social podle First Squawk obvinil úrokovou politiku Fedu z jím uváděného poklesu akcií o 1 500 bodů, tedy o 2,3 bilionu dolarů tržní hodnoty. Vyzval k výraznému snížení sazeb, které má podpořit růst a pomoci snížit americký dluh. Jde o jeho další útok na Fed po středečním zvýšení sazeb.",
+          "source": {
+            "name": "@FirstSquawk (First Squawk)",
+            "url": "https://x.com/FirstSquawk/status/2131119837195993494"
+          },
+          "published_at": "2026-12-10T21:12:18+01:00"
+        },
+        {
+          "title": "Bloomberg: Trump je zklamaný ze zvýšení sazeb a tvrdí, že Warsh nebyl ochoten čelit ostatním členům Fedu",
+          "summary": "Prezident Donald Trump podle Bloombergu řekl, že je zklamaný rozhodnutím Fedu zvýšit sazby. Tvrdil, že jím vybraný předseda Kevin Warsh nebyl ochoten postavit se ostatním tvůrcům měnové politiky v centrální bance.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2131085294157906404"
+          },
+          "published_at": "2026-12-10T18:55:02+01:00"
+        },
+        {
+          "title": "Fed, FDIC a OCC vydaly finální pravidla ke kapitálu bank; FinancialJuice: vzácné hlasování 4:3, kapitál největších bank klesne o 4,1 %",
+          "summary": "Americký Fed spolu s FDIC a OCC vydal finální pravidla, která modernizují regulatorní kapitálový rámec a mají zachovat sílu bankovního systému, oznámil Fed. Podle FinancialJuice rada Fedu schválila pravidla, která zmírňují basilejské kapitálové požadavky a přirážku pro systémově významné banky, ve vzácném hlasování 4:3; proti byli Jefferson, Cook a Barr. Kapitál největších bank má klesnout o 4,1 %.",
+          "source": {
+            "name": "@federalreserve (Federal Reserve)",
+            "url": "https://x.com/federalreserve/status/2131070143409086746"
+          },
+          "published_at": "2026-12-10T17:54:50+01:00"
+        },
+        {
+          "title": "Aukce 30letých amerických dluhopisů: výnos 5,300 %, poměr poptávky k nabídce 2,57",
+          "summary": "Americká aukce 30letých dluhopisů skončila s nejvyšším výnosem 5,300 % a poměrem poptávky k nabídce 2,57, uvedl FinancialJuice. Nepřímí zájemci odebrali 70,8 % emise, přímí 21,1 % a primární dealeři 8,1 %.",
+          "source": {
+            "name": "@financialjuice (FinancialJuice)",
+            "url": "https://x.com/financialjuice/status/2131087306883006909"
+          },
+          "published_at": "2026-12-10T19:03:02+01:00"
+        },
+        {
+          "title": "Costco překonalo odhady: zisk na akcii 5,66 dolaru, tržby 75,77 miliardy dolarů",
+          "summary": "Costco za první čtvrtletí vykázalo zisk na akcii 5,66 dolaru proti očekávaným 4,96 dolaru a tržby 75,77 miliardy dolarů proti očekávaným 74,92 miliardy, uvedl First Squawk. Srovnatelné tržby bez benzinu a měnových vlivů vzrostly o 7,7 % proti očekávaným 7,07 %.",
+          "source": {
+            "name": "@FirstSquawk (First Squawk)",
+            "url": "https://x.com/FirstSquawk/status/2131136650441113806"
+          },
+          "published_at": "2026-12-10T22:19:06+01:00"
+        },
+        {
+          "title": "Dolarový index DXY vystoupal na 21měsíční maximum 105,366, euro kleslo o 1 % na 1,0785",
+          "summary": "Dolarový index DXY podle Waltera Bloomberga vystoupal na 21měsíční maximum 105,366. First Squawk uvedl, že euro vůči dolaru kleslo o 1 % na 1,0785, nejníže od dubna 2025.",
+          "source": {
+            "name": "@DeItaone (*Walter Bloomberg)",
+            "url": "https://x.com/DeItaone/status/2131038233387782383"
+          },
+          "published_at": "2026-12-10T15:48:02+01:00"
+        },
+        {
+          "title": "Spotové zlato prohloubilo ztráty, kleslo o více než 3 % na 3 714,66 dolaru za unci",
+          "summary": "Spotové zlato podle Waltera Bloomberga prohloubilo ztráty a kleslo o více než 3 % na 3 714,66 dolaru za unci. Pokles přišel v den, kdy dolar posílil na 21měsíční maximum.",
+          "source": {
+            "name": "@DeItaone (*Walter Bloomberg)",
+            "url": "https://x.com/DeItaone/status/2131078865502208322"
+          },
+          "published_at": "2026-12-10T18:29:29+01:00"
+        },
+        {
+          "title": "Freddie Mac: průměrná sazba 30leté hypotéky v USA vzrostla na 7,23 %",
+          "summary": "Průměrná sazba 30leté fixní hypotéky v USA v týdnu k 10. prosinci podle Freddie Mac vzrostla na 7,23 % z 7,21 % v předchozím týdnu, uvedl FinancialJuice.",
+          "source": {
+            "name": "@financialjuice (FinancialJuice)",
+            "url": "https://x.com/financialjuice/status/2131072048378380480"
+          },
+          "published_at": "2026-12-10T18:02:24+01:00"
+        },
+        {
+          "title": "Americký rozpočtový deficit za listopad byl 183 miliard dolarů, méně než čekaných 241,5 miliardy",
+          "summary": "Federální rozpočet USA skončil v listopadu schodkem 183 miliard dolarů, zatímco analytici čekali 241,5 miliardy a předchozí měsíc činil 404 miliard, uvedl LiveSquawk. CNBC napsala, že dva měsíce po začátku fiskálního roku přesahuje deficit půl bilionu dolarů.",
+          "source": {
+            "name": "@LiveSquawk (LiveSquawk)",
+            "url": "https://x.com/LiveSquawk/status/2131101815232245918"
+          },
+          "published_at": "2026-12-10T20:00:41+01:00"
+        },
+        {
+          "title": "Prodeje domů v USA v listopadu 3,49 milionu, rok 2026 míří k nejhoršímu výsledku za více než 30 let",
+          "summary": "Listopadové prodeje domů v USA činily 3,49 milionu, výrazně méně než 3,65 milionu, které čekali ekonomové, uvedl Yahoo Finance. Vysoké hypoteční sazby a vysoké ceny podle něj směřují rok 2026 k nejhoršímu roku prodeje za více než 30 let.",
+          "source": {
+            "name": "@YahooFinance (Yahoo Finance)",
+            "url": "https://x.com/YahooFinance/status/2131086655876399566"
+          },
+          "published_at": "2026-12-10T19:00:27+01:00"
+        },
+        {
+          "title": "Nové žádosti o podporu v nezaměstnanosti v USA vzrostly na 193 000",
+          "summary": "Nové žádosti o podporu v nezaměstnanosti v USA za týden do 5. prosince vzrostly na 193 000 z 181 000, analytici čekali 194 000, uvedl LiveSquawk. Pokračující žádosti klesly na 1,661 milionu proti očekávaným 1,710 milionu.",
+          "source": {
+            "name": "@LiveSquawk (LiveSquawk)",
+            "url": "https://x.com/LiveSquawk/status/2131019246574711147"
+          },
+          "published_at": "2026-12-10T14:32:35+01:00"
+        },
+        {
+          "title": "Asijské akcie následovaly výprodej na Wall Street: Nikkei −2,9 %, KOSPI −3,8 %, tchajwanské akcie o více než 5 %",
+          "summary": "Asijsko-pacifické akcie v pátek následovaly silný výprodej na Wall Street po jestřábím Fedu a listopadových datech o inflaci: ASX 200 klesl o 1,7 %, Nikkei 225 o 2,9 % a jihokorejský KOSPI o 3,8 %, uvedl Newsquawk. First Squawk později napsal, že tchajwanské akcie prohloubily ztráty a klesly o více než 5 %.",
+          "source": {
+            "name": "@Newsquawk (Newsquawk)",
+            "url": "https://x.com/Newsquawk/status/2131181514326958455"
+          },
+          "published_at": "2026-12-11T01:17:23+01:00"
+        },
+        {
+          "title": "Bloomberg: pozorovatelé BoJ široce čekají zvýšení sazeb příští týden a znovu v březnu",
+          "summary": "Pozorovatelé japonské centrální banky podle Bloombergu široce očekávají, že BoJ zvýší sazby příští týden a znovu v březnu. Zároveň zvýšili své odhady, jak vysoko sazby v současném cyklu vystoupají.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2131194786514092186"
+          },
+          "published_at": "2026-12-11T02:10:07+01:00"
+        },
+        {
+          "title": "Reuters: nový prognostický model kanadské centrální banky přispívá k razantnějšímu zvyšování sazeb",
+          "summary": "Nový prognostický model Bank of Canada podle Reuters přispívá k razantnějšímu zvyšování sazeb. Kanadská centrální banka ve středu zvýšila sazbu na 2,75 %.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2131219935242211485"
+          },
+          "published_at": "2026-12-11T03:50:03+01:00"
+        },
+        {
+          "title": "GameStop klesl o 13 % poté, co navrhl více než zdvojnásobit počet akcií",
+          "summary": "Akcie GameStopu podle MarketWatch klesly o 13 % poté, co společnost navrhla více než zdvojnásobit počet svých akcií.",
+          "source": {
+            "name": "@MarketWatch (MarketWatch)",
+            "url": "https://x.com/MarketWatch/status/2131186824370409826"
+          },
+          "published_at": "2026-12-11T01:38:29+01:00"
+        },
+        {
+          "title": "MarketWatch: Nvidia od návratu Jensena Huanga přišla téměř o bilion dolarů tržní hodnoty",
+          "summary": "Nvidia podle MarketWatch od návratu Jensena Huanga do čela firmy ztratila téměř bilion dolarů tržní kapitalizace. First Squawk ve čtvrtek uvedl, že akcie Nvidie ten den klesly o 5,5 %.",
+          "source": {
+            "name": "@MarketWatch (MarketWatch)",
+            "url": "https://x.com/MarketWatch/status/2131159248868368590"
+          },
+          "published_at": "2026-12-10T23:48:54+01:00"
+        }
+      ]
+    },
+    {
+      "id": "reg",
+      "items": [
+        {
+          "title": "FSOC obnovuje přístup podle činností při dohledu nad nebankovními firmami",
+          "summary": "Rada pro dohled nad finanční stabilitou (FSOC) podle ministra financí Scotta Bessenta obnovuje přístup založený na činnostech, který poprvé zavedla v roce 2019. Zaměřuje se na rizika plynoucí z činností a praktik napříč trhy, místo aby vybírala jednotlivé firmy, a upřesňuje svůj postup. Organizace Better Markets kritizuje, že FSOC tím fakticky odstranila svůj nejdůležitější nástroj – možnost označit nebankovní finanční firmy za potenciální hrozbu pro stabilitu a uplatnit na ně přísnější pravidla.",
+          "source": {
+            "name": "@SecScottBessent (Treasury Secretary Scott Bessent)",
+            "url": "https://x.com/SecScottBessent/status/2131176175359648126"
+          },
+          "published_at": "2026-12-11T00:56:10+01:00"
+        },
+        {
+          "title": "SEC navrhla modernizaci pravidel pro vedení záznamů investičních poradců a cílený „safe harbor“",
+          "summary": "Americká Komise pro cenné papíry navrhla změny, které mají modernizovat pravidlo o vedení záznamů podle zákona o investičních poradcích z roku 1940, aby lépe odpovídalo současným obchodním praktikám a technologiím. Komise zároveň navrhla cílený „safe harbor“ pro určité komunikace mimo schválené kanály.",
+          "source": {
+            "name": "@SECGov (U.S. Securities and Exchange Commission)",
+            "url": "https://x.com/SECGov/status/2131147585532366869"
+          },
+          "published_at": "2026-12-10T23:02:33+01:00"
+        },
+        {
+          "title": "FDIC schválila finální pravidlo k zákonu GENIUS: banky pod jejím dohledem mohou žádat o vydávání stablecoinů přes dceřiné firmy",
+          "summary": "Rada FDIC schválila finální pravidlo provádějící požadavky zákona GENIUS. Pravidlo stanoví rámec, podle kterého mohou banky pod dohledem FDIC žádat o povolení vydávat stablecoiny prostřednictvím dceřiných společností. Šéf FDIC Travis Hill podle Eleanor Terrettové označil pravidlo za „do značné míry v souladu“ s finálním pravidlem OCC.",
+          "source": {
+            "name": "@FDICgov (FDIC)",
+            "url": "https://x.com/FDICgov/status/2131069339285463378"
+          },
+          "published_at": "2026-12-10T17:51:38+01:00"
+        },
+        {
+          "title": "Sněmovna reprezentantů neposunula obranný zákon s kontrolami exportu čipů",
+          "summary": "Sněmovna reprezentantů ve čtvrtek neposunula dál každoroční obranný zákon, který obsahuje kontroly exportu čipů, uvedla CNBC. Ohrožuje to snahu omezit prodej AI čipů do Číny.",
+          "source": {
+            "name": "@CNBC (CNBC)",
+            "url": "https://x.com/CNBC/status/2131142925614485887"
+          },
+          "published_at": "2026-12-10T22:44:02+01:00"
+        },
+        {
+          "title": "FTC a státy se dohodly s Rocket Money: firma zaplatí 27,5 milionu dolarů za klamavá tvrzení o úsporách",
+          "summary": "Federální obchodní komise a státy zasáhly proti Rocket Money kvůli klamavým tvrzením o úsporách a obtížně rušeným předplatným. Podle podmínek dohody musí Rocket Money zaplatit 27,5 milionu dolarů a ukončit nezákonné jednání.",
+          "source": {
+            "name": "@FTC (FTC)",
+            "url": "https://x.com/FTC/status/2131111404279116147"
+          },
+          "published_at": "2026-12-10T20:38:47+01:00"
+        },
+        {
+          "title": "Předsedkyně Evropské komise von der Leyenová nebude usilovat o třetí mandát",
+          "summary": "Předsedkyně Evropské komise Ursula von der Leyenová ve čtvrtek řekla, že nebude usilovat o třetí mandát, uvedl Politico Europe. Potvrdila tak zprávu Politico Playbook, podle níž jednomu ze svých spolupracovníků sdělila, že znovu kandidovat neplánuje.",
+          "source": {
+            "name": "@POLITICOEurope (POLITICOEurope)",
+            "url": "https://x.com/POLITICOEurope/status/2131112794128863302"
+          },
+          "published_at": "2026-12-10T20:44:18+01:00"
+        },
+        {
+          "title": "Předseda Evropské rady Costa odložil debatu lídrů o příštím dlouhodobém rozpočtu EU na leden",
+          "summary": "Předseda Evropské rady António Costa odložil diskusi lídrů o příštím dlouhodobém rozpočtu EU na leden, uvedl Politico Europe. Meduza později napsala, že lídři odložili jednání o rozpočtu na roky 2028–2034 i o financování Ukrajiny na konec ledna a že o odklad požádal španělský premiér Pedro Sánchez po prohře v parlamentních volbách.",
+          "source": {
+            "name": "@POLITICOEurope (POLITICOEurope)",
+            "url": "https://x.com/POLITICOEurope/status/2131007996222177533"
+          },
+          "published_at": "2026-12-10T13:47:53+01:00"
+        },
+        {
+          "title": "Rada EU a Evropský parlament se předběžně dohodly na prvních unijních pravidlech vojenské mobility",
+          "summary": "Rada EU a Evropský parlament dosáhly předběžné dohody o vůbec prvních pravidlech EU pro vojenskou mobilitu. Nová pravidla mají usnadnit rychlý přesun vojáků a vojenského vybavení uvnitř EU i přes její vnější hranice.",
+          "source": {
+            "name": "@EUCouncil (EU Council)",
+            "url": "https://x.com/EUCouncil/status/2131048201369043336"
+          },
+          "published_at": "2026-12-10T16:27:38+01:00"
+        },
+        {
+          "title": "Tribunál EU zamítl snahu Mety zrušit nouzový příkaz EDPB kvůli sběru dat pro cílenou reklamu",
+          "summary": "Tribunál EU zamítl žalobu Mety, která chtěla zrušit nouzový příkaz Evropského sboru pro ochranu osobních údajů (EDPB), uvedla organizace noyb. Příkaz nařizoval irskému úřadu pro ochranu údajů zakázat Metě, aby se při sběru dat pro cílenou reklamu odvolávala na smlouvy s uživateli nebo na své obchodní zájmy.",
+          "source": {
+            "name": "@NOYBeu (noyb – European Center for Digital Rights)",
+            "url": "https://x.com/NOYBeu/status/2131038205898019194"
+          },
+          "published_at": "2026-12-10T15:47:55+01:00"
+        },
+        {
+          "title": "Politico: velvyslanci EU schválili nové sankce proti íránským hackerským skupinám",
+          "summary": "Velvyslanci EU ve čtvrtek schválili nové sankce proti íránským hackerským skupinám kvůli útokům, které letos zasáhly lednice v evropských supermarketech, uvedl Politico Europe s odkazem na tři diplomaty. Jde o exkluzivní zprávu, kterou zatím nepotvrdily oficiální zdroje.",
+          "source": {
+            "name": "@POLITICOEurope (POLITICOEurope)",
+            "url": "https://x.com/POLITICOEurope/status/2131002331781112273"
+          },
+          "published_at": "2026-12-10T13:25:22+01:00"
+        },
+        {
+          "title": "Rada EU se dohodla na nových pravidlech, která mají zlevnit účty za elektřinu",
+          "summary": "Rada EU se ve čtvrtek dohodla na nových pravidlech, která mají zlevnit účty za elektřinu. Dalším krokem jsou jednání s Evropským parlamentem.",
+          "source": {
+            "name": "@EUCouncil (EU Council)",
+            "url": "https://x.com/EUCouncil/status/2130990784011030570"
+          },
+          "published_at": "2026-12-10T12:39:29+01:00"
+        },
+        {
+          "title": "Rada EU dala konečný souhlas s dvouletým odkladem metanových pravidel pro dovoz ropy, plynu a uhlí",
+          "summary": "Rada EU dala konečný souhlas s cílenými změnami nařízení o metanu. Pravidla pro dovoz ropy, zemního plynu a uhlí se odkládají o dva roky; Rada to zdůvodňuje ochranou energetické bezpečnosti v době globální volatility.",
+          "source": {
+            "name": "@EUCouncilPress (EU Council Press)",
+            "url": "https://x.com/EUCouncilPress/status/2130971137316176104"
+          },
+          "published_at": "2026-12-10T11:21:25+01:00"
+        },
+        {
+          "title": "FINRA žádá o připomínky k opatřením proti podvodným převodům účtů, lhůta končí 5. února 2027",
+          "summary": "Americký regulátor FINRA žádá o připomínky k dalším opatřením na ochranu investorů před podvodnými převody účtů, včetně možných změn pravidla o smlouvách o převodu zákaznických účtů (Rule 11870). Lhůta pro připomínky končí 5. února 2027.",
+          "source": {
+            "name": "@FINRA (FINRA)",
+            "url": "https://x.com/FINRA/status/2131044869950869576"
+          },
+          "published_at": "2026-12-10T16:14:24+01:00"
+        },
+        {
+          "title": "Evropská komise navrhla European Product Act",
+          "summary": "Evropská komise navrhla European Product Act. Cílem je podle ní bezpečnější nakupování, zjednodušení pravidel EU pro výrobky a spravedlivější konkurence pro firmy, které investují do bezpečnosti a dodržování předpisů.",
+          "source": {
+            "name": "@EU_Justice (EU Justice)",
+            "url": "https://x.com/EU_Justice/status/2131039761435414796"
+          },
+          "published_at": "2026-12-10T15:54:06+01:00"
+        },
+        {
+          "title": "Affirm získal souhlas FDIC s průmyslovou bankou, otevřít ji chce v červenci 2027",
+          "summary": "Společnost Affirm získala od FDIC souhlas s průmyslovou bankou, která bude přijímat vklady a poskytovat úvěry, a chce ji otevřít v červenci 2027, uvedl Techmeme s odkazem na CNBC. Konkurenti Klarna a Block už banky mají.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2131110744221757771"
+          },
+          "published_at": "2026-12-10T20:36:10+01:00"
+        },
+        {
+          "title": "FTC: Cencora nesmí převzít praxe specialistů na sítnici EyeSouth v Miami a Houstonu",
+          "summary": "Navrhovaný příkaz FTC zakazuje společnosti Cencora převzít praxe specialistů na sítnici firmy EyeSouth v Miami a Houstonu. Úřad tím chce zachovat hospodářskou soutěž na tomto trhu.",
+          "source": {
+            "name": "@FTC (FTC)",
+            "url": "https://x.com/FTC/status/2131023497992298751"
+          },
+          "published_at": "2026-12-10T14:49:29+01:00"
+        }
+      ]
+    },
+    {
+      "id": "aicorp",
+      "items": [
+        {
+          "title": "Jensen Huang na tajném slyšení: Nvidia si ponechá vlastnictví AI čipů dodávaných regionálním cloudům",
+          "summary": "Šéf Nvidie Jensen Huang podle WIRED na čtvrtečním tajném slyšení v Kongresu řekl, že si firma ponechá vlastnictví AI čipů dodávaných regionálním poskytovatelům cloudu, místo aby je prodávala. Reuters uvedl, že Huang představil nová opatření proti odklánění čipů do Číny, ale zákonodárci po slyšení vyjádřili rozhořčení nad tím, co označili za bezpečnostní selhání Huanga i americké vlády.",
+          "source": {
+            "name": "@WIRED (WIRED)",
+            "url": "https://x.com/WIRED/status/2131126619423273139"
+          },
+          "published_at": "2026-12-10T21:39:15+01:00"
+        },
+        {
+          "title": "Huang v písemném svědectví: poměr s podezřelou čínskou špionkou byl „vážná osobní chyba“",
+          "summary": "Šéf Nvidie Jensen Huang v písemném svědectví pro zpravodajský výbor Sněmovny reprezentantů uznal, že jeho poměr s podezřelou čínskou špionkou byl „vážná osobní chyba“, která „odrážela špatný úsudek v otázkách bezpečnosti“, uvedla CNBC.",
+          "source": {
+            "name": "@CNBC (CNBC)",
+            "url": "https://x.com/CNBC/status/2131099897407402254"
+          },
+          "published_at": "2026-12-10T19:53:04+01:00"
+        },
+        {
+          "title": "Anthropic aktualizoval zprávu o rizicích: riziko automatizovaného výzkumu AI zvýšil na „nejisté“",
+          "summary": "Anthropic podle LiveSquawk zvýšil hodnocení rizika automatizovaného výzkumu a vývoje AI z „nízké“ na „nejisté“ a hodnocení rizika nesouladu stanovil na „nízké“. Anthropic uvedl, že zveřejňuje dvě aktualizace své srpnové zprávy o rizicích z roku 2026, které odrážejí, jak nejnovější interní modely změnily jeho hodnocení těchto dvou rizik.",
+          "source": {
+            "name": "@LiveSquawk (LiveSquawk)",
+            "url": "https://x.com/LiveSquawk/status/2131185477751558186"
+          },
+          "published_at": "2026-12-11T01:33:08+01:00"
+        },
+        {
+          "title": "TIME vyhlásil Daria Amodeie osobností roku 2026",
+          "summary": "Časopis TIME podle Techmeme vyhlásil šéfa Anthropicu Daria Amodeie osobností roku a připomněl roli Anthropicu v AI i IPO v hodnotě 1,5 bilionu dolarů. TIME ho označil za „matoucí paradox“ a „neochotného byznysmena“.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2131017625740390405"
+          },
+          "published_at": "2026-12-10T14:26:09+01:00"
+        },
+        {
+          "title": "Rogo získal 400 milionů dolarů v kole Series E při ocenění 3,75 miliardy",
+          "summary": "Rogo, který nabízí nástroje AI pro finanční analýzu investičním bankám a dalším správcům peněz, získal 400 milionů dolarů v kole Series E při ocenění 3,75 miliardy dolarů. Kolo společně vedly Bessemer Venture Partners a General Catalyst, uvedl TechCrunch.",
+          "source": {
+            "name": "@TechCrunch (TechCrunch)",
+            "url": "https://x.com/TechCrunch/status/2131135133767848064"
+          },
+          "published_at": "2026-12-10T22:13:05+01:00"
+        },
+        {
+          "title": "Runlayer získal 90 milionů dolarů v kole Series B při ocenění 850 milionů",
+          "summary": "Runlayer, který vyrábí nástroje pro monitorování AI agentů, získal 90 milionů dolarů v kole Series B vedeném Iconiq při ocenění 850 milionů dolarů po investici, uvedl Techmeme s odkazem na The Information. Celkové financování firmy přesáhlo 132 milionů dolarů.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2131113177576542463"
+          },
+          "published_at": "2026-12-10T20:45:50+01:00"
+        },
+        {
+          "title": "Inženýr Googlu Jeff Klinger po 14 letech veřejně rezignoval kvůli postoji firmy k AI zbraním",
+          "summary": "Inženýr Jeff Klinger po 14 letech v Googlu veřejně rezignoval kvůli tomu, že firma se odklonila od svého postoje k vývoji AI zbraní, a kvůli „bezohlednému tempu vývoje AI“, uvedl TechCrunch.",
+          "source": {
+            "name": "@TechCrunch (TechCrunch)",
+            "url": "https://x.com/TechCrunch/status/2131136641750167900"
+          },
+          "published_at": "2026-12-10T22:19:04+01:00"
+        },
+        {
+          "title": "OpenAI najímá dlouholetou marketingovou manažerku Uberu Georgie Jeffreysovou jako CMO",
+          "summary": "OpenAI najímá dlouholetou marketingovou manažerku Uberu Georgie Jeffreysovou jako ředitelku marketingu, uvedl Techmeme s odkazem na Adweek. Bude podléhat šéfce korporátních záležitostí Jill Hazelbakerové, která do OpenAI přišla z Uberu začátkem prosince.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2131173563604640123"
+          },
+          "published_at": "2026-12-11T00:45:47+01:00"
+        },
+        {
+          "title": "Zdroje: Nscale naléhavě jedná o získání kapitálu a zvažuje i prodej areálu v Západní Virginii",
+          "summary": "Nscale podle zdrojů jedná o naléhavém získání kapitálu, včetně možnosti prodat svůj vlajkový areál v Západní Virginii, zatímco jeho IPO v hodnotě 35 miliard dolarů je odloženo, uvedl Techmeme s odkazem na Financial Times. Jde o nový vývoj po včerejší zprávě, že Nscale pozastavil stavbu kampusu pro Anthropic.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2131114420227248229"
+          },
+          "published_at": "2026-12-10T20:50:46+01:00"
+        },
+        {
+          "title": "Zdroje: Plaid najal bankéře na IPO, které by mohlo přijít v 1. čtvrtletí 2027 při ocenění kolem 15 miliard",
+          "summary": "Plaid podle zdrojů najal bankéře na IPO, které by mohlo proběhnout v prvním čtvrtletí 2027, a mohl by usilovat o ocenění kolem 15 miliard dolarů nebo více, oproti 8 miliardám začátkem roku, uvedl Techmeme s odkazem na WSJ.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2131192771939881417"
+          },
+          "published_at": "2026-12-11T02:02:07+01:00"
+        },
+        {
+          "title": "Black Forest Labs kupuje švýcarský robotický start-up Mimic za „devítimístnou částku“",
+          "summary": "Německý vývojář AI Black Forest Labs kupuje švýcarský robotický start-up Mimic za „devítimístnou částku“ a zakládá novou divizi Black Forest Labs Robotics, uvedl Techmeme s odkazem na Wired.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2131016320741511525"
+          },
+          "published_at": "2026-12-10T14:20:57+01:00"
+        },
+        {
+          "title": "Zdroje: ceny serverů Nvidia B300 na čínském černém trhu vzrostly asi o 30 % na 2,7 milionu dolarů",
+          "summary": "Ceny serverů Nvidia B300 na čínském černém trhu začátkem prosince po nových amerických omezeních vzrostly zhruba o 30 % na 2,7 milionu dolarů a vyžadují minimální objednávku 32 kusů, uvedl Techmeme s odkazem na Bloomberg.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2131020225386864729"
+          },
+          "published_at": "2026-12-10T14:36:28+01:00"
+        },
+        {
+          "title": "Amazon si zajistil více než 70 startů raket od Relativity Space Erica Schmidta",
+          "summary": "Amazon si zajistil více než 70 startů raket od Relativity Space Erica Schmidta v rámci „významného mnohamiliardového závazku“, protože rozšiřuje okruh raketových partnerů, uvedl Techmeme s odkazem na CNBC.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2131051676673216872"
+          },
+          "published_at": "2026-12-10T16:41:27+01:00"
+        },
+        {
+          "title": "Cloudflare od 2. ledna vypne veřejný DNS resolver 1.1.1.1 pro adresy v Belgii",
+          "summary": "Cloudflare podle Techmeme uvedl, že 2. ledna zastaví svůj veřejný DNS resolver 1.1.1.1 pro všechny IP adresy geolokované do Belgie, aby se vyhnul pokutám 100 000 eur denně za nedodržení předpisů.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2131025142486806560"
+          },
+          "published_at": "2026-12-10T14:56:01+01:00"
+        },
+        {
+          "title": "OpenAI a Anthropic přispějí po 100 milionech dolarů do fondu na bydlení v San Franciscu",
+          "summary": "OpenAI a Anthropic se každý zavázaly přispět 100 miliony dolarů jako kotva fondu San Francisco Housing Catalyst Fund o objemu 240 milionů dolarů, který má podpořit výstavbu, uvedl Techmeme s odkazem na WSJ. Boom AI podle zprávy žene nahoru nájmy.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2130998745945014606"
+          },
+          "published_at": "2026-12-10T13:11:07+01:00"
+        },
+        {
+          "title": "ZaiNar získal 190 milionů dolarů v kole Series A2 při ocenění 3,5 miliardy",
+          "summary": "ZaiNar, který mění bezdrátové sítě na 3D prostorové senzory pro roboty, získal 190 milionů dolarů v kole Series A2 při ocenění 3,5 miliardy dolarů po investici, oproti více než 1 miliardě v únoru, uvedl Techmeme s odkazem na Axios.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2131123281445155257"
+          },
+          "published_at": "2026-12-10T21:25:59+01:00"
+        },
+        {
+          "title": "Rowan pozastavuje práce na datovém centru v Texasu, které je součástí výstavby za 4,2 miliardy dolarů",
+          "summary": "Společnost Rowan podle Techmeme s odkazem na Bloomberg pozastavuje práce na svém datovém centru v Texasu, které je součástí výstavby za 4,2 miliardy dolarů pronajaté velké americké technologické firmě. Důvodem je státem nařízený audit, který zdržuje připojení k síti.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2131218966244974799"
+          },
+          "published_at": "2026-12-11T03:46:12+01:00"
+        }
+      ]
+    },
+    {
+      "id": "aiprax",
+      "items": [
+        {
+          "title": "Claude Duet skončil ve fázi výzkumného náhledu a je dostupný ve více než 150 zemích",
+          "summary": "Anthropic uvolnil Claude Duet z výzkumného náhledu. Jde o proaktivního pracovního agenta, který kontroluje připojené nástroje, jako je e-mail a kalendář, a ujímá se úkolů, aniž by čekal na pokyn. Je dostupný ve více než 150 zemích pro plány Pro, Max, Ultra a Team bez pořadníku; TestingCatalog uvedl, že EHP, Británie a Švýcarsko jsou z dostupnosti vyňaty.",
+          "source": {
+            "name": "@claudeai (Claude)",
+            "url": "https://x.com/claudeai/status/2131090969177334183"
+          },
+          "published_at": "2026-12-10T19:17:35+01:00"
+        },
+        {
+          "title": "Google DeepMind představil AlphaFold Kinome, který předpovídá, jak buňky zpracovávají signály",
+          "summary": "Google DeepMind představil AlphaFold Kinome, model AI, který předpovídá, jak buňky zpracovávají signály. Firma uvádí, že AlphaFold dříve zmapoval 3D tvary více než 200 milionů proteinů a nový model má přiblížit vytvoření „virtuální buňky“.",
+          "source": {
+            "name": "@GoogleDeepMind (Google DeepMind)",
+            "url": "https://x.com/GoogleDeepMind/status/2131026645905551768"
+          },
+          "published_at": "2026-12-10T15:01:59+01:00"
+        },
+        {
+          "title": "OpenAI: GPT-6.2 Astra sám napsal software, který z cryo-EM snímků za hodiny vytvořil 3D mapu proteinu",
+          "summary": "OpenAI uvedlo, že GPT-6.2 Astra sám napsal software, který z nezpracovaných snímků kryoelektronové mikroskopie vytvořil 3D mapu proteinu během hodin, zatímco taková analýza obvykle trvá týdny. Mapy podle firmy zachycují jemné molekulární detaily, které mohou vědcům pomoci pochopit, jak se léky vážou na proteiny.",
+          "source": {
+            "name": "@OpenAI (OpenAI)",
+            "url": "https://x.com/OpenAI/status/2131129311134650805"
+          },
+          "published_at": "2026-12-10T21:49:56+01:00"
+        },
+        {
+          "title": "Google vydal modely pro přepis řeči Gemini Transcribe 1 a Transcribe Live 1",
+          "summary": "Google vydal dva nové modely pro převod řeči na text, Gemini Transcribe 1 a Transcribe Live 1, s novým systémem pojmenování Gemini Audio, vyšší přesností a podporou zhruba 1 000 vlastních termínů, uvedl Techmeme. Artificial Analysis uvedl, že Gemini Transcribe Live 1 je třetí v jeho žebříčku streamovaného přepisu řeči.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2131093041851367447"
+          },
+          "published_at": "2026-12-10T19:25:49+01:00"
+        },
+        {
+          "title": "Microsoft MAI Code 2.1 v GitHub Copilot CLI získal 53 bodů v Coding Agent Index, stejně jako GPT-6.2 Astra",
+          "summary": "Model Microsoft MAI Code 2.1 v GitHub Copilot CLI získal 53 bodů v Coding Agent Index a vyrovnal se úrovni GPT-6.2 Astra v Codexu, uvedl TestingCatalog. Microsoft podle něj v posledních měsících hodně zlepšuje prostředí GitHub Copilot.",
+          "source": {
+            "name": "@testingcatalog (🚨 AI News | TestingCatalog)",
+            "url": "https://x.com/testingcatalog/status/2131090081125638601"
+          },
+          "published_at": "2026-12-10T19:14:03+01:00"
+        },
+        {
+          "title": "Studie UC Berkeley: volba „harnessu“ u kódovacích agentů může zvýšit náklady až 5,1krát, úspěšnost mění málo",
+          "summary": "Nová studie UC Berkeley podle Rohana Paula ukazuje, že při stejném modelu volba kódovacího harnessu – softwaru kolem modelu – mění náklady mnohem víc než úspěšnost. Harness podle studie často téměř nemění úspěšnost, ale může znásobit náklady až 5,1krát.",
+          "source": {
+            "name": "@rohanpaul_ai (Rohan Paul)",
+            "url": "https://x.com/rohanpaul_ai/status/2131214890916557012"
+          },
+          "published_at": "2026-12-11T03:30:00+01:00"
+        },
+        {
+          "title": "Google DeepMind: stejný model AI se chová bezpečněji nebo méně bezpečně podle agentního harnessu",
+          "summary": "Nová studie Google DeepMind podle Rohana Paula zjistila, že stejný model AI se chová výrazně bezpečněji nebo méně bezpečně podle agentního harnessu, který ho obklopuje – tedy promptů, nástrojů a smyčky kolem modelu. Bezpečnostní hodnocení obvykle testují model v jednom harnessu specifickém pro daný benchmark.",
+          "source": {
+            "name": "@rohanpaul_ai (Rohan Paul)",
+            "url": "https://x.com/rohanpaul_ai/status/2131184691948753144"
+          },
+          "published_at": "2026-12-11T01:30:00+01:00"
+        },
+        {
+          "title": "vLLM: s Kimi K3.1 Pro na NVIDIA Vera Rubin NVL72 dosahuje 103 500 tokenů za sekundu na GPU",
+          "summary": "vLLM uvedl, že s Dynamo nyní při obsluze modelu Kimi K3.1 Pro na NVIDIA Vera Rubin NVL72 dosahuje 103 500 tokenů za sekundu na GPU při 238 tokenech za sekundu na uživatele. To je podle něj osminásobek propustnosti NVIDIA GB300 při stejné interaktivitě v testu SemiAnalysis AgentX.",
+          "source": {
+            "name": "@vllm_project (vLLM)",
+            "url": "https://x.com/vllm_project/status/2131162383217549367"
+          },
+          "published_at": "2026-12-11T00:01:21+01:00"
+        },
+        {
+          "title": "Jerry Liu oznámil OCRia-nano-1.5, otevřený model pro parsování dokumentů na CPU",
+          "summary": "Jerry Liu z LlamaIndex oznámil OCRia-nano-1.5, který označil za nejpřesnější pipeline pro parsování dokumentů na CPU; podle něj překonává GPU modely VLM, které jsou 18krát až 31krát větší. Model má otevřené váhy.",
+          "source": {
+            "name": "@jerryjliu0 (Jerry Liu)",
+            "url": "https://x.com/jerryjliu0/status/2131115393674784831"
+          },
+          "published_at": "2026-12-10T20:54:38+01:00"
+        },
+        {
+          "title": "Studie: experti považují 29 ze 41 hrozeb „rojů“ AI agentů pro demokracii za pravděpodobné do dvou let",
+          "summary": "Studie podle Rohana Paula zjistila, že experti označili 29 ze 41 hrozeb, které pro demokracii představují sítě AI agentů, za pravděpodobné ve velkém měřítku během dvou let. Sítě AI agentů podle ní mohou provozovat mnoho falešných účtů, které se přizpůsobují a koordinují napříč platformami.",
+          "source": {
+            "name": "@rohanpaul_ai (Rohan Paul)",
+            "url": "https://x.com/rohanpaul_ai/status/2131127833749839889"
+          },
+          "published_at": "2026-12-10T21:44:04+01:00"
+        },
+        {
+          "title": "Toronto zmrazilo na rok stavební povolení pro datová centra větší než 5 000 m²",
+          "summary": "Městská rada v Torontu podle Bloombergu, jak jej cituje Rohan Paul, na jeden rok zmrazila stavební povolení pro datová centra větší než 5 000 metrů čtverečních. Pravidlo se vztahuje i na stávající areály, které tuto hranici překročí, ale jen v zónách pro zaměstnání, nikoli ve smíšených oblastech.",
+          "source": {
+            "name": "@rohanpaul_ai (Rohan Paul)",
+            "url": "https://x.com/rohanpaul_ai/status/2131199792302735834"
+          },
+          "published_at": "2026-12-11T02:30:00+01:00"
+        },
+        {
+          "title": "Swiss Re: Waymo má nejméně o 87,5 % nižší frekvenci škod na majetku než nejpřísnější lidský benchmark",
+          "summary": "Analýza pojišťovny Swiss Re založená na 220 milionech ujetých mil podle Ethana Mollicka zjistila, že Waymo je „pozoruhodně bezpečné“: „základní frekvence pojistných událostí je nejméně o 87,5 % nižší u škod na majetku a o 86,6 % nižší u újmy na zdraví než u nejpřísnějšího vybraného benchmarku lidského řízení“.",
+          "source": {
+            "name": "@emollick (Ethan Mollick)",
+            "url": "https://x.com/emollick/status/2131091377408876851"
+          },
+          "published_at": "2026-12-10T19:19:12+01:00"
+        },
+        {
+          "title": "Canva spustila asistenta Cora, který vytváří designy v Canvě přes chat",
+          "summary": "Canva spustila AI asistenta Cora, který umožňuje uživatelům vytvářet designy v Canvě přes chat, uvedl TestingCatalog. Výsledné designy fungují jako jiné designy v Canvě, takže uživatel může po vytvoření ručně upravit text, grafy nebo obrázky.",
+          "source": {
+            "name": "@testingcatalog (🚨 AI News | TestingCatalog)",
+            "url": "https://x.com/testingcatalog/status/2131132028653318243"
+          },
+          "published_at": "2026-12-10T22:00:44+01:00"
+        },
+        {
+          "title": "Agnes Video 3.0 Preview je první v žebříčku Artificial Analysis pro text-to-video se zvukem",
+          "summary": "Agnes Video 3.0 Preview se dostal na první místo žebříčku AA-Video-T2V v2.1 od Artificial Analysis pro převod textu na video se zvukem, zatímco Agnes-Video-2.5 byl 19. Singapurská laboratoř Agnes AI podle Artificial Analysis zpřístupnila API k nástupci předchozího modelu.",
+          "source": {
+            "name": "@ArtificialAnlys (Artificial Analysis)",
+            "url": "https://x.com/ArtificialAnlys/status/2131176054693961987"
+          },
+          "published_at": "2026-12-11T00:55:41+01:00"
+        }
+      ]
+    },
+    {
+      "id": "ua",
+      "items": [
+        {
+          "title": "Guvernér ukrajinské centrální banky Andrij Pyšnyj rezignoval, jako důvod uvedl napjatý vztah se Zelenským",
+          "summary": "Guvernér Národní banky Ukrajiny Andrij Pyšnyj rezignoval a jako důvod uvedl napjatý vztah s prezidentem Zelenským, uvedl Kyiv Independent. „Zdravá hospodářská politika vyžaduje vzájemnou důvěru mezi institucemi a respekt k pravomocem a odpovědnosti každé z nich,“ napsal Pyšnyj na Facebooku. Reuters později informoval, že guvernér podal demisi.",
+          "source": {
+            "name": "@KyivIndependent (The Kyiv Independent)",
+            "url": "https://x.com/KyivIndependent/status/2131138415307505830"
+          },
+          "published_at": "2026-12-10T22:26:07+01:00"
+        },
+        {
+          "title": "Rusko podle Zelenského vypálilo na Kyjev a Dnipro 16 balistických raket za necelou hodinu",
+          "summary": "Rusko podle prezidenta Zelenského vypálilo na Kyjev a Dnipro 16 balistických raket za necelou hodinu, uvedl Kyiv Post. Údery zasáhly civilní infrastrukturu v obou městech a mířily také na Záporoží a Černihivskou, Charkovskou, Sumskou a Oděskou oblast. Ukrajinské ministerstvo obrany uvedlo, že útoky zasáhly elektřinu, vodu a teplo, které civilisté potřebují k přežití zimy.",
+          "source": {
+            "name": "@KyivPost (KyivPost)",
+            "url": "https://x.com/KyivPost/status/2131150378762965017"
+          },
+          "published_at": "2026-12-10T23:13:39+01:00"
+        },
+        {
+          "title": "Ruští představitelé nyní uvádějí 14 mrtvých po ukrajinském úderu na Taganrog, devět lidí je nezvěstných",
+          "summary": "Ruští představitelé nyní uvádějí, že při ukrajinském úderu na Taganrog na jihu Ruska zahynulo 14 lidí a dalších devět je nezvěstných, uvedla Meduza. V nemocnicích zůstává 69 lidí, z toho devět ve vážném stavu, a Rostovská oblast v pátek vyhlásí den smutku. Ve včerejším vydání byl uváděn počet osmi mrtvých; jde tedy o nový vývoj.",
+          "source": {
+            "name": "@meduza_en (Meduza in English)",
+            "url": "https://x.com/meduza_en/status/2131172862916546992"
+          },
+          "published_at": "2026-12-11T00:43:00+01:00"
+        },
+        {
+          "title": "Rakety podle zpráv zasáhly ruský závod na polovodiče v Bolchově, guvernér uvádí nejméně dva mrtvé",
+          "summary": "Rakety podle zpráv zasáhly ruský závod na polovodičové součástky v Bolchově v Orjolské oblasti, uvedl Euromaidan Press. Závod podle ukrajinského generálního štábu v roce 2025 dodával výrobcům letounů Suchoj a raket Iskander a Kinžal. Orjolský guvernér Andrej Klyčkov podle NOEL Reports potvrdil, že tři rakety zasáhly průmyslové objekty v Bolchově a zabily nejméně dva lidi; ruská média podle téhož zdroje uvádějí, že osud 32 zaměstnanců je neznámý.",
+          "source": {
+            "name": "@EuromaidanPress (Euromaidan Press)",
+            "url": "https://x.com/EuromaidanPress/status/2131171608001712615"
+          },
+          "published_at": "2026-12-11T00:38:01+01:00"
+        },
+        {
+          "title": "Zelenskyj: ukrajinská rozvědka získala ruské dokumenty o plánech na novou armádu s více než 40 000 vojáky v Kaliningradu",
+          "summary": "Prezident Zelenskyj podle Meduzy řekl, že ukrajinská rozvědka získala ruské dokumenty popisující plány na vytvoření nové armády s více než 40 000 vojáky v Kaliningradu. Kyiv Post uvedl, že Zelenskyj mluvil o nové kombinované armádě pro další destabilizační operace v Evropě.",
+          "source": {
+            "name": "@meduza_en (Meduza in English)",
+            "url": "https://x.com/meduza_en/status/2131157764307099825"
+          },
+          "published_at": "2026-12-10T23:43:00+01:00"
+        },
+        {
+          "title": "Záporožská jaderná elektrárna znovu přišla o vnější napájení, čtyři dny po dokončení oprav",
+          "summary": "Záporožská jaderná elektrárna znovu přišla o vnější napájení, čtyři dny po dokončení oprav, uvedl Kyiv Independent. MAAE uvedla, že vnější napájení bylo den předtím ztraceno téměř na dvě hodiny a šlo o 29. ztrátu vnějšího napájení největší jaderné elektrárny v Evropě od začátku konfliktu. Šéf MAAE Rafael Grossi řekl, že zásobování elektrárny elektřinou zůstává „extrémně zranitelné“.",
+          "source": {
+            "name": "@KyivIndependent (The Kyiv Independent)",
+            "url": "https://x.com/KyivIndependent/status/2131178862390255674"
+          },
+          "published_at": "2026-12-11T01:06:50+01:00"
+        },
+        {
+          "title": "Macron a Zelenskyj se dohodli na schůzce koalice pro protibalistickou obranu v Paříži",
+          "summary": "Francouzský prezident Emmanuel Macron 10. prosince oznámil, že se s prezidentem Zelenským dohodli na svolání schůzky koalice pro protibalistickou obranu Ukrajiny v Paříži, uvedl Kyiv Independent. Kyiv Post dříve napsal, že oba diskutovali o urychlení protibalistického systému FREYJA, protivzdušné obrany a schopností úderů na dlouhou vzdálenost.",
+          "source": {
+            "name": "@KyivIndependent (The Kyiv Independent)",
+            "url": "https://x.com/KyivIndependent/status/2131217898798801187"
+          },
+          "published_at": "2026-12-11T03:41:57+01:00"
+        },
+        {
+          "title": "Ruský úder poblíž obchodního centra v centru Záporoží zranil pět lidí",
+          "summary": "Ruský úder zasáhl poblíž obchodního centra v centru Záporoží a zranil pět lidí – dva muže a tři ženy, uvedly podle Kyiv Post oblastní úřady. Výbuch poškodil výškové bytové domy, okna obchodního centra a auta.",
+          "source": {
+            "name": "@KyivPost (KyivPost)",
+            "url": "https://x.com/KyivPost/status/2131079681453740533"
+          },
+          "published_at": "2026-12-10T18:32:44+01:00"
+        },
+        {
+          "title": "Zelenskyj: ukrajinské síly zasáhly ruský závod na pohonné náplně pro motory raket Iskander",
+          "summary": "Ukrajinské síly zasáhly klíčový ruský závod vyrábějící pohonné náplně pro motory balistických raket Iskander, uvedl podle Kyiv Post prezident Zelenskyj. Oznámil také velké škody na podniku, který vyrábí nejméně třetinu ruských výbušnin.",
+          "source": {
+            "name": "@KyivPost (KyivPost)",
+            "url": "https://x.com/KyivPost/status/2131069747903303933"
+          },
+          "published_at": "2026-12-10T17:53:15+01:00"
+        },
+        {
+          "title": "FT: Ukrajina by na bezpečnost mohla potřebovat až 900 miliard dolarů za 10 let, pokud válka skončí bez vstupu do NATO",
+          "summary": "Ukrajina bude podle výpočtů připravených Ukrajinou a jejími západními partnery potřebovat až 900 miliard dolarů během 10 let k zajištění své bezpečnosti, pokud válka skončí bez jejího vstupu do NATO, uvedla Meduza s odkazem na Financial Times.",
+          "source": {
+            "name": "@meduza_en (Meduza in English)",
+            "url": "https://x.com/meduza_en/status/2131162992507047990"
+          },
+          "published_at": "2026-12-11T00:03:47+01:00"
+        },
+        {
+          "title": "Evropská komise poskytne 35 milionů eur klastru obranných inovací Brave1",
+          "summary": "Evropská komise poskytne 35 milionů eur ukrajinskému klastru obranných inovací Brave1, uvedl NOEL Reports. Nejméně 175 ukrajinských a evropských projektů obranných technologií získá granty až 200 000 eur, které mají pomoci start-upům proměnit pokročilé prototypy v nasaditelná řešení.",
+          "source": {
+            "name": "@NOELreports (NOELREPORTS 🇪🇺 🇺🇦)",
+            "url": "https://x.com/NOELreports/status/2131074008774815808"
+          },
+          "published_at": "2026-12-10T18:10:11+01:00"
+        },
+        {
+          "title": "Ukrajinský parlament schválil rozpočet na rok 2027: obrana a bezpečnost 4,8 bilionu hřiven",
+          "summary": "Ukrajinský parlament schválil státní rozpočet na rok 2027 254 hlasy, uvedl NOEL Reports. Obrana a bezpečnost dostanou 4,8 bilionu hřiven (106,3 miliardy dolarů), tedy 67 % celkových výdajů a 43,5 % HDP. Na zbraně a vojenskou techniku je vyčleněno přes 2 biliony hřiven (44,3 miliardy dolarů).",
+          "source": {
+            "name": "@NOELreports (NOELREPORTS 🇪🇺 🇺🇦)",
+            "url": "https://x.com/NOELreports/status/2131008312015495463"
+          },
+          "published_at": "2026-12-10T13:49:08+01:00"
+        },
+        {
+          "title": "OSN: civilní oběti na území pod kontrolou Ukrajiny vzrostly od června do listopadu meziročně o 76 %",
+          "summary": "Civilní oběti na území pod kontrolou Ukrajiny vzrostly od června do listopadu meziročně o 76 %, uvedla podle Kyiv Independent OSN. Červenec měl podle zprávy nejvyšší měsíční počet civilních obětí od března 2022.",
+          "source": {
+            "name": "@KyivIndependent (The Kyiv Independent)",
+            "url": "https://x.com/KyivIndependent/status/2131111229943099511"
+          },
+          "published_at": "2026-12-10T20:38:06+01:00"
+        },
+        {
+          "title": "EU se dohodla na zahrnutí Ukrajiny a Moldavska do plánů vojenské mobility",
+          "summary": "EU se dohodla na zahrnutí Ukrajiny a Moldavska do plánů vojenské mobility, uvedl Kyiv Independent. Evropský komisař pro obranu Andrius Kubilius řekl, že bez dobře organizované a koordinované vojenské mobility se všechny vojenské plány obrany a odstrašení „velmi snadno mohou stát prázdným papírem“.",
+          "source": {
+            "name": "@KyivIndependent (The Kyiv Independent)",
+            "url": "https://x.com/KyivIndependent/status/2131096155069043136"
+          },
+          "published_at": "2026-12-10T19:38:11+01:00"
+        },
+        {
+          "title": "Evropská komise zpřísnila pravidla dočasné ochrany pro nově příchozí Ukrajince s vazbou na vojenské povinnosti",
+          "summary": "Evropská komise vydala revidované pokyny, které zpřísňují pravidla dočasné ochrany pro nově příchozí ukrajinské občany v souvislosti s vojenskými povinnostmi, uvedl Kyiv Post. Příchozí od 5. srpna bez ukrajinského povolení k vycestování už na ochranu nemají nárok.",
+          "source": {
+            "name": "@KyivPost (KyivPost)",
+            "url": "https://x.com/KyivPost/status/2131088833726791786"
+          },
+          "published_at": "2026-12-10T19:09:06+01:00"
+        },
+        {
+          "title": "ISW: čistý územní zisk Ruska v roce 2026 je jen 659 km², zhruba dvanáctina údaje ruského ministerstva obrany",
+          "summary": "Nezávislé hodnocení Institutu pro studium války (ISW) uvádí čistý územní zisk Ruska v roce 2026 jen 659 km², uvedl EUvsDisinfo. To je zhruba dvanáctina údaje, který uvádí ruské ministerstvo obrany, a desetina toho, co Rusko tvrdilo, že dobylo v roce 2025.",
+          "source": {
+            "name": "@EUvsDisinfo (EUvsDisinfo)",
+            "url": "https://x.com/EUvsDisinfo/status/2131074918494384505"
+          },
+          "published_at": "2026-12-10T18:13:48+01:00"
+        },
+        {
+          "title": "Ukrajina, USA a Rusko jednají o humanitární misi k evakuaci civilistů ze dvou okupovaných osad",
+          "summary": "Ukrajina, USA a Rusko jednají o nové humanitární misi k evakuaci civilistů ze dvou okupovaných osad na jihu Ukrajiny, uvedl Kyiv Post. Kyjev a Washington plán podporují a čekají na odpověď Moskvy.",
+          "source": {
+            "name": "@KyivPost (KyivPost)",
+            "url": "https://x.com/KyivPost/status/2131087595925111225"
+          },
+          "published_at": "2026-12-10T19:04:11+01:00"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "Indie cílí na obchod s Českem za 8 miliard dolarů a podepsala sedm dohod od obrany po jadernou energetiku",
+          "summary": "Indie cílí na obchod s Českou republikou v hodnotě 8 miliard dolarů a podepsala sedm dohod, které sahají od obrany po jadernou energetiku, uvedl Economic Times ve svém hlavním článku.",
+          "source": {
+            "name": "@EconomicTimes (Economic Times)",
+            "url": "https://x.com/EconomicTimes/status/2131220583262392644"
+          },
+          "published_at": "2026-12-11T03:52:37+01:00"
+        },
+        {
+          "title": "Trump: USA prodlouží obchodní příměří s Čínou před setkáním se Si Ťin-pchingem",
+          "summary": "Prezident Donald Trump podle Nikkei Asia řekl, že USA prodlouží obchodní příměří s Čínou před setkáním se Si Ťin-pchingem. Stejnou zprávu přinesly také Financial Times a Straits Times.",
+          "source": {
+            "name": "@NikkeiAsia (Nikkei Asia)",
+            "url": "https://x.com/NikkeiAsia/status/2131184730078921096"
+          },
+          "published_at": "2026-12-11T01:30:09+01:00"
+        },
+        {
+          "title": "Gadi Eisenkot se stal izraelským premiérem a vystřídal Netanjahua, Kneset hlasoval 58:50",
+          "summary": "Gadi Eisenkot se stal 15. premiérem Izraele, uvedla NEXTA. Při hlasování podle jmen hlasovalo pro jeho vládu 58 poslanců Knesetu a 50 proti. Financial Times napsal, že jeho pětistranná koalice vyhrála hlasování o důvěře a ukončila mocenskou nadvládu Benjamina Netanjahua.",
+          "source": {
+            "name": "@nexta_tv (NEXTA)",
+            "url": "https://x.com/nexta_tv/status/2131124925712801903"
+          },
+          "published_at": "2026-12-10T21:32:31+01:00"
+        },
+        {
+          "title": "Francouzský premiér Lecornu chce v rozpočtu na rok 2027 zvýšit škrty výdajů na 58 miliard eur",
+          "summary": "Francouzský premiér Lecornu plánuje v rozpočtu na rok 2027 zvýšit škrty výdajů na 58 miliard eur, uvedl Reuters.",
+          "source": {
+            "name": "@ReutersWorld (Reuters World)",
+            "url": "https://x.com/ReutersWorld/status/2131184783938011221"
+          },
+          "published_at": "2026-12-11T01:30:22+01:00"
+        },
+        {
+          "title": "Bloomberg: Austrálie škrtne výdaje o více než 13 miliard australských dolarů, aby zkrotila inflaci",
+          "summary": "Austrálie podle Bloombergu sníží výdaje v řadě programů, aby pomohla zkrotit inflaci, a cílí na úspory přes 13 miliard australských dolarů, i když zpomalující ekonomika a rostoucí nezaměstnanost v příštích letech prohloubí schodek rozpočtu. Straits Times uvedl úspory 11 miliard; údaje se liší, proto je třeba je brát jako údaje jednotlivých médií.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2131189737431912717"
+          },
+          "published_at": "2026-12-11T01:50:03+01:00"
+        },
+        {
+          "title": "OECD: nezaměstnanost v říjnu zůstala na 5,0 %, počet nezaměstnaných vzrostl na 35,5 milionu",
+          "summary": "Míra nezaměstnanosti v OECD zůstala v říjnu 2026 beze změny na 5,0 % a pohybuje se kolem této úrovně od března 2022, uvedla OECD Statistics. Počet nezaměstnaných v OECD vzrostl o 171 000 na 35,5 milionu.",
+          "source": {
+            "name": "@OECD_Stat (OECD Statistics)",
+            "url": "https://x.com/OECD_Stat/status/2130982964494520606"
+          },
+          "published_at": "2026-12-10T12:08:25+01:00"
+        },
+        {
+          "title": "Globální dluh dosáhl rekordních 372 bilionů dolarů, AI a státy soupeří o kapitál",
+          "summary": "Globální dluh dosáhl rekordních 372 bilionů dolarů, zatímco umělá inteligence a státy soupeří o kapitál, uvedl Economic Times.",
+          "source": {
+            "name": "@EconomicTimes (Economic Times)",
+            "url": "https://x.com/EconomicTimes/status/2130940636358398135"
+          },
+          "published_at": "2026-12-10T09:20:13+01:00"
+        },
+        {
+          "title": "Indie: obchodní deficit se zbožím v dubnu až říjnu 2026 vzrostl na 218,15 miliardy dolarů",
+          "summary": "Indický obchodní deficit se zbožím se v dubnu až říjnu 2026 rozšířil na 218,15 miliardy dolarů z 199,46 miliardy ve stejném období předchozího roku, uvedl Economic Times. Vývoz přitom podle něj rostl rychleji než dovoz.",
+          "source": {
+            "name": "@EconomicTimes (Economic Times)",
+            "url": "https://x.com/EconomicTimes/status/2131216284981350418"
+          },
+          "published_at": "2026-12-11T03:35:33+01:00"
+        },
+        {
+          "title": "Británie oznámila dohody s Indií za 550 milionů liber, které mají vytvořit 2 600 pracovních míst",
+          "summary": "Britský ministr financí John Healey během své první oficiální návštěvy Nového Dillí ve čtvrtek oznámil, že Británie získala nové obchodní a investiční dohody s Indií za 550 milionů liber (717 milionů dolarů), které mají vytvořit přes 2 600 pracovních míst, uvedl Economic Times. Jednání probíhají na pozadí sporu o indická cla na skotskou whisky.",
+          "source": {
+            "name": "@EconomicTimes (Economic Times)",
+            "url": "https://x.com/EconomicTimes/status/2130997355180613815"
+          },
+          "published_at": "2026-12-10T13:05:36+01:00"
+        },
+        {
+          "title": "MMF schválil Nepálu 105 milionů dolarů po ničivých záplavách",
+          "summary": "Mezinárodní měnový fond schválil Nepálu 105 milionů dolarů po ničivých záplavách, uvedl The Straits Times.",
+          "source": {
+            "name": "@straits_times (The Straits Times)",
+            "url": "https://x.com/straits_times/status/2131174038881845546"
+          },
+          "published_at": "2026-12-11T00:47:40+01:00"
+        },
+        {
+          "title": "EBRD: špatné úvěry ve střední, východní a jihovýchodní Evropě vzrostly o 5,1 % na 29,4 miliardy eur",
+          "summary": "Špatné úvěry ve střední, východní a jihovýchodní Evropě vzrostly o 5,1 % na 29,4 miliardy eur po čtyřech letech poklesu, uvádí nejnovější NPL Monitor EBRD. Růst úvěrů snížil podíl špatných úvěrů na 1,8 %, ale náklady na energii a pomalejší růst představují nová rizika.",
+          "source": {
+            "name": "@EBRD (The EBRD)",
+            "url": "https://x.com/EBRD/status/2130981122796630474"
+          },
+          "published_at": "2026-12-10T12:01:06+01:00"
+        },
+        {
+          "title": "Čína slíbila použít měnové nástroje včetně snížení sazeb",
+          "summary": "Čína slíbila použít nástroje měnové politiky včetně snížení úrokových sazeb a udržet to, co označila za „přiměřené“ fiskální výdaje, uvedl Bloomberg.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2131009797021417884"
+          },
+          "published_at": "2026-12-10T13:55:02+01:00"
+        },
+        {
+          "title": "Venezuelská prozatímní vláda navrhla rozpočet na rok 2027 ve výši 27,7 miliardy dolarů, asi o 41 % více",
+          "summary": "Venezuelská prozatímní vláda navrhla rozpočet na rok 2027 odpovídající 27,7 miliardy dolarů, zhruba o 41 % více než výdaje v roce 2026, protože chce navázat na oživení těžby ropy, uvedl Bloomberg.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2131209873471721632"
+          },
+          "published_at": "2026-12-11T03:10:04+01:00"
+        },
+        {
+          "title": "Reuters: evropské zásoby plynu jsou na nejnižší úrovni, energetická rezerva Evropy je nebezpečně tenká",
+          "summary": "Evropská energetická rezerva je s příchodem zimy nebezpečně tenká a zásoby plynu jsou na nejnižší úrovni, uvedl Reuters. Aldo Spanjer z BNP Paribas Markets 360 řekl Reuters, že hlubší čerpání by mohlo Evropu v příštích měsících vystavit nákladnému shánění dodávek.",
+          "source": {
+            "name": "@ReutersBiz (Reuters Business)",
+            "url": "https://x.com/ReutersBiz/status/2131019342112526377"
+          },
+          "published_at": "2026-12-10T14:32:58+01:00"
+        },
+        {
+          "title": "Módí a Carney se setkají v sobotu, na stole je pravděpodobně předběžná obchodní dohoda",
+          "summary": "Indie a Kanada pravděpodobně oznámí předběžnou obchodní dohodu a dohodu o spolupráci zahrnující vojenský výcvik a sdílení zpravodajských informací během sobotního setkání premiérů Módího a Carneyho, uvedl Economic Times.",
+          "source": {
+            "name": "@EconomicTimes (Economic Times)",
+            "url": "https://x.com/EconomicTimes/status/2130958641574359307"
+          },
+          "published_at": "2026-12-10T10:31:46+01:00"
+        },
+        {
+          "title": "Boeing podle zpráv rozeslal výpovědi téměř 500 pracovníkům ve státě Washington",
+          "summary": "Boeing podle zpráv rozeslal výpovědi téměř 500 pracovníkům ve státě Washington, zatímco se snaží zvýšit výrobu svého nejprodávanějšího modelu 737 MAX, uvedl Mint. Pro některé pracovníky je posledním dnem tento týden. Jde o nepotvrzenou zprávu („reportedly“).",
+          "source": {
+            "name": "@livemint (Mint)",
+            "url": "https://x.com/livemint/status/2131216816274108650"
+          },
+          "published_at": "2026-12-11T03:37:39+01:00"
+        }
+      ]
+    },
+    {
+      "id": "sci",
+      "items": [
+        {
+          "title": "Science: mezinárodní aliance ověřuje 17 milionů řádků kódu důkazu Riemannovy hypotézy",
+          "summary": "Neformální aliance skupin z celého světa se snaží nezávisle ověřit a zjednodušit 17 milionů řádků počítačového kódu důkazu Riemannovy hypotézy, což je klíčový krok k jeho převodu do přirozeného jazyka, kterému lidé rozumějí, uvedl časopis Science. Za necelý týden podle něj dosáhli obrovského pokroku.",
+          "source": {
+            "name": "@ScienceMagazine (Science Magazine)",
+            "url": "https://x.com/ScienceMagazine/status/2131210617230901472"
+          },
+          "published_at": "2026-12-11T03:13:01+01:00"
+        },
+        {
+          "title": "PNAS: velociraptoři jsou pravděpodobně čtyři samostatné druhy",
+          "summary": "Velociraptoři jsou pravděpodobně čtyři samostatné druhy podle rámce pro vymezení morfologických druhů natrénovaného na aligátorech, uvedl PNAS. Metodu lze použít i na jiné skupiny fosilií, aby se zlepšilo pochopení druhové rozmanitosti dinosaurů.",
+          "source": {
+            "name": "@PNASNews (PNASNews)",
+            "url": "https://x.com/PNASNews/status/2131207401273544965"
+          },
+          "published_at": "2026-12-11T03:00:15+01:00"
+        },
+        {
+          "title": "Science: domorodé komunity v Amazonii pekly a uchovávaly chléb už nejméně před 750 lety",
+          "summary": "Archeologické důkazy z amazonského pralesa ukazují, že domorodé komunity vyráběly a uchovávaly chléb z manioku, původních hlíz a kukuřice už nejméně před 750 lety, uvádějí vědci v časopise Science. Zjištění podle časopisu odhalují dosud neprozkoumanou kapitolu světových dějin chleba a ukazují Amazonii jako samostatné centrum zemědělských inovací.",
+          "source": {
+            "name": "@ScienceMagazine (Science Magazine)",
+            "url": "https://x.com/ScienceMagazine/status/2131119519519191537"
+          },
+          "published_at": "2026-12-10T21:11:02+01:00"
+        },
+        {
+          "title": "Nature: jediná mutace v nádoru může urychlit růst rakoviny a vyvolat vedlejší účinky ve vzdálených tkáních",
+          "summary": "Jediná mutace v nádoru může spustit řetězec událostí v nádoru, mozku a těle, který urychlí růst rakoviny a vyvolá vedlejší účinky ve vzdálených tkáních, uvedl časopis Nature.",
+          "source": {
+            "name": "@Nature (nature)",
+            "url": "https://x.com/Nature/status/2131152219806339277"
+          },
+          "published_at": "2026-12-10T23:20:58+01:00"
+        },
+        {
+          "title": "Astronomové zjistili, že vzdálená galaxie „zemřela“ předčasně, i když měla dost stavebních kamenů pro růst",
+          "summary": "Astronomové zjistili, že vzdálená galaxie „zemřela“ dlouho před svým časem a přestala tvořit hvězdy, přestože měla dostatek stavebních kamenů pro růst, uvedl SPACE.com.",
+          "source": {
+            "name": "@SPACEdotcom (SPACE.com)",
+            "url": "https://x.com/SPACEdotcom/status/2131150970394669345"
+          },
+          "published_at": "2026-12-10T23:16:00+01:00"
+        },
+        {
+          "title": "Semaglutid zlepšil strukturu a funkci srdce u lidí se srdečním selháním se zachovanou ejekční frakcí a obezitou",
+          "summary": "Podstudie s magnetickou rezonancí srdce v rámci studie CAMEO-SEMA ukázala, že semaglutid významně zlepšil strukturu a funkci srdce u lidí se srdečním selháním se zachovanou ejekční frakcí a obezitou, uvedl Nature Medicine.",
+          "source": {
+            "name": "@NatureMedicine (Nature Medicine)",
+            "url": "https://x.com/NatureMedicine/status/2131057311540195733"
+          },
+          "published_at": "2026-12-10T17:03:50+01:00"
+        },
+        {
+          "title": "Lékařské společnosti oznámily zásadní přepracování doporučení pro prevenci srdečních chorob: může začít už před narozením",
+          "summary": "Prevence srdečních chorob může začít už před narozením a měla by pokračovat do stáří, oznámily lékařské společnosti při zásadním přepracování doporučení, uvedl STAT.",
+          "source": {
+            "name": "@statnews (STAT)",
+            "url": "https://x.com/statnews/status/2131109491517067741"
+          },
+          "published_at": "2026-12-10T20:31:11+01:00"
+        },
+        {
+          "title": "Každé těhotné ženě v Anglii bude nabídnuta jmenovaná porodní asistentka a v případě potřeby jmenovaný porodník",
+          "summary": "Každé těhotné ženě v Anglii bude nabídnuta jmenovaná porodní asistentka a v případě potřeby jmenovaný porodník, aby se zlepšila péče během těhotenství a po porodu, oznámila podle BMJ britská vláda.",
+          "source": {
+            "name": "@bmj_latest (The BMJ)",
+            "url": "https://x.com/bmj_latest/status/2131062015372181780"
+          },
+          "published_at": "2026-12-10T17:22:32+01:00"
+        },
+        {
+          "title": "PNAS: asi 4 570 povodí řek na světě bude mít kvůli změně klimatu pravděpodobně více dnů záplav ročně",
+          "summary": "Asi 4 570 povodí řek na světě bude mít s měnícím se klimatem pravděpodobně více dnů záplav v průměru za rok, uvedl PNAS. Řeky v povodí Konga, na západě Jižní Ameriky a na jihozápadě Severní Ameriky mohou mít naopak méně dnů záplav.",
+          "source": {
+            "name": "@PNASNews (PNASNews)",
+            "url": "https://x.com/PNASNews/status/2131116889401176285"
+          },
+          "published_at": "2026-12-10T21:00:35+01:00"
+        },
+        {
+          "title": "New Scientist: Země má téměř žádný xenon, což může znamenat, že je třeba přehodnotit vznik planet",
+          "summary": "Podle dosavadního chápání planetární vědy by Země měla mít hojnost těžkého bezbarvého plynu xenonu. Skutečnost, že ho máme téměř žádný, může znamenat, že je třeba přehodnotit, jak planety vznikají, uvedl New Scientist.",
+          "source": {
+            "name": "@newscientist (New Scientist)",
+            "url": "https://x.com/newscientist/status/2131120600923992169"
+          },
+          "published_at": "2026-12-10T21:15:20+01:00"
+        },
+        {
+          "title": "Brazílie vyhlásila novou chráněnou oblast pro jaguáry větší než Belgie",
+          "summary": "Brazílie ve čtvrtek vyhlásila novou chráněnou oblast pro jaguáry, která spojuje dvě existující rezervace a vytváří prostor pro největší kočkovitou šelmu Ameriky o rozloze větší než Belgie, uvedl Reuters.",
+          "source": {
+            "name": "@ReutersScience (Reuters Science News)",
+            "url": "https://x.com/ReutersScience/status/2131147191481733327"
+          },
+          "published_at": "2026-12-10T23:00:59+01:00"
+        },
+        {
+          "title": "Copernicus: listopad 2026 byl globálně nejteplejším listopadem a prvním měsícem s teplotou přes 2 °C nad předindustriální úrovní",
+          "summary": "Listopad 2026 byl globálně nejteplejším listopadem v historii měření a prvním měsícem s globální průměrnou teplotou více než 2 °C nad předindustriální úrovní, uvedla služba Copernicus. El Niño dál sílilo a přispělo k nejvyšší průměrné teplotě mořské hladiny v historii. Evropská agentura pro životní prostředí upozornila, že jeden měsíc nad 2 °C neznamená, že svět dosáhl oteplení o 2 °C.",
+          "source": {
+            "name": "@CopernicusECMWF (Copernicus ECMWF)",
+            "url": "https://x.com/CopernicusECMWF/status/2130994607089471914"
+          },
+          "published_at": "2026-12-10T12:54:40+01:00"
+        },
+        {
+          "title": "Britský Met Office: příští rok bude téměř jistě nejteplejším rokem na Zemi, a to „s velkým náskokem“",
+          "summary": "Příští rok bude téměř jistě nejteplejším rokem na Zemi, a to „s velkým náskokem“, uvedl ve čtvrtek britský meteorologický úřad, protože jev El Niño zesiluje dopad klimatické změny způsobené člověkem, napsal Reuters. Met Office očekává globální průměrnou teplotu 1,58–1,82 °C nad úrovní let 1850–1900.",
+          "source": {
+            "name": "@ReutersScience (Reuters Science News)",
+            "url": "https://x.com/ReutersScience/status/2131026369685467277"
+          },
+          "published_at": "2026-12-10T15:00:53+01:00"
+        },
+        {
+          "title": "PNAS: dobrovolný pohyb nohou může být obnoven i po úplném poranění míchy",
+          "summary": "Dobrovolný pohyb nohou může být obnoven i po úplném poranění míchy, uvedl PNAS. Čtyřicet sedm účastníků bylo požádáno, aby pohnuli nohama, zatímco vědci aplikovali epidurální stimulaci míchy pod motorickým prahem. Všichni pohnuli alespoň jedním kloubem.",
+          "source": {
+            "name": "@PNASNews (PNASNews)",
+            "url": "https://x.com/PNASNews/status/2131071657758322896"
+          },
+          "published_at": "2026-12-10T18:00:51+01:00"
+        },
+        {
+          "title": "NIH: specializované struktury na mozkových buňkách myší dokážou rozkládat tau protein spojený s Alzheimerovou chorobou",
+          "summary": "Výzkum financovaný NIH zjistil, že specializované struktury na mozkových buňkách myší dokážou rozkládat tau, protein spojený s Alzheimerovou chorobou. Objev může pomoci vysvětlit, jak zdravý mozek tau odstraňuje a co se děje, když tento proces selže.",
+          "source": {
+            "name": "@NIH (NIH)",
+            "url": "https://x.com/NIH/status/2131074984516653279"
+          },
+          "published_at": "2026-12-10T18:14:04+01:00"
+        },
+        {
+          "title": "JWST: astronomové objevili mladé planety, které vzplanou jako hvězdy",
+          "summary": "Astronomové pomocí Vesmírného dalekohledu Jamese Webba překvapivě objevili mladé planety, které vzplanou jako hvězdy, uvedl SPACE.com.",
+          "source": {
+            "name": "@SPACEdotcom (SPACE.com)",
+            "url": "https://x.com/SPACEdotcom/status/2131075223458124190"
+          },
+          "published_at": "2026-12-10T18:15:01+01:00"
+        },
+        {
+          "title": "Automatizovaný systém BAIBYS poprvé sám vybral spermii pro IVF",
+          "summary": "Poprvé automatizovaný systém s názvem BAIBYS, který kombinuje AI a robotiku, dokázal samostatně vybrat správnou spermii k injekci do vajíčka při IVF, uvedl STAT.",
+          "source": {
+            "name": "@statnews (STAT)",
+            "url": "https://x.com/statnews/status/2131017910424318253"
+          },
+          "published_at": "2026-12-10T14:27:16+01:00"
+        },
+        {
+          "title": "Vědci vypěstovali myší embrya od oplodnění až po fázi, kdy se začínají tvořit orgány, zcela mimo dělohu",
+          "summary": "Vědci vypěstovali myší embrya od oplodnění až po fázi vývoje, kdy se začínají tvořit orgány, zcela mimo dělohu, uvedl STAT.",
+          "source": {
+            "name": "@statnews (STAT)",
+            "url": "https://x.com/statnews/status/2130976169604305024"
+          },
+          "published_at": "2026-12-10T11:41:25+01:00"
+        },
+        {
+          "title": "Nature: rychlý globální růst a zesílení horečky dengue od roku 1990",
+          "summary": "Výzkumná studie v časopise Nature popisuje rychlý globální růst a zesílení horečky dengue od roku 1990.",
+          "source": {
+            "name": "@Nature (nature)",
+            "url": "https://x.com/Nature/status/2130982862987878490"
+          },
+          "published_at": "2026-12-10T12:08:00+01:00"
+        },
+        {
+          "title": "Evropská agentura pro životní prostředí: u sedmi ohnisek PFAS v šesti zemích platila veřejnost jako první",
+          "summary": "Sedm ohnisek znečištění PFAS v šesti zemích ukazuje stejný vzorec: veřejnost platila jako první a kompenzace přišla pozdě, jen zčásti, nebo vůbec, uvedla Evropská agentura pro životní prostředí. Nová zpráva „PFAS pollution in Europe – who is paying?“ sleduje každý případ od odhalení až po soud.",
+          "source": {
+            "name": "@EUEnvironment (EU EnvironmentAgency)",
+            "url": "https://x.com/EUEnvironment/status/2131005660854903227"
+          },
+          "published_at": "2026-12-10T13:38:36+01:00"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "items": [
+        {
+          "title": "Unai Emery podepsal s Aston Villou novou smlouvu do roku 2031",
+          "summary": "Aston Villa oznámila, že trenér Unai Emery podepsal novou dlouhodobou smlouvu a zavázal se klubu do roku 2031. Fabrizio Romano potvrdil, že jde o oficiální dohodu platnou do června 2031.",
+          "source": {
+            "name": "@AstonVilla (Aston Villa)",
+            "url": "https://x.com/AstonVilla/status/2130973339686760582"
+          },
+          "published_at": "2026-12-10T11:30:10+01:00"
+        },
+        {
+          "title": "Crystal Palace remizoval v Evropské lize s Jagiellonií 2:2",
+          "summary": "Crystal Palace remizoval v Evropské lize s polskou Jagiellonií 2:2, uvedl The Athletic. Jørgen Strand Larsen otevřel skóre ve sněhu, domácí za šest minut vyrovnali a do poločasu šli do vedení; Eddie Nketiah hlavou v 64. minutě srovnal. Palace má podle The Athletic v Evropské lize více bodů (9) než v Premier League (8).",
+          "source": {
+            "name": "@TheAthleticFC (The Athletic | Football)",
+            "url": "https://x.com/TheAthleticFC/status/2131112311402479944"
+          },
+          "published_at": "2026-12-10T20:42:23+01:00"
+        },
+        {
+          "title": "Brighton remizoval v Konferenční lize s Monakem 2:2, Diop dal dva góly během dvou minut",
+          "summary": "Brighton v Konferenční lize remizoval s Monakem 2:2. Tým Fabiana Hürzeler vedl 2:0, ale francouzský záložník Edan Diop dal ve druhém poločase dva góly během dvou minut, uvedl The Athletic. BBC MOTD napsala, že Brighton po třech zápasech bez gólu dvakrát skóroval, ale s Monakem jen remizoval a má jen jedno vítězství ze šesti.",
+          "source": {
+            "name": "@TheAthleticFC (The Athletic | Football)",
+            "url": "https://x.com/TheAthleticFC/status/2131145893001003388"
+          },
+          "published_at": "2026-12-10T22:55:50+01:00"
+        },
+        {
+          "title": "Sunderland na San Siru podlehl AC Milánu, tři góly v prvním poločase zajistily Milánu pohodlné vítězství",
+          "summary": "Sunderland zažil na San Siru zklamání: tři góly v prvním poločase zajistily AC Milánu pohodlné vítězství, uvedla BBC MOTD. The Athletic během zápasu psal, že domácí vedli 3:0 a osmnáctiletý Francesco Camarda vstřelil svůj první gól za Milán.",
+          "source": {
+            "name": "@BBCMOTD (Match of the Day)",
+            "url": "https://x.com/BBCMOTD/status/2131146943720251628"
+          },
+          "published_at": "2026-12-10T23:00:00+01:00"
+        },
+        {
+          "title": "Real Sociedad otočila proti Torreense z 0:2 v 67. minutě na 3:2 v 86. minutě",
+          "summary": "LaLiga vyzdvihla obrat Realu Sociedad proti Torreense: v 67. minutě prohrávala 0:2, v 86. minutě vedla 3:2. Klub po konci napsal, že jde o velmi důležité vítězství po obratu. CBS Sports Golazo uvedla, že Takefusa Kubo dal dva góly během dvou minut.",
+          "source": {
+            "name": "@LaLiga (LALIGA)",
+            "url": "https://x.com/LaLiga/status/2131145709894394165"
+          },
+          "published_at": "2026-12-10T22:55:06+01:00"
+        },
+        {
+          "title": "Getafe porazil v Konferenční lize Inter Escaldes 4:1",
+          "summary": "Getafe porazil v Konferenční lize andorrský Inter Club Escaldes 4:1 a získal první vítězství v soutěži. Góly dali Terrats dvakrát, Ünal a Zaid Romero, uvedl klub.",
+          "source": {
+            "name": "@GetafeCF (Getafe C.F.)",
+            "url": "https://x.com/GetafeCF/status/2131111143402012834"
+          },
+          "published_at": "2026-12-10T20:37:45+01:00"
+        },
+        {
+          "title": "Celta remizovala v Marseille 1:1 a dál je v potížích",
+          "summary": "Celta Vigo v Evropské lize remizovala v Marseille 1:1, ukončila špatnou sérii, ale dál je v potížích a musí vyhrát ve dvou zbývajících kolech, uvedl Mundo Deportivo.",
+          "source": {
+            "name": "@mundodeportivo (Mundo Deportivo)",
+            "url": "https://x.com/mundodeportivo/status/2131113460071334113"
+          },
+          "published_at": "2026-12-10T20:46:57+01:00"
+        },
+        {
+          "title": "Kluby Premier League nevyhrály ani jeden z devíti evropských zápasů tohoto týdne",
+          "summary": "Týmy Premier League nevyhrály ani jeden z devíti evropských zápasů tohoto týdne: anglické kluby čtyřikrát remizovaly a pětkrát prohrály, uvedl The Athletic.",
+          "source": {
+            "name": "@TheAthleticFC (The Athletic | Football)",
+            "url": "https://x.com/TheAthleticFC/status/2131156024727896377"
+          },
+          "published_at": "2026-12-10T23:36:05+01:00"
+        },
+        {
+          "title": "Everton: Christian Norgaard podstoupil operaci Achillovy šlachy a bude delší dobu chybět",
+          "summary": "Záložník Evertonu Christian Norgaard podstoupil operaci Achillovy šlachy a bude mimo hru „delší“ dobu, uvedl The Athletic. Klub ve čtvrtek potvrdil, že 32letý Norgaard podstoupil úspěšnou operaci a očekává se, že bude k dispozici ještě před koncem sezony 2026/27.",
+          "source": {
+            "name": "@TheAthleticFC (The Athletic | Football)",
+            "url": "https://x.com/TheAthleticFC/status/2131075781375750295"
+          },
+          "published_at": "2026-12-10T18:17:14+01:00"
+        },
+        {
+          "title": "Villarreal: Tajon Buchanan má zranění bicepsu femoris pravé nohy",
+          "summary": "Villarreal v lékařské zprávě uvedl, že Tajon Buchanan utrpěl zranění bicepsu femoris pravé nohy během zápasu proti Sabahu. Doba zotavení závisí na jeho vývoji.",
+          "source": {
+            "name": "@VillarrealCF (Villarreal CF)",
+            "url": "https://x.com/VillarrealCF/status/2131088436983377929"
+          },
+          "published_at": "2026-12-10T19:07:31+01:00"
+        },
+        {
+          "title": "Levante: Manu Sánchez byl úspěšně operován se zraněním kolena",
+          "summary": "Levante oznámil, že Manu Sánchez byl úspěšně operován se zraněním kolena.",
+          "source": {
+            "name": "@LevanteUD (Levante UD)",
+            "url": "https://x.com/LevanteUD/status/2131083485465247913"
+          },
+          "published_at": "2026-12-10T18:47:51+01:00"
+        },
+        {
+          "title": "Celta: Seba Cáceres má zranění bicepsu femoris pravé nohy z rozcvičky před zápasem v Marseille",
+          "summary": "Uruguayský fotbalista Seba Cáceres má zranění bicepsu femoris pravé nohy, které vzniklo při rozcvičce před zápasem s Marseille, uvedla Celta v lékařské zprávě. Hráč čeká na lékařská vyšetření, která určí rozsah zranění.",
+          "source": {
+            "name": "@RCCelta (Celta)",
+            "url": "https://x.com/RCCelta/status/2131129461999616033"
+          },
+          "published_at": "2026-12-10T21:50:32+01:00"
+        }
+      ]
+    },
+    {
+      "id": "barca",
+      "items": [
+        {
+          "title": "Laporta: „V lednu nepodepíšeme stopera“",
+          "summary": "Prezident Barcelony Joan Laporta podle Fabrizia Romana řekl: „V lednu nepodepíšeme stopera.“",
+          "source": {
+            "name": "@FabrizioRomano (Fabrizio Romano)",
+            "url": "https://x.com/FabrizioRomano/status/2131099719182979371"
+          },
+          "published_at": "2026-12-10T19:52:21+01:00"
+        },
+        {
+          "title": "Laporta by chtěl, aby Flick zůstal trenérem do roku 2031",
+          "summary": "Prezident Barcelony by chtěl, aby Hansi Flick byl jeho trenérem do roku 2031, tedy do konce jeho mandátu, uvedl Mundo Deportivo. Flick má smlouvu do roku 2028 plus jeden rok opce.",
+          "source": {
+            "name": "@mundodeportivo (Mundo Deportivo)",
+            "url": "https://x.com/mundodeportivo/status/2131053582317400132"
+          },
+          "published_at": "2026-12-10T16:49:01+01:00"
+        },
+        {
+          "title": "Laporta vysvětlil, proč Barça ustoupila od tiskové konference Daniho Alvese",
+          "summary": "Joan Laporta podle Mundo Deportivo vysvětlil, proč klub ustoupil od tiskové konference Daniho Alvese: „Ani Dani, ani my jsme nechtěli dostat Barçu do kontroverze a on sám řekl, že nechce poškodit Barçu a aby byl klub uprostřed tohoto příběhu.“",
+          "source": {
+            "name": "@mundodeportivo (Mundo Deportivo)",
+            "url": "https://x.com/mundodeportivo/status/2131135688623997275"
+          },
+          "published_at": "2026-12-10T22:15:17+01:00"
+        },
+        {
+          "title": "Otevřený trénink Barçy na hřišti Johana Cruyffa bude v pondělí 28. prosince",
+          "summary": "Tým Hansiho Flicka bude trénovat s veřejností v pondělí 28. prosince, první pracovní den po vánočních prázdninách, uvedl Mundo Deportivo.",
+          "source": {
+            "name": "@mundodeportivo (Mundo Deportivo)",
+            "url": "https://x.com/mundodeportivo/status/2131132193808236969"
+          },
+          "published_at": "2026-12-10T22:01:24+01:00"
+        },
+        {
+          "title": "Superpočítač Opty: Barça je největším favoritem na vítězství v Lize mistrů",
+          "summary": "Barcelona je podle superpočítače Opty největším favoritem na vítězství v Lize mistrů a po vítězství nad Manchesterem City je před PSG a Realem Madrid, uvedl deník SPORT.",
+          "source": {
+            "name": "@sport (Diario SPORT)",
+            "url": "https://x.com/sport/status/2131039986946371934"
+          },
+          "published_at": "2026-12-10T15:55:00+01:00"
+        },
+        {
+          "title": "SPORT: Barça nevidí jasně přestup Haalanda, operaci považuje za velmi komplikovanou",
+          "summary": "Deník SPORT napsal, že Barcelona nevidí jasně snahu získat Erlinga Haalanda. Klub podle něj sleduje, co se může stát, pokud bude City potrestán, ale operaci vidí jako velmi komplikovanou. Jde o mediální spekulaci, klub přestup nepotvrdil.",
+          "source": {
+            "name": "@sport (Diario SPORT)",
+            "url": "https://x.com/sport/status/2131061242349384068"
+          },
+          "published_at": "2026-12-10T17:19:28+01:00"
+        },
+        {
+          "title": "SPORT: zranění stopera Nijstada není tak vážné, jak se zdálo",
+          "summary": "Zranění stopera Nijstada není tak vážné, jak se zdálo, a mohl by se vrátit na hřiště dříve, uvedl deník SPORT.",
+          "source": {
+            "name": "@sport (Diario SPORT)",
+            "url": "https://x.com/sport/status/2130990913442996230"
+          },
+          "published_at": "2026-12-10T12:40:00+01:00"
+        }
+      ]
+    },
+    {
+      "id": "spurs",
+      "items": [
+        {
+          "title": "De Zerbi: Odobert by se mohl vrátit koncem ledna, Xavi Simons možná za měsíc nebo dva",
+          "summary": "Trenér Tottenhamu Roberto De Zerbi na otázku, kdy se vrátí Wilson Odobert a Xavi Simons, odpověděl: „Wilson Odobert koncem ledna. Snad Xavi Simons za měsíc, možná za dva měsíce, oba pracují velmi dobře,“ uvedl Alasdair Gold.",
+          "source": {
+            "name": "@AlasdairGold (Alasdair Gold)",
+            "url": "https://x.com/AlasdairGold/status/2131027388192723027"
+          },
+          "published_at": "2026-12-10T15:04:56+01:00"
+        },
+        {
+          "title": "De Zerbi: Tel je k dispozici, Van de Ven, Williams-Barnett, Maddison a Tonali netrénovali, ale bez velkých problémů",
+          "summary": "De Zerbi k situaci před zápasem v Hullu řekl, že Van de Ven a Luca Williams-Barnett ten den netrénovali, ale nejde o velké problémy, a stejně tak Maddison a Tonali; všichni jsou k dispozici, uvedl Alasdair Gold. Tom Barclay napsal, že De Zerbi potvrdil, že Mathys Tel je znovu fit pro zápas s Hullem.",
+          "source": {
+            "name": "@AlasdairGold (Alasdair Gold)",
+            "url": "https://x.com/AlasdairGold/status/2131024796276121976"
+          },
+          "published_at": "2026-12-10T14:54:38+01:00"
+        },
+        {
+          "title": "De Zerbi: s Udoggim není žádný problém, jeho vytížení řídí s lékařským týmem",
+          "summary": "Na otázku, zda je problém s Destiny Udoggim, De Zerbi odpověděl, že žádný, protože s ním má dobrý vztah a Udogie ví, proč nebyl v nominaci, protože jeho vytížení je jiné a musí ho řídit s lékařským týmem, uvedl Alasdair Gold. BBC MOTD napsala, že De Zerbi říká, že s Udoggim nejsou problémy, přestože obránce smazal fotky související se Spurs ze svého Instagramu.",
+          "source": {
+            "name": "@AlasdairGold (Alasdair Gold)",
+            "url": "https://x.com/AlasdairGold/status/2131025294454640873"
+          },
+          "published_at": "2026-12-10T14:56:37+01:00"
+        },
+        {
+          "title": "De Zerbi neví, kdy začne nastupovat Kulusevski, ale chce mu dát šanci o Vánocích",
+          "summary": "De Zerbi o tom, kdy začne nastupovat Dejan Kulusevski, řekl, že je to těžké s jistotou říct a že ho potřebuje dostat na hřiště, ale neví kdy. Dodal, že o Vánocích hrají pět zápasů za 15 dní a potřebují mu dát šanci hrát, uvedl Alasdair Gold.",
+          "source": {
+            "name": "@AlasdairGold (Alasdair Gold)",
+            "url": "https://x.com/AlasdairGold/status/2131025818520314219"
+          },
+          "published_at": "2026-12-10T14:58:42+01:00"
+        },
+        {
+          "title": "Spekulace: Richarlison by podle Toma Barclaye rád přestoupil do Manchesteru United",
+          "summary": "Richarlison by podle Toma Barclaye rád využil šanci přestoupit do Manchesteru United a podle jeho informací se Mauriciu Pochettinovi útočník Spurs líbí. Jde o nepotvrzenou spekulaci.",
+          "source": {
+            "name": "@TomBarclay_ (Tom Barclay)",
+            "url": "https://x.com/TomBarclay_/status/2131106188557513193"
+          },
+          "published_at": "2026-12-10T20:18:04+01:00"
+        }
+      ]
+    }
+  ]
+}
