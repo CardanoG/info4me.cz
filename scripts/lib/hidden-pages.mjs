@@ -1,15 +1,15 @@
 // Unlisted pages: nothing on the site links to them, they are not in the sitemap and ask not to be indexed.
-// Each page shows the items of its hidden topics (`"hidden": true` in config/topics.json) from the newest editions.
+// Each page has its own daily archive like the public news (see build.mjs): /<slug>/ is the newest day with news,
+// /<slug>/YYYY-MM-DD/ one day, /<slug>/archiv/ the list of days. A page shows the items of its hidden topics
+// (`"hidden": true` in config/topics.json); its days are all editions with at least one such item.
 // This is the single place that defines them; build.mjs generates every page from this list.
-
-export const HIDDEN_EDITIONS = 7; // newest N editions
 
 /**
  * Pages in build order.
  *  slug     output directory and URL: dist/<slug>/index.html
  *  title    page heading and <title> prefix
- *  eyebrow  text before "· posledních N vydání"
- *  lead     first sentence of the intro; "Nejnovější: <date>." is appended
+ *  eyebrow  text before the edition day ("Fotbal · vydání čtvrtek 10. prosince")
+ *  lead     sentence under the heading
  *  topics   hidden topic ids = page sections, in this order
  */
 export const HIDDEN_PAGES = [
@@ -17,14 +17,14 @@ export const HIDDEN_PAGES = [
     slug: 'kluby',
     title: 'Kluby',
     eyebrow: 'Fotbal',
-    lead: 'Novinky o klubech z posledních ranních vydání.',
+    lead: 'Novinky o klubech z ranních vydání.',
     topics: ['barca', 'spurs'],
   },
   {
     slug: 'kosmo',
     title: 'Kosmo',
     eyebrow: 'Kosmonautika · letectví',
-    lead: 'Novinky z kosmonautiky a letectví z posledních ranních vydání.',
+    lead: 'Novinky z kosmonautiky a letectví z ranních vydání.',
     topics: ['space', 'aviation'],
   },
 ];
@@ -50,24 +50,37 @@ export function checkHiddenPages(topics) {
   return problems;
 }
 
+/** Topic sections of a page without items (the page has no day yet). */
+export function emptyHiddenSections(page, topics) {
+  return page.topics.map((id) => {
+    const topic = topics.find((t) => t.id === id);
+    return { id, name: topic?.name ?? id, desc: topic?.desc ?? '', items: [] };
+  });
+}
+
 /**
+ * Days of a page: every edition with at least one item in the page topics, newest first.
+ * Within a day items keep the order of the edition file and are unique per topic by source URL.
  * @param {{topics: string[]}} page  entry of HIDDEN_PAGES
  * @param {object[]} editions        normalized editions, newest first
  * @param {object[]} topics          from config/topics.json
- * @returns {{id: string, name: string, desc: string, items: object[]}[]} one section per topic, items newest first, one per source URL
+ * @returns {{date: string, sections: {id: string, name: string, desc: string, items: object[]}[], count: number}[]}
  */
-export function collectHiddenPage(page, editions, topics) {
-  const recent = editions.slice(0, HIDDEN_EDITIONS);
-  return page.topics.map((id) => {
-    const byUrl = new Map();
-    for (const ed of recent) {
-      for (const item of ed.allItems.filter((i) => i.topic === id)) {
-        // an item without published_at sorts by the day of its edition
-        if (!byUrl.has(item.source.url)) byUrl.set(item.source.url, { item, time: item.publishedAt?.getTime() ?? Date.parse(ed.date) });
+export function collectHiddenDays(page, editions, topics) {
+  const days = [];
+  for (const ed of editions) {
+    const sections = emptyHiddenSections(page, topics).map((s) => {
+      const seen = new Set();
+      for (const item of ed.allItems) {
+        if (item.topic === s.id && !seen.has(item.source.url)) {
+          seen.add(item.source.url);
+          s.items.push(item);
+        }
       }
-    }
-    const topic = topics.find((t) => t.id === id);
-    const items = [...byUrl.values()].sort((a, b) => b.time - a.time).map((e) => e.item);
-    return { id, name: topic?.name ?? id, desc: topic?.desc ?? '', items };
-  });
+      return s;
+    });
+    const count = sections.reduce((n, s) => n + s.items.length, 0);
+    if (count > 0) days.push({ date: ed.date, generatedAt: ed.generatedAt, sections, count });
+  }
+  return days;
 }

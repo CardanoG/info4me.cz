@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, loadAllEditions, publicEdition, report } from './lib/editions.mjs';
-import { HIDDEN_PAGES, checkHiddenPages, collectHiddenPage } from './lib/hidden-pages.mjs';
+import { HIDDEN_PAGES, checkHiddenPages, collectHiddenDays } from './lib/hidden-pages.mjs';
 import { todayPrague } from './lib/format.mjs';
 import { renderEditionPage, renderArchivePage, renderHiddenPage, render404 } from './lib/render.mjs';
 
@@ -59,7 +59,14 @@ fs.cpSync(path.join(ROOT, 'templates', 'assets'), path.join(DIST, 'assets'), { r
 write('index.html', renderEditionPage({ edition: editions[0], base: '', ctx }));
 for (const ed of editions) write(`${ed.date}/index.html`, renderEditionPage({ edition: ed, base: '../', ctx }));
 write('archiv/index.html', renderArchivePage({ ctx, editions }));
-for (const page of HIDDEN_PAGES) write(`${page.slug}/index.html`, renderHiddenPage({ ctx, page, sections: collectHiddenPage(page, editions, topics) }));
+// Unlisted pages: each has its own daily archive (newest day, one page per day, list of days). A page with no day
+// yet is one empty page without strip and archive.
+for (const page of HIDDEN_PAGES) {
+  const days = collectHiddenDays(page, editions, topics);
+  write(`${page.slug}/index.html`, renderHiddenPage({ ctx, page, days, day: days[0] ?? null, root: true }));
+  for (const day of days) write(`${page.slug}/${day.date}/index.html`, renderHiddenPage({ ctx, page, days, day, root: false }));
+  if (days.length) write(`${page.slug}/archiv/index.html`, renderArchivePage({ ctx, editions: days, base: '../../', home: '../', page }));
+}
 write('404.html', render404({ ctx }));
 write('CNAME', 'info4me.cz\n');
 // latest.json is regenerated from the validated data, never copied from the untrusted input file

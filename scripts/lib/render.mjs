@@ -1,7 +1,7 @@
 // HTML rendering. All text coming from data/config goes through esc(); URLs are
 // pre-validated (http/https only) in editions.mjs and still escaped as attributes.
 
-import { HIDDEN_EDITIONS } from './hidden-pages.mjs';
+import { emptyHiddenSections } from './hidden-pages.mjs';
 import { longDate, shortDate, dayMonthLong, monthLabel, weekdayLong, itemTimeLabel, pragueParts } from './format.mjs';
 
 const SITE_URL = 'https://info4me.cz';
@@ -128,6 +128,38 @@ function topicSection(s, edition, empty = '') {
   </section>`;
 }
 
+/** Status line of a day page: the newest day (stale-wording toggled by filter.js) or a link from an older day to the newest. */
+function dayNotice({ date, isLatest, home, ctx, staleText }) {
+  const heading = longDate(date).toLowerCase();
+  if (isLatest) {
+    const stale = date < ctx.today;
+    return `<p class="panel s small" role="status" data-fresh-date="${date}" data-fresh-when="stale"${stale ? '' : ' hidden'}>${esc(staleText(heading))}</p>`;
+  }
+  return `<p class="panel s small" role="status">Archivní vydání: ${esc(heading)}. <a href="${home || './'}">Přejít na nejnovější vydání</a></p>`;
+}
+
+/** Permalink line and counts under the page heading. `home` is the relative prefix to the page family root. */
+function dayMeta({ date, generatedAt, count, topicCount, home }) {
+  const generated = generatedAt ? pragueParts(generatedAt).time : '';
+  return `<div class="meta">
+    <p class="mono small muted">Vydáno ${esc(dayMonthLong(date))} · <a href="${home}${date}/">trvalý odkaz</a></p>\n  ` +
+    `<p class="mono small muted">${esc(plural(count, 'zpráva', 'zprávy', 'zpráv'))} · ${esc(plural(topicCount, 'téma', 'témata', 'témat'))}${generated ? ` · vygenerováno ${generated}` : ''}</p>
+  </div>`;
+}
+
+/** Strip of the newest days with a link to the full archive; `dates` are newest first, `home` is the prefix to the page family root. */
+function archiveStrip({ dates, home, current }) {
+  const days =
+    dates
+      .slice(0, ARCHIVE_STRIP_DAYS)
+      .map((d) => `<a class="mono" href="${home}${d}/" title="${esc(longDate(d))}"${d === current ? ' aria-current="page"' : ''}>${esc(shortDate(d))}</a>`)
+      .join('') + `<a class="all" href="${home}archiv/">Celý archiv</a>`;
+  return `<section class="strip" aria-labelledby="archiv-h">
+    <h2 id="archiv-h" class="strip-title">Archiv vydání</h2>
+    <div class="days">${days}</div>
+  </section>`;
+}
+
 /**
  * @param {object} p
  * @param {object} p.edition   normalized edition
@@ -141,20 +173,14 @@ export function renderEditionPage({ edition, base, ctx }) {
   const topicIds = new Set(edition.sections.map((s) => s.id));
   if (edition.headline) topicIds.add(edition.headline.topic);
 
-  let notice;
-  if (isLatest) {
-    const stale = edition.date < ctx.today;
-    notice = `<p class="panel s small" role="status" data-fresh-date="${edition.date}" data-fresh-when="stale"${stale ? '' : ' hidden'}>Vydání pro dnešek ještě nevyšlo. Zobrazuji poslední dostupné vydání: ${esc(heading.toLowerCase())}.</p>`;
-  } else {
-    notice = `<p class="panel s small" role="status">Archivní vydání: ${esc(heading.toLowerCase())}. <a href="${base || './'}">Přejít na nejnovější vydání</a></p>`;
-  }
-
-  const generated = edition.generatedAt ? pragueParts(edition.generatedAt).time : '';
-  const meta =
-    `<div class="meta">
-    <p class="mono small muted">Vydáno ${esc(dayMonthLong(edition.date))} · <a href="${base}${edition.date}/">trvalý odkaz</a></p>\n  ` +
-    `<p class="mono small muted">${esc(plural(edition.count, 'zpráva', 'zprávy', 'zpráv'))} · ${esc(plural(topicIds.size, 'téma', 'témata', 'témat'))}${generated ? ` · vygenerováno ${generated}` : ''}</p>
-  </div>`;
+  const notice = dayNotice({
+    date: edition.date,
+    isLatest,
+    home: base,
+    ctx,
+    staleText: (day) => `Vydání pro dnešek ještě nevyšlo. Zobrazuji poslední dostupné vydání: ${day}.`,
+  });
+  const meta = dayMeta({ date: edition.date, generatedAt: edition.generatedAt, count: edition.count, topicCount: topicIds.size, home: base });
 
   const tabs =
     `<a class="tab tab-on" href="#temata" data-topic="all">Vše</a>` +
@@ -179,12 +205,6 @@ export function renderEditionPage({ edition, base, ctx }) {
 
   const sections = edition.sections.map((s) => topicSection(s, edition)).join('\n  ');
 
-  const strip = ctx.dates.slice(0, ARCHIVE_STRIP_DAYS);
-  const days =
-    strip
-      .map((d) => `<a class="mono" href="${base}${d}/" title="${esc(longDate(d))}"${d === edition.date ? ' aria-current="page"' : ''}>${esc(shortDate(d))}</a>`)
-      .join('') + `<a class="all" href="${base}archiv/">Celý archiv</a>`;
-
   const body = `  ${intro({
     eyebrow: 'Každé ráno · finance, AI, geopolitika',
     title: 'Denní zprávy',
@@ -195,10 +215,7 @@ export function renderEditionPage({ edition, base, ctx }) {
   ${brief}
   <nav id="temata" class="tabs" aria-label="Filtr témat" data-filter>${tabs}</nav>
   ${sections}
-  <section class="strip" aria-labelledby="archiv-h">
-    <h2 id="archiv-h" class="strip-title">Archiv vydání</h2>
-    <div class="days">${days}</div>
-  </section>`;
+  ${archiveStrip({ dates: ctx.dates, home: base, current: edition.date })}`;
 
   const descSrc = h ? `${h.title}. ${h.summary}` : `Ranní vydání ${heading}`;
   return layout({
@@ -212,8 +229,15 @@ export function renderEditionPage({ edition, base, ctx }) {
   });
 }
 
-export function renderArchivePage({ ctx, editions }) {
-  const base = '../';
+/**
+ * Month-by-month list of days. Without `page` it is the public /archiv/; for an unlisted page (see hidden-pages.mjs)
+ * it is /<slug>/archiv/.
+ * @param {{date: string, count: number}[]} p.editions  days, newest first
+ * @param {string} p.base  relative prefix to the site root
+ * @param {string} p.home  relative prefix to the page family root (where archiv/ and YYYY-MM-DD/ live)
+ * @param {object} [p.page]  entry of HIDDEN_PAGES
+ */
+export function renderArchivePage({ ctx, editions, base = '../', home = base, page = null }) {
   const groups = [];
   for (const ed of editions) {
     const label = monthLabel(ed.date);
@@ -221,11 +245,16 @@ export function renderArchivePage({ ctx, editions }) {
     if (!g || g.label !== label) groups.push((g = { label, list: [] }));
     g.list.push(ed);
   }
-  const body = `  ${intro({
-    eyebrow: plural(editions.length, 'vydání', 'vydání', 'vydání'),
-    title: 'Archiv vydání',
-    lead: 'Každé ranní vydání zůstává uložené. Vyberte den.',
-  })}
+  const count = plural(editions.length, 'vydání', 'vydání', 'vydání');
+  const body = `  ${intro(
+    page
+      ? {
+          eyebrow: esc(`${page.eyebrow} · ${count}`),
+          title: esc(`Archiv: ${page.title}`),
+          lead: `Každý den s novinkami zůstává uložený. Vyberte den nebo se vraťte na <a href="${home || './'}">nejnovější vydání</a>.`,
+        }
+      : { eyebrow: count, title: 'Archiv vydání', lead: 'Každé ranní vydání zůstává uložené. Vyberte den.' },
+  )}
   ${groups
     .map(
       (g) => `<section class="month" aria-labelledby="m-${esc(g.list[0].date.slice(0, 7))}">
@@ -234,42 +263,80 @@ export function renderArchivePage({ ctx, editions }) {
       ${g.list
         .map(
           (ed) =>
-            `<li><a href="${base}${ed.date}/"><span class="ad mono">${esc(shortDate(ed.date))}</span><span class="aw">${esc(weekdayLong(ed.date))}</span><span class="ac mono">${esc(plural(ed.count, 'zpráva', 'zprávy', 'zpráv'))}</span></a></li>`,
+            `<li><a href="${home}${ed.date}/"><span class="ad mono">${esc(shortDate(ed.date))}</span><span class="aw">${esc(weekdayLong(ed.date))}</span><span class="ac mono">${esc(plural(ed.count, 'zpráva', 'zprávy', 'zpráv'))}</span></a></li>`,
         )
         .join('\n      ')}
     </ul>
   </section>`,
     )
     .join('\n  ')}`;
-  return layout({
-    base,
-    title: 'Archiv vydání – info4me.cz',
-    description: 'Archiv všech ranních vydání info4me.cz.',
-    canonical: `${SITE_URL}/archiv/`,
-    active: 'archive',
-    ctx,
-    body,
-  });
+  return layout(
+    page
+      ? {
+          base,
+          title: `Archiv – ${page.title} – info4me.cz`,
+          description: `Archiv dnů s novinkami: ${page.title}.`,
+          canonical: '',
+          active: '',
+          ctx,
+          body,
+          noindex: true,
+        }
+      : {
+          base,
+          title: 'Archiv vydání – info4me.cz',
+          description: 'Archiv všech ranních vydání info4me.cz.',
+          canonical: `${SITE_URL}/archiv/`,
+          active: 'archive',
+          ctx,
+          body,
+        },
+  );
 }
 
 /**
- * Unlisted page (see hidden-pages.mjs): nothing on the site links to it and it asks not to be indexed.
- * @param {object} p.page      entry of HIDDEN_PAGES
- * @param {object[]} p.sections  topic sections with items, from collectHiddenPage
+ * Page of an unlisted page family (see hidden-pages.mjs): nothing on the site links to it and it asks not to be indexed.
+ * Layout as the front page: one section per page topic, times as on the public days, strip of the newest days.
+ * @param {object} p.page   entry of HIDDEN_PAGES
+ * @param {object[]} p.days all days of the page, newest first, from collectHiddenDays
+ * @param {object|null} p.day  day to show (entry of days); null = the page has no day yet
+ * @param {boolean} p.root  true for /<slug>/ (newest day), false for /<slug>/YYYY-MM-DD/
  */
-export function renderHiddenPage({ ctx, page, sections }) {
-  // Times as on the front page: bare for the day of the newest edition (named in the lead), with a date otherwise.
-  const newest = { date: ctx.latestDate };
-  const body = `  ${intro({
-    eyebrow: esc(`${page.eyebrow} · posledních ${HIDDEN_EDITIONS} vydání`),
-    title: esc(page.title),
-    lead: esc(`${page.lead} Nejnovější: ${longDate(ctx.latestDate).toLowerCase()}.`),
-  })}
-  ${sections.map((s) => topicSection(s, newest, 'Zatím tu nic není.')).join('\n  ')}`;
+export function renderHiddenPage({ ctx, page, days, day, root }) {
+  const base = root ? '../' : '../../'; // to the site root
+  const home = root ? '' : '../'; // to /<slug>/
+  let heading = '';
+  let body;
+  if (!day) {
+    body = `  ${intro({ eyebrow: esc(page.eyebrow), title: esc(page.title), lead: esc(page.lead) })}
+  ${emptyHiddenSections(page, ctx.topics).map((s) => topicSection(s, { date: ctx.latestDate }, 'Zatím tu nic není.')).join('\n  ')}`;
+  } else {
+    heading = longDate(day.date);
+    const notice = dayNotice({
+      date: day.date,
+      isLatest: day === days[0],
+      home,
+      ctx,
+      staleText: (d) => `Dnešní novinky tu zatím nejsou. Zobrazuji poslední den se zprávami: ${d}.`,
+    });
+    const meta = dayMeta({
+      date: day.date,
+      generatedAt: day.generatedAt,
+      count: day.count,
+      topicCount: day.sections.filter((s) => s.items.length).length,
+      home,
+    });
+    body = `  ${intro({ eyebrow: esc(`${page.eyebrow} · vydání ${dayMonthLong(day.date)}`), title: esc(page.title), lead: esc(page.lead) })}
+  ${notice}
+  ${meta}
+  ${day.sections.map((s) => topicSection(s, day, 'Tento den nic nového.')).join('\n  ')}
+  ${archiveStrip({ dates: days.map((d) => d.date), home, current: day.date })}`;
+  }
+  const names = (day ? day.sections : emptyHiddenSections(page, ctx.topics)).map((s) => s.name).join(', ');
   return layout({
-    base: '../',
-    title: `${page.title} – info4me.cz`,
-    description: `Novinky: ${sections.map((s) => s.name).join(', ')}.`,
+    base,
+    title: `${page.title}${heading ? ` – ${heading}` : ''} – info4me.cz`,
+    description: `Novinky${heading ? ` z vydání ${heading.toLowerCase()}` : ''}: ${names}.`,
     canonical: '',
     active: '',
     ctx,
