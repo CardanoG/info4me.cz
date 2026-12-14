@@ -10,10 +10,14 @@ Osobní agregátor zpráv. Každé ráno v 6:00 dodá Grok souhrn zpráv ke stan
 4. AI v praxi a novinky – nasazení, nástroje, vývoj oboru
 5. Válka na Ukrajině
 6. Světová ekonomika – růst, obchod, regiony
-7. Věda a výzkum – objevy, studie, medicína
-8. Kosmonautika – mise, starty raket, kosmické agentury, průzkum vesmíru
+7. Věda a výzkum – objevy, studie, vesmír, medicína
 
-Navíc dvě skrytá témata (`"hidden": true` v `config/topics.json`): `barca` (FC Barcelona) a `spurs` (Tottenham Hotspur). Zobrazují se jen na neodkazované stránce `/kluby/` (posledních 7 vydání); jinde na webu ani v `latest.json` nejsou.
+Navíc čtyři skrytá témata (`"hidden": true` v `config/topics.json`) na dvou neodkazovaných stránkách (vždy posledních 7 vydání, `noindex`, odnikud na ně nevede odkaz, nejsou v sitemapě):
+
+- `/kluby/`: `barca` (FC Barcelona) a `spurs` (Tottenham Hotspur)
+- `/kosmo/`: `space` (Kosmonautika) a `aviation` (Letectví)
+
+Jinde na webu ani v `latest.json` skrytý obsah není. Stránky a jejich témata definuje `scripts/lib/hidden-pages.mjs`; nové skryté téma musí patřit na některou z nich, jinak build skončí chybou.
 
 ## Struktura
 
@@ -27,7 +31,7 @@ scripts/serve.mjs               lokální náhled dist/ (jen 127.0.0.1)
 scripts/lib/editions.mjs        načtení, validace a normalizace dat, limity
 scripts/lib/render.mjs          HTML šablony (escapování, CSP)
 scripts/lib/format.mjs          české datum a čas (Europe/Prague)
-scripts/lib/clubs.mjs           výběr zpráv o klubech ze skrytých témat
+scripts/lib/hidden-pages.mjs     neodkazované stránky (/kluby/, /kosmo/): definice a výběr zpráv ze skrytých témat
 templates/assets/               style.css, filter.js (filtr témat), favicon.svg -> dist/assets/
 docs/GROK_ROUTINE.md            návod a prompt pro Grokbota
 design/canvas/                  původní návrh titulní strany (Claude Design), jen historický podklad

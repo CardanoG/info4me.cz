@@ -1,7 +1,7 @@
 // HTML rendering. All text coming from data/config goes through esc(); URLs are
 // pre-validated (http/https only) in editions.mjs and still escaped as attributes.
 
-import { CLUB_EDITIONS } from './clubs.mjs';
+import { HIDDEN_EDITIONS } from './hidden-pages.mjs';
 import { longDate, shortDate, dayMonthLong, monthLabel, weekdayLong, itemTimeLabel, pragueParts } from './format.mjs';
 
 const SITE_URL = 'https://info4me.cz';
@@ -252,20 +252,24 @@ export function renderArchivePage({ ctx, editions }) {
   });
 }
 
-/** Unlisted page: nothing on the site links to it and it asks not to be indexed. */
-export function renderClubsPage({ ctx, clubs }) {
+/**
+ * Unlisted page (see hidden-pages.mjs): nothing on the site links to it and it asks not to be indexed.
+ * @param {object} p.page      entry of HIDDEN_PAGES
+ * @param {object[]} p.sections  topic sections with items, from collectHiddenPage
+ */
+export function renderHiddenPage({ ctx, page, sections }) {
   // Times as on the front page: bare for the day of the newest edition (named in the lead), with a date otherwise.
   const newest = { date: ctx.latestDate };
   const body = `  ${intro({
-    eyebrow: `Fotbal · posledních ${CLUB_EDITIONS} vydání`,
-    title: 'Kluby',
-    lead: esc(`Novinky o klubech z posledních ranních vydání. Nejnovější: ${longDate(ctx.latestDate).toLowerCase()}.`),
+    eyebrow: esc(`${page.eyebrow} · posledních ${HIDDEN_EDITIONS} vydání`),
+    title: esc(page.title),
+    lead: esc(`${page.lead} Nejnovější: ${longDate(ctx.latestDate).toLowerCase()}.`),
   })}
-  ${clubs.map((c) => topicSection(c, newest, 'Zatím tu nic není.')).join('\n  ')}`;
+  ${sections.map((s) => topicSection(s, newest, 'Zatím tu nic není.')).join('\n  ')}`;
   return layout({
     base: '../',
-    title: 'Kluby – info4me.cz',
-    description: `Novinky: ${clubs.map((c) => c.name).join(', ')}.`,
+    title: `${page.title} – info4me.cz`,
+    description: `Novinky: ${sections.map((s) => s.name).join(', ')}.`,
     canonical: '',
     active: '',
     ctx,

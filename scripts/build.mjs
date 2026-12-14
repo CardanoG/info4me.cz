@@ -6,9 +6,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, loadAllEditions, publicEdition, report } from './lib/editions.mjs';
-import { collectClubNews } from './lib/clubs.mjs';
+import { HIDDEN_PAGES, checkHiddenPages, collectHiddenPage } from './lib/hidden-pages.mjs';
 import { todayPrague } from './lib/format.mjs';
-import { renderEditionPage, renderArchivePage, renderClubsPage, render404 } from './lib/render.mjs';
+import { renderEditionPage, renderArchivePage, renderHiddenPage, render404 } from './lib/render.mjs';
 
 const args = new Set(process.argv.slice(2));
 const unknown = [...args].filter((a) => a !== '--validate');
@@ -33,6 +33,13 @@ try {
 }
 const { topics, editions } = loaded;
 
+const pageProblems = checkHiddenPages(topics);
+if (pageProblems.length) {
+  for (const p of pageProblems) console.error(`CHYBA    ${p}`);
+  console.error('\nBuild přerušen: skryté stránky nesedí s config/topics.json. dist/ nebyl změněn.');
+  process.exit(1);
+}
+
 // Any invalid edition aborts the build before dist/ is touched, so the deployed site stays as it was.
 if (!report(loaded)) {
   console.error('\nBuild přerušen: vydání jsou neplatná (viz výše). dist/ nebyl změněn.');
@@ -52,7 +59,7 @@ fs.cpSync(path.join(ROOT, 'templates', 'assets'), path.join(DIST, 'assets'), { r
 write('index.html', renderEditionPage({ edition: editions[0], base: '', ctx }));
 for (const ed of editions) write(`${ed.date}/index.html`, renderEditionPage({ edition: ed, base: '../', ctx }));
 write('archiv/index.html', renderArchivePage({ ctx, editions }));
-write('kluby/index.html', renderClubsPage({ ctx, clubs: collectClubNews(editions, topics) }));
+for (const page of HIDDEN_PAGES) write(`${page.slug}/index.html`, renderHiddenPage({ ctx, page, sections: collectHiddenPage(page, editions, topics) }));
 write('404.html', render404({ ctx }));
 write('CNAME', 'info4me.cz\n');
 // latest.json is regenerated from the validated data, never copied from the untrusted input file

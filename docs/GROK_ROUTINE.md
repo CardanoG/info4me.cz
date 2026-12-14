@@ -41,12 +41,13 @@ Seznam přesně odpovídá `config/topics.json`. Pořadí na webu určuje tento 
 | `aiprax` | AI v praxi a novinky | Nasazení, nástroje, vývoj oboru |
 | `ua` | Válka na Ukrajině | Fronta, diplomacie, pomoc |
 | `world` | Světová ekonomika | Růst, obchod, regiony |
-| `sci` | Věda a výzkum | Objevy, studie, medicína |
-| `space` | Kosmonautika | Mise, starty raket, kosmické agentury, průzkum vesmíru |
-| `barca` | FC Barcelona | Novinky z katalánského klubu (skryté téma) |
-| `spurs` | Tottenham Hotspur | Novinky ze severolondýnského klubu (skryté téma) |
+| `sci` | Věda a výzkum | Objevy, studie, vesmír, medicína |
+| `barca` | FC Barcelona | Novinky z katalánského klubu (skryté téma, stránka `/kluby/`) |
+| `spurs` | Tottenham Hotspur | Novinky ze severolondýnského klubu (skryté téma, stránka `/kluby/`) |
+| `space` | Kosmonautika | Mise, starty raket, kosmické agentury, průzkum vesmíru (skryté téma, stránka `/kosmo/`) |
+| `aviation` | Letectví | Civilní i vojenské letectví, výrobci letadel, aerolinky, nové stroje (skryté téma, stránka `/kosmo/`) |
 
-Prvních 8 témat je veřejných. `barca` a `spurs` jsou **skrytá témata**: v denním vydání je dodávej jako běžné bloky v `topics`, zobrazí se ale jen na neodkazované stránce `/kluby/`. **Nepatří do `brief` ani `headline`.** Stránka `/kluby/` zobrazuje jen tyto dva bloky.
+Prvních 7 témat je veřejných. `barca`, `spurs`, `space` a `aviation` jsou **skrytá témata**: v denním vydání je dodávej jako běžné bloky v `topics`, zobrazí se ale jen na neodkazovaných stránkách: `barca` a `spurs` na `/kluby/`, `space` a `aviation` na `/kosmo/`. **Nepatří do `brief` ani `headline`.** Zprávy se mohou v `sci` a `space` překrývat; do `space` dej jen kosmonautiku.
 
 ---
 
@@ -80,13 +81,13 @@ Vydání je **neplatné** a build/validace skončí chybou (kód 1) jen v těcht
 - chybí pole `date`, nebo není platné datum `YYYY-MM-DD`;
 - `date` nesedí s názvem souboru;
 - název souboru nemá tvar `YYYY-MM-DD.json`, soubor není běžný soubor (odkaz, složka) nebo je větší než 1 MB;
-- po validaci nezůstane žádná platná zpráva z veřejných témat (zprávy jen v `barca`/`spurs` nestačí).
+- po validaci nezůstane žádná platná zpráva z veřejných témat (zprávy jen ve skrytých tématech `barca`, `spurs`, `space`, `aviation` nestačí).
 
 ### 3.4 Co se vynechá nebo opraví (pouze varování, build neselže)
 
 - **Položka bez platného `title` nebo bez platné `source.url`** se vynechá.
 - **Headline, který není platný** (neznámé téma, chybí `title`, nebo chybí platný zdroj s `url`), se ignoruje. Zprávou dne se stane první platná zpráva z veřejných témat.
-- **Skryté téma (`barca`, `spurs`) v `headline` nebo `brief`** se ignoruje.
+- **Skryté téma (`barca`, `spurs`, `space`, `aviation`) v `headline` nebo `brief`** se ignoruje.
 - **Položka bez `summary`:** schéma ho vyžaduje, validátor jen vypíše varování. Podle redakčních pravidel (kapitola 4) ji vždy vyplň.
 - **Neplatné `published_at` nebo `generated_at`** se ignorují. Neznámá pole (např. `image`) se ignorují také.
 - **Neznámé téma** v `topics`, `brief` nebo `headline` se přeskočí.
@@ -100,13 +101,13 @@ Vydání je **neplatné** a build/validace skončí chybou (kód 1) jen v těcht
 ## 4. Redakční pravidla
 
 1. Zprávy jsou **jen z posledních 24 hodin** před spuštěním v 06:00 (Praha).
-2. **Každé veřejné téma z kapitoly 2:** 3 až 5 zpráv. **Skrytá témata `barca` a `spurs`:** 3 až 8 zpráv na klub, jen ověřené. Pokud na téma nenajdeš tolik zpráv, uveď jen ty, které skutečně našel. Nedoplňuj je.
+2. **Každé veřejné téma z kapitoly 2:** 3 až 5 zpráv. **Skrytá témata `barca`, `spurs`, `space` a `aviation`:** 3 až 8 zpráv na téma, jen ověřené. Pokud na téma nenajdeš tolik zpráv, uveď jen ty, které skutečně našel. Nedoplňuj je.
 3. **URL každé zprávy** musí vést na **konkrétní článek**, ne na hlavní stránku zdroje (`https://www.reuters.com/` nevyhovuje).
 4. **Žádná vymyšlená fakta, čísla, citace ani zdroje.** Pokud si nejsi jistý faktem nebo URL, zprávu vynech.
 5. **Shrnutí:** 2 až 3 věty česky. Co se stalo, proč je to důležité, co sledovat dál.
 6. **Titulek:** česky, max. 300 znaků.
-7. **`headline`:** jedna nejdůležitější zpráva dne. Její `topic` musí být jedno z veřejných témat z kapitoly 2 (ne `barca` ani `spurs`).
-8. **`brief`:** jedna věta za každé veřejné téma (typicky 8 řádků). Bez `barca` a `spurs`.
+7. **`headline`:** jedna nejdůležitější zpráva dne. Její `topic` musí být jedno z veřejných témat z kapitoly 2 (ne skryté téma).
+8. **`brief`:** jedna věta za každé veřejné téma (typicky 7 řádků). Bez skrytých témat.
 9. **`published_at`:** ISO 8601 se zónou, čas publikace u zdroje.
 10. **`source.name`:** název zdroje (např. `Reuters`, `ČT24`).
 
@@ -126,23 +127,24 @@ TÉMATA (použij jen tato id, v JSONu je uveď přesně):
 - aiprax: AI v praxi a novinky – nasazení, nástroje, vývoj oboru
 - ua: Válka na Ukrajině – fronta, diplomacie, pomoc
 - world: Světová ekonomika – růst, obchod, regiony
-- sci: Věda a výzkum – objevy, studie, medicína (kosmonautika sem nepatří, má vlastní téma)
-- space: Kosmonautika – Mise, starty raket, kosmické agentury, průzkum vesmíru (každou zprávu uveď jen v jednom z témat space a sci)
+- sci: Věda a výzkum – objevy, studie, vesmír, medicína
 
-SKRYTÁ TÉMATA (dva další bloky v "topics", jen pro stránku /kluby/):
+SKRYTÁ TÉMATA (čtyři další bloky v "topics", jen pro neodkazované stránky /kluby/ a /kosmo/):
 - barca: FC Barcelona – novinky o klubu
 - spurs: Tottenham Hotspur – novinky o klubu
-Uveď 3 až 8 zpráv na klub z posledních 24 hodin, jen ověřené. Skrytá témata NEpatří do "brief" ani "headline".
+- space: Kosmonautika – mise, starty raket, kosmické agentury, průzkum vesmíru (zprávy se mohou překrývat s tématem sci; v space uveď jen kosmonautiku)
+- aviation: Letectví – civilní i vojenské letectví, výrobci letadel, aerolinky, nové stroje
+Uveď 3 až 8 zpráv na skryté téma z posledních 24 hodin, jen ověřené. Skrytá témata NEpatří do "brief" ani "headline".
 
 PRAVIDLA:
 1. Pouze zprávy z posledních 24 hodin.
-2. Pro každé z 8 témat 3 až 5 zpráv, pro skrytá témata barca a spurs 3 až 8 zpráv. Pokud jich nenajdeš tolik, uveď jen skutečně nalezené. Nic nedoplňuj.
+2. Pro každé ze 7 veřejných témat 3 až 5 zpráv, pro skrytá témata barca, spurs, space a aviation 3 až 8 zpráv. Pokud jich nenajdeš tolik, uveď jen skutečně nalezené. Nic nedoplňuj.
 3. Každá zpráva musí mít URL konkrétního článku, ne hlavní stránku zdroje. Pokud URL nemáš ověřenou, zprávu vynech.
 4. Nevymýšlej fakta, čísla, citace ani zdroje. Pokud si nejsi jistý, zprávu vynech.
 5. Titulky a shrnutí piš česky. Shrnutí má 2 až 3 věty: co se stalo, proč je to důležité, co sledovat dál.
 6. Titulek max. 300 znaků, shrnutí max. 1500 znaků. Piš čistý text bez HTML.
-7. "headline" je jedna nejdůležitější zpráva dne (jedno z 8 témat, ne barca ani spurs).
-8. "brief" obsahuje jednu větu za každé z 8 témat, bez barca a spurs.
+7. "headline" je jedna nejdůležitější zpráva dne (jedno ze 7 veřejných témat, ne skryté téma).
+8. "brief" obsahuje jednu větu za každé ze 7 veřejných témat, bez skrytých témat.
 9. "published_at" uveď v ISO 8601 se zónou, např. 2026-12-08T05:40:00+01:00.
 10. "source.name" je název zdroje (např. Reuters).
 
@@ -176,7 +178,7 @@ Vrať POUZE platný JSON v tomto tvaru. Žádný markdown, žádné ```, žádn�
   ]
 }
 
-"brief" musí mít jednu položku za každé z 8 témat (8 položek, bez barca a spurs). "topics" musí obsahovat všech 8 témat, u každého alespoň jednu zprávu, pokud ji máš ověřenou, a navíc bloky "barca" a "spurs" ve stejném tvaru (celkem 10 bloků; když pro klub nemáš nic ověřeného, dej "items": []).
+"brief" musí mít jednu položku za každé ze 7 veřejných témat (7 položek, bez skrytých témat). "topics" musí obsahovat všech 7 veřejných témat, u každého alespoň jednu zprávu, pokud ji máš ověřenou, a navíc bloky "barca", "spurs", "space" a "aviation" ve stejném tvaru (celkem 11 bloků; když pro skryté téma nemáš nic ověřeného, dej "items": []).
 ```
 
 ---
