@@ -1,28 +1,9 @@
-// News for the unlisted club page: items of the hidden topic of a club plus sport items that mention it.
+// News for the unlisted club page: items of the hidden topic of each club.
 
 export const CLUB_EDITIONS = 7; // newest N editions
-const SPORT_TOPIC = 'sport';
-
-// \b is ASCII-only (it would split "Barça"), hence the Unicode letter/digit lookarounds.
-const START = '(?<![\\p{L}\\p{N}_])';
-const END = '(?![\\p{L}\\p{N}_])';
-
-// `prefixes` match any ending (Czech declension, handles) in any case; `words` match only as whole,
-// capitalized words, so "spurs growth" or "barca" (a boat) do not count. `ignore` removes other teams first.
-const matcher = ({ prefixes, words, ignore }) => {
-  const prefix = new RegExp(`${START}(?:${prefixes})`, 'iu');
-  const word = new RegExp(`${START}(?:${words})${END}`, 'u');
-  return (text) => {
-    const t = text.normalize('NFC').replace(ignore, ' ');
-    return prefix.test(t) || word.test(t);
-  };
-};
 
 /** Page sections in order; `id` is the hidden topic in config/topics.json. */
-const CLUBS = [
-  { id: 'barca', mentions: matcher({ prefixes: 'barcelon|fcbarcelona|barç', words: 'Barca|BARCA', ignore: /Espanyol de Barcelona/giu }) },
-  { id: 'spurs', mentions: matcher({ prefixes: 'tottenham|spursofficial', words: 'Spurs|Spursům|SPURS', ignore: /San Antonio Spurs/giu }) },
-];
+const CLUBS = ['barca', 'spurs'];
 
 /**
  * @param {object[]} editions  normalized editions, newest first
@@ -31,12 +12,10 @@ const CLUBS = [
  */
 export function collectClubNews(editions, topics) {
   const recent = editions.slice(0, CLUB_EDITIONS);
-  return CLUBS.map(({ id, mentions }) => {
+  return CLUBS.map((id) => {
     const byUrl = new Map();
     for (const ed of recent) {
-      const own = ed.allItems.filter((i) => i.topic === id);
-      const sport = ed.allItems.filter((i) => i.topic === SPORT_TOPIC && [i.title, i.summary, i.source.name].some(mentions));
-      for (const item of [...own, ...sport]) {
+      for (const item of ed.allItems.filter((i) => i.topic === id)) {
         // an item without published_at sorts by the day of its edition
         if (!byUrl.has(item.source.url)) byUrl.set(item.source.url, { item, time: item.publishedAt?.getTime() ?? Date.parse(ed.date) });
       }

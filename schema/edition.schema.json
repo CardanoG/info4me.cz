@@ -48,7 +48,7 @@
   },
   "$defs": {
     "topicId": {
-      "description": "Id tématu z config/topics.json. Veřejná: macro, reg, aicorp, aiprax, ua, world, sci, sport. Skrytá (jen v topics): barca, spurs.",
+      "description": "Id tématu z config/topics.json. Veřejná: macro, reg, aicorp, aiprax, ua, world, sci, space. Skrytá (jen v topics): barca, spurs.",
       "type": "string",
       "pattern": "^[a-z][a-z0-9_-]*$"
     },

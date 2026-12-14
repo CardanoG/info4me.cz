@@ -6,8 +6,8 @@
     { "id": "aiprax", "name": "AI v praxi a novinky",   "desc": "Nasazení, nástroje, vývoj oboru" },
     { "id": "ua",     "name": "Válka na Ukrajině",      "desc": "Fronta, diplomacie, pomoc" },
     { "id": "world",  "name": "Světová ekonomika",      "desc": "Růst, obchod, regiony" },
-    { "id": "sci",    "name": "Věda a výzkum",          "desc": "Objevy, studie, vesmír, medicína" },
-    { "id": "sport",  "name": "Sport", "desc": "Ranní novinky z anglické Premier League a španělské LaLigy" },
+    { "id": "sci",    "name": "Věda a výzkum",          "desc": "Objevy, studie, medicína" },
+    { "id": "space",  "name": "Kosmonautika",          "desc": "Mise, starty raket, kosmické agentury, průzkum vesmíru" },
     { "id": "barca",  "name": "FC Barcelona",           "desc": "Novinky z katalánského klubu", "hidden": true },
     { "id": "spurs",  "name": "Tottenham Hotspur",      "desc": "Novinky ze severolondýnského klubu", "hidden": true }
   ]

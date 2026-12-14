@@ -41,12 +41,12 @@ Seznam přesně odpovídá `config/topics.json`. Pořadí na webu určuje tento 
 | `aiprax` | AI v praxi a novinky | Nasazení, nástroje, vývoj oboru |
 | `ua` | Válka na Ukrajině | Fronta, diplomacie, pomoc |
 | `world` | Světová ekonomika | Růst, obchod, regiony |
-| `sci` | Věda a výzkum | Objevy, studie, vesmír, medicína |
-| `sport` | Sport | Ranní novinky z anglické Premier League a španělské LaLigy |
+| `sci` | Věda a výzkum | Objevy, studie, medicína |
+| `space` | Kosmonautika | Mise, starty raket, kosmické agentury, průzkum vesmíru |
 | `barca` | FC Barcelona | Novinky z katalánského klubu (skryté téma) |
 | `spurs` | Tottenham Hotspur | Novinky ze severolondýnského klubu (skryté téma) |
 
-Prvních 8 témat je veřejných. `barca` a `spurs` jsou **skrytá témata**: v denním vydání je dodávej jako běžné bloky v `topics`, zobrazí se ale jen na neodkazované stránce `/kluby/`. **Nepatří do `brief` ani `headline`.** Stránka `/kluby/` si sama bere i zprávy o obou klubech z tématu `sport`, v `barca`/`spurs` je proto nemusíš opakovat.
+Prvních 8 témat je veřejných. `barca` a `spurs` jsou **skrytá témata**: v denním vydání je dodávej jako běžné bloky v `topics`, zobrazí se ale jen na neodkazované stránce `/kluby/`. **Nepatří do `brief` ani `headline`.** Stránka `/kluby/` zobrazuje jen tyto dva bloky.
 
 ---
 
@@ -126,13 +126,13 @@ TÉMATA (použij jen tato id, v JSONu je uveď přesně):
 - aiprax: AI v praxi a novinky – nasazení, nástroje, vývoj oboru
 - ua: Válka na Ukrajině – fronta, diplomacie, pomoc
 - world: Světová ekonomika – růst, obchod, regiony
-- sci: Věda a výzkum – objevy, studie, vesmír, medicína
-- sport: Sport – ranní novinky z anglické Premier League a španělské LaLigy
+- sci: Věda a výzkum – objevy, studie, medicína (kosmonautika sem nepatří, má vlastní téma)
+- space: Kosmonautika – Mise, starty raket, kosmické agentury, průzkum vesmíru (každou zprávu uveď jen v jednom z témat space a sci)
 
 SKRYTÁ TÉMATA (dva další bloky v "topics", jen pro stránku /kluby/):
 - barca: FC Barcelona – novinky o klubu
 - spurs: Tottenham Hotspur – novinky o klubu
-Uveď 3 až 8 zpráv na klub z posledních 24 hodin, jen ověřené. Skrytá témata NEpatří do "brief" ani "headline". Zprávy o těchto klubech, které už jsou v tématu sport, v barca/spurs opakovat nemusíš.
+Uveď 3 až 8 zpráv na klub z posledních 24 hodin, jen ověřené. Skrytá témata NEpatří do "brief" ani "headline".
 
 PRAVIDLA:
 1. Pouze zprávy z posledních 24 hodin.
