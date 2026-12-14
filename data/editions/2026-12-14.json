@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T06:10:34+01:00",
+  "generated_at": "2026-12-14T18:06:34+01:00",
   "headline": {
     "topic": "macro",
     "title": "Japonská firemní nálada je nejlepší od roku 1991 a posiluje sázky na zvýšení sazeb Bank of Japan v týdnu centrálních bank",
@@ -52,10 +52,6 @@
     {
       "topic": "sci",
       "text": "Letošní listopad byl podle WMO nejteplejší v historii, OpenAI podle Quanta Magazine vyvrátilo hladkou Poincarého domněnku ve čtyřech dimenzích a NSA vyzývá ke zrychlení přechodu na postkvantovou kryptografii."
-    },
-    {
-      "topic": "sport",
-      "text": "Arsenal porazil Bournemouth 4:1 a bude o Vánocích první, Aston Villa vyhrála v Coventry 6:0, Crystal Palace porazil Manchester United 2:1 a Real Madrid rozdrtil Osasunu 5:0."
     }
   ],
   "topics": [
@@ -1256,92 +1252,6 @@
       ]
     },
     {
-      "id": "sport",
-      "items": [
-        {
-          "title": "Arsenal porazil Bournemouth 4:1 a bude o Vánocích v čele Premier League",
-          "summary": "Arsenal ukončil sérii šesti zápasů bez výhry ve všech soutěžích a doma porazil Bournemouth 4:1; dvakrát skóroval Martin Ødegaard, dále Kai Havertz a Bruno Guimarães, napsal The Athletic. Poločas byl podle Henryho Wintera 1:1, ve druhém hrál Arsenal podle něj nejlépe v sezoně. Arsenal bude podle Opty v čele ligy na Štědrý den počtvrté za posledních pět let a Mikel Arteta se se 159 výhrami posunul do top 10 trenérů s nejvíce výhrami v Premier League.",
-          "source": {
-            "name": "@TheAthleticFC (The Athletic | Football)",
-            "url": "https://x.com/TheAthleticFC/status/2132142478983635270"
-          },
-          "published_at": "2026-12-13T16:55:54+01:00"
-        },
-        {
-          "title": "Aston Villa rozstřílela Coventry 6:0, Nicolas Jackson dal hattrick",
-          "summary": "Nicolas Jackson vstřelil hattrick a Aston Villa dala venku v Premier League šest gólů poprvé od roku 2008, napsal The Athletic. Výhra 6:0 vyrovnala nejvyšší venkovní vítězství klubu v Premier League a tým Unaie Emeryho je bez porážky 11 ligových zápasů (5 výher, 6 remíz), nejdéle ze všech týmů soutěže. Emery řekl, že nemá co slavit, protože příští týden hraje s Chelsea; Coventry zůstává tři body nad sestupovým Ipswichem.",
-          "source": {
-            "name": "@TheAthleticFC (The Athletic | Football)",
-            "url": "https://x.com/TheAthleticFC/status/2132180499758289406"
-          },
-          "published_at": "2026-12-13T19:26:59+01:00"
-        },
-        {
-          "title": "Crystal Palace porazil Manchester United 2:1, Pochettino prohrál čtyři z prvních pěti zápasů",
-          "summary": "Crystal Palace porazil Manchester United 2:1 a připsal si první ligovou výhru pod Thomasem Frankem; dvakrát skóroval Jean-Philippe Mateta, za United snižoval Bryan Mbeumo, napsaly Sky Sports a Relevo. Mauricio Pochettino podle Opty prohrál čtyři z prvních pěti ligových zápasů, což je společně nejvíc v historii United, a tým inkasoval v 18 zápasech po sobě, nejdelší sérii od února 1964. United podle Relevo zůstává předposlední a Palace, dosud poslední, ho bodově dorovnal; chyběli Matheus Cunha a Matthijs de Ligt.",
-          "source": {
-            "name": "@FabrizioRomano (Fabrizio Romano)",
-            "url": "https://x.com/FabrizioRomano/status/2132217408777490617"
-          },
-          "published_at": "2026-12-13T21:53:39+01:00"
-        },
-        {
-          "title": "Brighton porazil Everton 2:1, Sunderland remizoval s Forestem 2:2",
-          "summary": "Brighton doma porazil Everton 2:1 díky gólům Kostoulase a Große, informovala Sky Sports; Everton podle klubu nestačil ani pozdní snaha o vyrovnání. Sunderland remizoval s Nottinghamem Forest 2:2 a Luke O'Nien vstřelil svůj první gól v Premier League; podle Sunderlandu už skóroval ve všech čtyřech nejvyšších anglických ligách.",
-          "source": {
-            "name": "@SkySportsPL (Sky Sports Premier League)",
-            "url": "https://x.com/SkySportsPL/status/2132142474365964731"
-          },
-          "published_at": "2026-12-13T16:55:53+01:00"
-        },
-        {
-          "title": "Real Madrid rozdrtil Osasunu 5:0, Mourinho má 100 výher v LaLize",
-          "summary": "Real Madrid v posledním domácím zápase roku porazil Osasunu 5:0; skórovali Kylian Mbappé z penalty, Bernardo Silva, Arda Güler, Vinícius Júnior a Carlos Espí, uvedlo rádio COPE. Oficiální účet LaLigy oznámil, že José Mourinho dosáhl 100. výhry v soutěži.",
-          "source": {
-            "name": "@partidazocope (El Partidazo de COPE)",
-            "url": "https://x.com/partidazocope/status/2132233429483684258"
-          },
-          "published_at": "2026-12-13T22:57:19+01:00"
-        },
-        {
-          "title": "Atlético remizovalo s Valencií 2:2 a ztrácí na Barcelonu 13 bodů",
-          "summary": "Atlético Madrid doma remizovalo s Valencií 2:2, uvedla LaLiga. Podle rádia COPE šlo o třetí ligový zápas Atlétika v řadě bez výhry a AS píše, že tým ztrácí na vedoucí Barcelonu 13 bodů. Diego Simeone podle deníku Sport řekl, že situace je těžká a změnit ji musí činy, ne slova; fanoušci na konci pískali.",
-          "source": {
-            "name": "@LaLiga (LALIGA)",
-            "url": "https://x.com/LaLiga/status/2132128678947532901"
-          },
-          "published_at": "2026-12-13T16:01:04+01:00"
-        },
-        {
-          "title": "Real Sociedad porazila Getafe 2:0 a posunula se do evropských příček",
-          "summary": "Real Sociedad porazila doma Getafe 2:0 po gólech Carlose Solera (35.) a Mikela Oyarzabala z penalty (62.), Davinchi z Getafe dostal v 87. minutě červenou kartu, uvedlo rádio COPE. Real Sociedad se podle COPE posunula do evropských příček a Getafe je v sestupovém pásmu.",
-          "source": {
-            "name": "@partidazocope (El Partidazo de COPE)",
-            "url": "https://x.com/partidazocope/status/2132196186228736107"
-          },
-          "published_at": "2026-12-13T20:29:19+01:00"
-        },
-        {
-          "title": "Deportivo remizovalo s Athletikem 1:1, Bilbao zachránilo bod v závěru",
-          "summary": "Deportivo La Coruña a Athletic Bilbao remizovaly na Riazoru 1:1, uvedla LaLiga. Podle rádia COPE padly góly v 18. minutě (Nsongo) a v 84. minutě, kdy si Villares dal vlastní gól, takže Athletic bod zachránil v závěru.",
-          "source": {
-            "name": "@partidazocope (El Partidazo de COPE)",
-            "url": "https://x.com/partidazocope/status/2132162059198451955"
-          },
-          "published_at": "2026-12-13T18:13:43+01:00"
-        },
-        {
-          "title": "The Athletic: Trent Alexander-Arnold se u Mourinha v Realu nedostává ke hře",
-          "summary": "Od chvíle, kdy José Mourinho udělal z Federica Valverdeho prvního pravého obránce, jsou Trent Alexander-Arnold a Denzel Dumfries podle The Athletic odstaveni. Alexander-Arnold nastoupil v Lize mistrů proti Arsenalu jako střídající hráč v 90. minutě, poprvé po pěti zápasech, a situace je v Realu podle zdrojů serveru popisována jako „neudržitelná“.",
-          "source": {
-            "name": "@TheAthleticFC (The Athletic | Football)",
-            "url": "https://x.com/TheAthleticFC/status/2132075937990590470"
-          },
-          "published_at": "2026-12-13T12:31:30+01:00"
-        }
-      ]
-    },
-    {
       "id": "barca",
       "items": [
         {
@@ -1474,6 +1384,196 @@
             "url": "https://x.com/SkySportsPL/status/2132022992175571264"
           },
           "published_at": "2026-12-13T09:01:07+01:00"
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "items": [
+        {
+          "title": "Ariane 6 vynese družici MetOp-SG-B1, start je v plánu na 18. prosince",
+          "summary": "ESA Space Transport oznámila, že tento týden poletí raketa Ariane 6 z evropského kosmodromu ve Francouzské Guyaně s družicí MetOp-SG-B1. Start je podle příspěvku stanoven na 18. prosince v 01:36 SEČ (17. prosince v 21:36 místního času) a živý přenos začne v 01:10 SEČ. Příspěvek jako partnery zmiňuje ESA, EUMETSAT, ArianeGroup, Arianespace a Airbus Space.",
+          "source": {
+            "name": "@ESA_transport (ESA Space Transport)",
+            "url": "https://x.com/ESA_transport/status/2132416398303416749"
+          },
+          "published_at": "2026-12-14T11:04:22+01:00"
+        },
+        {
+          "title": "Ministři členských států ESA se zítra v Římě sejdou kvůli budoucnosti evropského průzkumu vesmíru",
+          "summary": "ESA uvedla, že zítra 15. prosince se v Římě na setkání označeném #IMM26 sejdou ministři členských států, aby probrali budoucnost evropského průzkumu vesmíru. Na programu je podle příspěvku možnost letu evropských astronautů na oběžnou dráhu a zpět, vyslání robotických misí na Měsíc do roku 2030 a navázání na rover Rosalind Franklin na Marsu.",
+          "source": {
+            "name": "@esa (European Space Agency)",
+            "url": "https://x.com/esa/status/2132505948258173358"
+          },
+          "published_at": "2026-12-14T17:00:12+01:00"
+        },
+        {
+          "title": "Falcon 9 vynesl misi USSF-321 pro americké Vesmírné síly z Vandenbergu",
+          "summary": "Spaceflight Now informoval o startu rakety Falcon 9 s misí USSF-321 pro U.S. Space Force z kosmodromu Vandenberg v 18:10 místního času PST (02:10 UTC, tedy 03:10 SEČ 14. prosince). Příspěvek uvádí čas startu a mise, další podrobnosti o nákladu neobsahuje.",
+          "source": {
+            "name": "@SpaceflightNow (Spaceflight Now)",
+            "url": "https://x.com/SpaceflightNow/status/2132297525692436528"
+          },
+          "published_at": "2026-12-14T03:12:00+01:00"
+        },
+        {
+          "title": "SpaceX dopravila booster 24 na Floridu a booster 23 prošel statickým zážehem",
+          "summary": "NASASpaceflight uvedl, že SpaceX dosáhla dvojího milníku: dopravila Super Heavy Booster 24 do Kennedyho vesmírného střediska před testy k prvnímu startu Starship z rampy LC-39A. Zároveň booster 23 určený pro Flight 16 dokončil statický zážeh. Spaceflight Now ráno doplnil, že booster 24 byl vyložen a přesunut do haly Gigabay.",
+          "source": {
+            "name": "@NASASpaceflight (NSF - NASASpaceflight.com)",
+            "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
+          },
+          "published_at": "2026-12-14T16:01:00+01:00"
+        },
+        {
+          "title": "Rocket Lab úspěšně vypustil Electron s družicí pro neuvedeného zákazníka",
+          "summary": "Rocket Lab oznámil úspěch mise „Insight In Shining Armor“, která startovala v 1:34 místního novozélandského času (NZDT) dne 14. prosince s jednou družicí pro snímkování Země pro důvěrného zákazníka. Družice byla vynesena na oběžnou dráhu ve výšce 470 km. Jde podle firmy o 23. start Electronu v letošním roce a o 102. start celkem.",
+          "source": {
+            "name": "@RocketLab (Rocket Lab)",
+            "url": "https://x.com/RocketLab/status/2132477014527598702"
+          },
+          "published_at": "2026-12-14T15:05:14+01:00"
+        },
+        {
+          "title": "Rocket Lab dostal zakázku za 591 milionů dolarů na 160 družicových platforem pro Equatys",
+          "summary": "Rocket Lab podle vlastního příspěvku získal od hlavního dodavatele Viasat kontrakt za 591 milionů dolarů na návrh a stavbu 160 družicových platforem pro společnost Equatys, kterou založily Viasat a Space42 pro služby přímého připojení k telefonům (Direct-to-Device) a mobilní družicové služby. Viasat má opce na další platformy s potenciální dodatečnou hodnotou zhruba 1 miliarda dolarů.",
+          "source": {
+            "name": "@RocketLab (Rocket Lab)",
+            "url": "https://x.com/RocketLab/status/2132472535208038823"
+          },
+          "published_at": "2026-12-14T14:47:26+01:00"
+        },
+        {
+          "title": "Vesmírné síly dokončily posouzení vlivu na životní prostředí pro starty rakety Nova od Stoke Space z SLC-14",
+          "summary": "Spaceflight Now informoval, že FAA zveřejnila závěrečné posouzení vlivu na životní prostředí, které zpracovaly americké Vesmírné síly pro plán firmy Stoke Space startovat s raketami Nova z rampy SLC-14 na základně Cape Canaveral. Návrh počítá až s 10 starty Novy ročně.",
+          "source": {
+            "name": "@SpaceflightNow (Spaceflight Now)",
+            "url": "https://x.com/SpaceflightNow/status/2132502756858499503"
+          },
+          "published_at": "2026-12-14T16:47:31+01:00"
+        },
+        {
+          "title": "NASA vyvíjí s Northrop Grumman přídavný stupeň pro kabinu Orion v programu Artemis",
+          "summary": "Účet NASA Artemis uvedl, že NASA spolupracuje s firmou Northrop Grumman na vývoji tzv. kick stage, který se připojí k lodi Orion a poskytne misím Artemis dodatečný pohon. Podle příspěvku by mohl Orion navést na nízkou lunární oběžnou dráhu optimalizovanou pro operace s lunárními landery.",
+          "source": {
+            "name": "@NASAArtemis (NASA Artemis)",
+            "url": "https://x.com/NASAArtemis/status/2132495974694011322"
+          },
+          "published_at": "2026-12-14T16:20:34+01:00"
+        },
+        {
+          "title": "Čína vypustila raketou Chang Zheng 12 další skupinu družic konstelace Xingwang",
+          "summary": "Jonathan McDowell zaznamenal start rakety Chang Zheng 12 z Hainanu 14. prosince v 07:25 UTC (08:25 SEČ). Raketa vynesla skupinu 31 družic internetové konstelace Xingwang (SatNet LEO).",
+          "source": {
+            "name": "@planet4589 (Jonathan McDowell)",
+            "url": "https://x.com/planet4589/status/2132388848139149333"
+          },
+          "published_at": "2026-12-14T09:14:53+01:00"
+        },
+        {
+          "title": "McDowell: tajemný satelit ROSE je bývalý KGS-1 a nově nese značku „Amazon Leo for Government“",
+          "summary": "Astronom Jonathan McDowell uvedl, že jde o bývalý satelit KGS-1, nyní označený jako „Amazon Leo for Government“ (AMZLFG), který podporuje studie náhrady systému TDRS pro NASA. V předchozím příspěvku napsal, že tajemný satelit ROSE vypuštěný 4. prosince se na Space-Track objevil pod názvem AMZLFG. Jde o jeho zjištění z veřejných katalogů, příspěvek jiný zdroj neuvádí.",
+          "source": {
+            "name": "@planet4589 (Jonathan McDowell)",
+            "url": "https://x.com/planet4589/status/2132209401385902344"
+          },
+          "published_at": "2026-12-13T21:21:50+01:00"
+        }
+      ]
+    },
+    {
+      "id": "aviation",
+      "items": [
+        {
+          "title": "Boeing 777X: další potíže s motorem GE9X, Boeing zkoumá výsledky testů",
+          "summary": "The Air Current zveřejnil report o Boeingu a motoru GE9X pro 777X po testu, který podle Jona Ostrowera proběhl včera večer. Boeing podle reportu uvedl: „Pracujeme na tom, abychom lépe pochopili výsledky testů a jejich dopad na program“ (překlad). Dřívější scoop The Air Current uváděl, že GE přiznalo změnu designu kvůli opravě motoru, a AeroTime napsal, že navržená oprava problému s těsněním testem neprošla.",
+          "source": {
+            "name": "@jonostrower (Jon Ostrower, The Air Current)",
+            "url": "https://x.com/jonostrower/status/2132498354420806081"
+          },
+          "published_at": "2026-12-14T16:30:02+01:00"
+        },
+        {
+          "title": "F-15EX poprvé zadal stroji YFQ-44 palbu střely AIM-120 na živý cíl",
+          "summary": "The Aviationist píše, že během testovací akce Emerald Flag poprvé v historii F-15EX Eagle II s náčelníkem štábu USAF generálem Kenem Wilsbachem na palubě spolupracoval s bezpilotním YFQ-44 Fury a zadal mu odpálení střely AIM-120 na živý cíl.",
+          "source": {
+            "name": "@TheAviationist (The Aviationist)",
+            "url": "https://x.com/TheAviationist/status/2132502556769230868"
+          },
+          "published_at": "2026-12-14T16:46:44+01:00"
+        },
+        {
+          "title": "USAF zadala sedm kontraktů na nástupce dronu MQ-9 Reaper",
+          "summary": "Podle The Aviationist americké letectvo ve spolupráci s Defense Innovation Unit zadalo kontrakty sedmi firmám na vývoj prototypů levných modulárních dronů pro průzkum a údery. Stroje mají unést i střely jako JASSM a LRASM.",
+          "source": {
+            "name": "@TheAviationist (The Aviationist)",
+            "url": "https://x.com/TheAviationist/status/2132501221776777265"
+          },
+          "published_at": "2026-12-14T16:41:25+01:00"
+        },
+        {
+          "title": "Airbus Helicopters zahájil letové zkoušky prvního prototypu Tigeru Mk III",
+          "summary": "The Aviationist informoval, že Airbus Helicopters začal zkoušet modernizovaný vrtulník Tiger. Má nové senzory, avioniku, systémy elektronického boje a zbraně pro francouzskou a španělskou armádu.",
+          "source": {
+            "name": "@TheAviationist (The Aviationist)",
+            "url": "https://x.com/TheAviationist/status/2132502475932635385"
+          },
+          "published_at": "2026-12-14T16:46:24+01:00"
+        },
+        {
+          "title": "Airbus a Toshiba rozšíří spolupráci na supravodivém elektrickém pohonu pro vodíková letadla",
+          "summary": "Leeham News uvedl, že Airbus a Toshiba se dohodly na posílení společné práce na technologii supravodivého elektrického pohonu pro možná budoucí letadla poháněná vodíkem. Příspěvek odkazuje na plnou zprávu, další podrobnosti (například termíny nebo investice) neuvádí.",
+          "source": {
+            "name": "@LeehamNews (Leeham News and Analysis)",
+            "url": "https://x.com/LeehamNews/status/2132520804717867294"
+          },
+          "published_at": "2026-12-14T17:59:14+01:00"
+        },
+        {
+          "title": "Sun PhuQuoc Airways objednala až 20 letadel Boeing 777-9",
+          "summary": "Podle Airways Magazine získal Boeing objednávku od Sun PhuQuoc Airways na až 20 letadel 777-9, zaúčtovanou v listopadu 2026. Vietnamský dopravce bude prvním vietnamským provozovatelem 777X a chce je nasadit na evropských a asijských trasách. Objednávka doplňuje dříve oznámený závazek na až 40 letadel 787.",
+          "source": {
+            "name": "@airwaysmagazine (Airways Magazine)",
+            "url": "https://x.com/airwaysmagazine/status/2132373444712935845"
+          },
+          "published_at": "2026-12-14T08:13:41+01:00"
+        },
+        {
+          "title": "Vietnam Airlines si pronajala 19 Boeingů 737-8, dodávky začnou v roce 2028",
+          "summary": "Airways Magazine uvedl, že Vietnam Airlines získala pronájmy 19 letadel Boeing 737-8 od tří lessingových společností s dodávkami od roku 2028. Hodnota letadel činí téměř 3,3 miliardy dolarů. K 50 existujícím objednávkám na období 2030 až 2032 tak plánovaná flotila 737 MAX dosáhne 69 kusů.",
+          "source": {
+            "name": "@airwaysmagazine (Airways Magazine)",
+            "url": "https://x.com/airwaysmagazine/status/2132375675638256016"
+          },
+          "published_at": "2026-12-14T08:22:33+01:00"
+        },
+        {
+          "title": "Air India převzala druhý Airbus A350-1000",
+          "summary": "Airways Magazine píše, že Air India převzala druhý Airbus A350-1000 s registrací VT-JRQ, který přiletěl do Dillí z Toulouse. První A350-1000 dopravce obdržel minulou středu, rovněž v Dillí.",
+          "source": {
+            "name": "@airwaysmagazine (Airways Magazine)",
+            "url": "https://x.com/airwaysmagazine/status/2132376915189359021"
+          },
+          "published_at": "2026-12-14T08:27:28+01:00"
+        },
+        {
+          "title": "Čínský nový civilní konvertoplán se veřejně představil, ukázala to reportáž CCTV ze Zhuhai Airshow",
+          "summary": "The Aviationist upozorňuje, že reportáž CCTV ze Zhuhai Airshow přinesla zřetelnější záběry letových zkoušek čínského pilotovaného konvertoplánu. Podle The Aviationist zkoušky zřejmě probíhají už delší dobu a záběry ukazují zajímavé rozdíly oproti dřívějším neoficiálním snímkům.",
+          "source": {
+            "name": "@TheAviationist (The Aviationist)",
+            "url": "https://x.com/TheAviationist/status/2132503221314764816"
+          },
+          "published_at": "2026-12-14T16:49:22+01:00"
+        },
+        {
+          "title": "SAS má vybraného nového stálého šéfa, jméno oznámí 1. února 2027",
+          "summary": "Podle Airways Magazine představenstvo SAS určilo příštího stálého generálního ředitele, který nastoupí v létě 2027. Jméno bude oznámeno 1. února 2027, od 1. ledna 2027 bude dočasným šéfem Jonathan Wallden. Nový ředitel je podle navazujícího příspěvku v současnosti výkonným viceprezidentem a finančním ředitelem SAS.",
+          "source": {
+            "name": "@airwaysmagazine (Airways Magazine)",
+            "url": "https://x.com/airwaysmagazine/status/2132496731094888923"
+          },
+          "published_at": "2026-12-14T16:23:35+01:00"
         }
       ]
     }
