@@ -95,7 +95,7 @@ Pravidla zpracování:
 6. **Jen novinky z posledních 24 až 48 hodin** před spuštěním a jen **ještě nepublikované URL**: před zápisem projdi existující soubory v `data/ai/` za poslední týden a URL, které už tam jsou, nepřidávej. Starší články nepřidávej, ani když ses o nich dozvěděl teprve teď.
 7. **Jedna zpráva na článek.** Stejnou událost, kterou popisuje víc zdrojů, uveď jednou, u primárního zdroje (vydavatele). Nejvýše 40 zpráv na den; při větším počtu vyber nejdůležitější (nové modely a produkty, výzkum, bezpečnost, ceny a dostupnost).
 8. **`publisher`** je název vydavatele AI modelu, ne název webu (`Google DeepMind`, ne `blog.google`).
-9. **`published_at`:** čas zveřejnění podle článku (ISO 8601 se zónou). Neznáš-li ho jistě, pole vynech.
+9. **`published_at`:** čas zveřejnění podle článku (ISO 8601 se zónou). Neznáš-li přesný čas jistě, pole vynech; nikdy nedoplňuj půlnoc (`T00:00:00Z`) ani odhad. **`generated_at`:** skutečný čas zápisu z příkazu `TZ=Europe/Prague date -Iseconds`, nikdy ne vymyšlený.
 10. **Prázdný den:** pokud nic nového není, zapiš přesto soubor s `"items": []`. Rutina tím ukáže, že proběhla, a příští běh ví, že den je vyřízený. Nic nevymýšlej jen proto, aby den nebyl prázdný.
 
 ---
