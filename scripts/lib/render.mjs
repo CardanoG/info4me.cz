@@ -43,7 +43,7 @@ const MARK =
   '<svg class="site-mark" viewBox="285 385 838 632" width="40" height="30" aria-hidden="true" focusable="false"><g class="sun"><path d="M704 390 737 655 672 655ZM613 563 661 655 628 664ZM794 563 780 664 746 655ZM445 485 619 669 566 703ZM962 485 843 703 789 669ZM468 661 557 712 535 738ZM940 661 873 738 851 712ZM292 690 527 746 500 805ZM1115 690 908 805 881 746ZM399 826 497 817 491 851ZM1009 826 917 851 911 817ZM508 898V864A196 196 0 0 1 900 864V898Z"/></g><path class="arc" d="M416 850Q705 1175 993 850Q705 1130 416 850Z"/></svg>';
 
 /** Page shell shared by all pages. `base` is the relative prefix to the site root ("" or "../"); `author` is the AI that writes the content (footer). */
-function layout({ base, title, description, canonical, active, ctx, body, absoluteAssets = false, noindex = false, author = 'Grok' }) {
+function layout({ base, title, description, canonical, active, ctx, body, absoluteAssets = false, noindex = false, author = 'Grok', archiveLink = true }) {
   const assets = absoluteAssets ? '/assets/' : `${base}assets/`;
   const root = absoluteAssets ? '/' : base || './';
   const latest = ctx.latestDate;
@@ -80,8 +80,7 @@ ${canonical ? `<link rel="canonical" href="${esc(canonical)}">\n<meta property="
     <a class="site-brand" href="${root}">${MARK}<span>info4me<span class="tld">.cz</span></span></a>
     <nav class="site-nav" aria-label="Hlavní navigace">
       <a href="${root}"${cur('today')}>${navLabel}</a>
-      <a class="site-start" href="${root}archiv/"${cur('archive')}>Archiv ${ARROW}</a>
-    </nav>
+${archiveLink ? `      <a class="site-start" href="${root}archiv/"${cur('archive')}>Archiv ${ARROW}</a>\n` : ''}    </nav>
   </div>
 </header>
 <main id="main" tabindex="-1">
@@ -268,7 +267,9 @@ export function renderArchivePage({ ctx, editions, base = '../', home = base, pa
       ? {
           eyebrow: esc(`${page.eyebrow} · ${count}`),
           title: esc(`Archiv: ${page.title}`),
-          lead: `Každý den s novinkami zůstává uložený. Vyberte den nebo se vraťte na <a href="${home || './'}">nejnovější vydání</a>.`,
+          lead: editions.length
+            ? `Každý den s novinkami zůstává uložený. Vyberte den nebo se vraťte na <a href="${home || './'}">nejnovější vydání</a>.`
+            : `Zatím tu nic není. Vraťte se na <a href="${home || './'}">stránku</a>.`,
         }
       : { eyebrow: count, title: 'Archiv vydání', lead: 'Každé ranní vydání zůstává uložené. Vyberte den.' },
   )}
@@ -284,6 +285,7 @@ export function renderArchivePage({ ctx, editions, base = '../', home = base, pa
           ctx,
           body,
           noindex: true,
+          archiveLink: false,
         }
       : {
           base,
@@ -312,7 +314,8 @@ export function renderHiddenPage({ ctx, page, days, day, root }) {
   let body;
   if (!day) {
     body = `  ${intro({ eyebrow: esc(page.eyebrow), title: esc(page.title), lead: esc(page.lead) })}
-  ${emptyHiddenSections(page, ctx.topics).map((s) => topicSection(s, { date: ctx.latestDate }, 'Zatím tu nic není.')).join('\n  ')}`;
+  ${emptyHiddenSections(page, ctx.topics).map((s) => topicSection(s, { date: ctx.latestDate }, 'Zatím tu nic není.')).join('\n  ')}
+  ${archiveStrip({ dates: [], home, current: '' })}`;
   } else {
     heading = longDate(day.date);
     const notice = dayNotice({
@@ -345,6 +348,7 @@ export function renderHiddenPage({ ctx, page, days, day, root }) {
     ctx,
     body,
     noindex: true,
+    archiveLink: false,
   });
 }
 
@@ -371,7 +375,8 @@ export function renderAiWeekPage({ ctx, weeks, week, root }) {
   let range = '';
   if (!week) {
     body = `  ${intro({ eyebrow: esc(AI_PAGE.eyebrow), title: esc(AI_PAGE.title), lead: esc(AI_PAGE.lead) })}
-  ${topicSection({ id: 'ai', name: 'Novinky', desc: '', items: [] }, { date: ctx.latestDate }, 'Zatím tu nic není.')}`;
+  ${topicSection({ id: 'ai', name: 'Novinky', desc: '', items: [] }, { date: ctx.latestDate }, 'Zatím tu nic není.')}
+  ${weekStrip({ weeks: [], home, current: '' })}`;
   } else {
     range = weekRangeLong(week.monday, week.sunday);
     heading = `týden ${week.week}`;
@@ -397,6 +402,7 @@ export function renderAiWeekPage({ ctx, weeks, week, root }) {
     body,
     noindex: true,
     author: 'Claude',
+    archiveLink: false,
   });
 }
 
@@ -412,7 +418,9 @@ export function renderAiArchivePage({ ctx, weeks }) {
   const body = `  ${intro({
     eyebrow: esc(`${AI_PAGE.eyebrow} · ${count}`),
     title: esc(`Archiv: ${AI_PAGE.title}`),
-    lead: 'Každý týden se zprávami zůstává uložený. Vyberte týden nebo se vraťte na <a href="../">nejnovější týden</a>.',
+    lead: weeks.length
+      ? 'Každý týden se zprávami zůstává uložený. Vyberte týden nebo se vraťte na <a href="../">nejnovější týden</a>.'
+      : 'Zatím tu nic není. Vraťte se na <a href="../">stránku</a>.',
   })}
   ${groups.map(archiveGroup).join('\n  ')}`;
   return layout({
@@ -425,6 +433,7 @@ export function renderAiArchivePage({ ctx, weeks }) {
     body,
     noindex: true,
     author: 'Claude',
+    archiveLink: false,
   });
 }
 

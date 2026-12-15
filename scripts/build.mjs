@@ -61,12 +61,12 @@ write('index.html', renderEditionPage({ edition: editions[0], base: '', ctx }));
 for (const ed of editions) write(`${ed.date}/index.html`, renderEditionPage({ edition: ed, base: '../', ctx }));
 write('archiv/index.html', renderArchivePage({ ctx, editions }));
 // Unlisted pages: each has its own daily archive (newest day, one page per day, list of days). A page with no day
-// yet is one empty page without strip and archive.
+// yet is an empty page with the archive section (just the "Celý archiv" link) and an empty archive page.
 for (const page of HIDDEN_PAGES) {
   const days = collectHiddenDays(page, editions, topics);
   write(`${page.slug}/index.html`, renderHiddenPage({ ctx, page, days, day: days[0] ?? null, root: true }));
   for (const day of days) write(`${page.slug}/${day.date}/index.html`, renderHiddenPage({ ctx, page, days, day, root: false }));
-  if (days.length) write(`${page.slug}/archiv/index.html`, renderArchivePage({ ctx, editions: days, base: '../../', home: '../', page }));
+  write(`${page.slug}/archiv/index.html`, renderArchivePage({ ctx, editions: days, base: '../../', home: '../', page }));
 }
 // Unlisted /ai/ (own data source data/ai, see lib/ai.mjs): newest week, one page per week, list of weeks. Whatever is wrong
 // with its data or rendering must never stop the main site, so nothing here can fail the build: invalid files are skipped
@@ -78,7 +78,7 @@ try {
   const weeks = collectAiWeeks(ai.days);
   const pages = new Map([['ai/index.html', renderAiWeekPage({ ctx, weeks, week: weeks[0] ?? null, root: true })]]);
   for (const week of weeks) pages.set(`ai/${week.id}/index.html`, renderAiWeekPage({ ctx, weeks, week, root: false }));
-  if (weeks.length) pages.set('ai/archiv/index.html', renderAiArchivePage({ ctx, weeks }));
+  pages.set('ai/archiv/index.html', renderAiArchivePage({ ctx, weeks }));
   for (const [rel, html] of pages) write(rel, html);
   aiLabel = `AI: týdnů ${weeks.length}, zpráv ${weeks.reduce((n, w) => n + w.count, 0)}`;
 } catch (e) {

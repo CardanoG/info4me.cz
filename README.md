@@ -23,7 +23,7 @@ Každá z nich má vlastní denní archiv jako veřejné zprávy (odkazy jen uvn
 - `/<stránka>/YYYY-MM-DD/`: jeden den, jen zprávy z toho vydání (pro témata stránky, bez opakovaných URL); téma bez zpráv v daný den má větu „Tento den nic nového.“
 - `/<stránka>/archiv/`: všechny dny po měsících s počtem zpráv stránky
 
-Dnem stránky je každé vydání, které má pro její témata aspoň jednu zprávu (ne jen posledních pár). Dokud stránka žádný den nemá (Grok pro ni ještě nic nedodal), je to jedna prázdná stránka („Zatím tu nic není.“) bez pruhu a bez archivu.
+Dnem stránky je každé vydání, které má pro její témata aspoň jednu zprávu (ne jen posledních pár). Dokud stránka žádný den nemá (Grok pro ni ještě nic nedodal), je to prázdná stránka („Zatím tu nic není.“), která má dole přesto sekci archivu jen s odkazem „Celý archiv“, a prázdný archiv (`/<stránka>/archiv/`, „Zatím tu nic není.“). Všechny tyto stránky mají archiv jen dole v zápatí obsahu, bez tlačítka „Archiv“ v hlavičce (to vede na archiv hlavních zpráv).
 
 Jinde na webu ani v `latest.json` skrytý obsah není. Stránky a jejich témata definuje `scripts/lib/hidden-pages.mjs`; nové skryté téma musí patřit na některou z nich, jinak build skončí chybou.
 
@@ -35,7 +35,7 @@ Třetí neodkazovaná stránka (`noindex, nofollow`, bez canonical, mimo sitemap
 - `/ai/2026-W51/`: jeden týden (starší týdny mají poznámku „Archivní týden“ s odkazem na nejnovější)
 - `/ai/archiv/`: všechny týdny po letech s počtem zpráv
 
-Dokud nemá žádný den zprávu, je `/ai/` jedna prázdná stránka („Zatím tu nic není.“) bez archivu. Stejná URL se zobrazí jen jednou, v nejstarším dni. Obsah z `data/ai` není nikde mimo `dist/ai/`. Logika je v `scripts/lib/ai.mjs` (načtení, validace, týdny) a v `renderAi*` v `scripts/lib/render.mjs`.
+Dokud nemá žádný den zprávu, je `/ai/` prázdná stránka („Zatím tu nic není.“) s odkazem „Celý archiv“ dole a prázdným `/ai/archiv/`; v hlavičce stránek `/ai/` není tlačítko „Archiv“. Stejná URL se zobrazí jen jednou, v nejstarším dni. Obsah z `data/ai` není nikde mimo `dist/ai/`. Logika je v `scripts/lib/ai.mjs` (načtení, validace, týdny) a v `renderAi*` v `scripts/lib/render.mjs`.
 
 Chyba v `data/ai` **nikdy nezablokuje hlavní web**: neplatný soubor (nejde parsovat, špatné `date`, chybí `items`, příliš velký) se při buildu přeskočí s výrazným varováním, vadná položka se vynechá a hlavní stránky vzniknou vždy. `node scripts/validate.mjs --ai` kontroluje jen `data/ai` a každou chybu i varování hlásí kódem 1 (rutina Claude ho spouští před commitem). Obyčejné `node scripts/validate.mjs` (CI) hlásí problémy v `data/ai` jen výpisem a jeho kód závisí jen na `data/editions`.
 
