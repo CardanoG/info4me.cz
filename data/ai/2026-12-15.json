@@ -51,6 +51,32 @@
       "title": "Do čeho firmy investovat, když se AI modely neustále zlepšují",
       "summary": "Blog Nvidie v sérii Nemotron Labs tvrdí, že přínos silnějšího modelu závisí na tom, jak dobře je přizpůsoben datům, úlohám a workflow firmy, a že hlavním aktivem jsou znalosti, evaluace a pracovní postupy. Doporučuje kombinovat frontier modely pro náročné uvažování s otevřenými modely pro časté a jasně definované úlohy a opírat se o čtyři praktiky: evaluace, observabilitu, procesy kontroly a monitorování po nasazení. Uvádí příklady, například Shopify Sidekick, jehož přesnost úloh po šesti kolech post-trainingu Nemotronu vzrostla z asi 37 na přes 74 při poklesu nákladů inference o 90 %. Jako nástroje zmiňuje NeMo Gym a NeMo RL.",
       "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+    },
+    {
+      "publisher": "DeepSeek",
+      "title": "DeepSeek-V4.1-Flash-1214: silnější agentní schopnosti u dlouhých úloh",
+      "summary": "DeepSeek vydal aktualizaci DeepSeek-V4.1-Flash-1214 se zaměřením na samostatnější práci agentů při dlouhých a složitých úlohách. Model umí paralelní volání nástrojů, které zkracuje celkový čas úlohy při srovnatelné délce výstupu, a podle firmy zlepšuje poměr výkonu a času u kódování (DeepSWE v1.1) i dlouhodobých úloh (Terminal-Bench 4.1). Dokáže také číst obrazovku a na pozadí ovládat počítač, pokud má vhodný agentní framework a oprávnění. DeepSeek uvádí, že celkově drží krok s open-source modely několikanásobné velikosti, ale za špičkovými proprietárními modely stále zaostává. Je dostupný na webu, v aplikaci a přes nezměněné API a jako open source na Hugging Face a ModelScope.",
+      "url": "https://api-docs.deepseek.com/news/news261214"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "Je pojištění odpovědí na rizika špičkové AI?",
+      "summary": "V textu z řady Intelligence Age Dean Ball (vyjadřuje vlastní názor, ne nutně OpenAI) zkoumá, zda by nezávislé hodnocení špičkové AI mohlo stát na pojištění. Argumentuje, že povinné schvalování státem by mohlo brzdit inovace, zatímco čistě poradní posudky by byly bezzubé; pojišťovny mají vlastní peníze v sázce a rizika by oceňovaly přesně. Navrhuje například pojištění ztráty kontroly nad agentem při interním testování, hodnotitele vybírané pojistiteli a dokumentaci rizik pro underwriting, případně vzájemné pojištění laboratoří. Upozorňuje, že pojištění neřeší zneužití zlými aktéry, dopady na trh práce ani ohrožení demokracie a že by stále potřebovalo regulaci.",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published_at": "2026-12-14T18:00:00Z"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "OpenAI a NORAD přinášejí do ChatGPT vánoční dílnu k akci NORAD Tracks Santa",
+      "summary": "OpenAI a NORAD navázaly na loňskou spolupráci novým vánočním zážitkem v ChatGPT, dostupným přes NORAD Holiday Workshop na NORADSanta.org. Obsahuje tři aktivity: Dress Your Elf (návrh skřítka, z něhož lze udělat omalovánku k tisku), Toy Workshop (úprava vysněné hračky a jejího balení s vizualizací) a Story Creator (doplňování vlastních údajů do klasik jako Louskáček nebo Vánoční koleda a pokračování příběhu k společnému čtení). OpenAI je prezentuje jako způsob, jak mohou rodiny o svátcích společně tvořit.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published_at": "2026-12-14T20:00:00Z"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Infrastruktura brzdí vývoj agentů víc než samotný agent",
+      "summary": "Článek týmů Forward Deployed Engineering a Applied AI Anthropicu tvrdí, že enterprise projekty agentů zdržuje spíše okolní infrastruktura než agent sám. Ze 14 z 15 dotázaných inženýrů uvedlo, že potřebná infrastruktura při startu chyběla; přístup k datům na jednom projektu trval asi pět měsíců, produkční MCP servery na jiném asi dva. Popisuje sedmidílný stack: přístup k backendu, testovací případy, MCP gateway, runtime agenta, observabilitu, evaluační harness a CI/CD pro vydání, a doporučuje rozdělení odpovědnosti mezi týmy. Pro ty, kdo nechtějí stavět vlastní smyčku agenta, zmiňuje Claude Managed Agents.",
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build"
     }
   ]
 }
