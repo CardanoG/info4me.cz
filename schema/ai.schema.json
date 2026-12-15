@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://info4me.cz/schema/ai.schema.json",
+  "title": "info4me.cz – AI novinky (neodkazovaná stránka /ai/)",
+  "description": "Soubor data/ai/YYYY-MM-DD.json, jeden na den, UTF-8, max 1 MB. Zapisuje ho cloudová rutina Claude (viz docs/AI_ROUTINE.md), je to samostatný zdroj dat vedle data/editions. Pole date MUSÍ odpovídat názvu souboru. Kontrola: node scripts/validate.mjs --ai (každá chyba i varování = kód 1). Build (scripts/build.mjs) je tolerantní a NIKDY kvůli těmto datům neselže: soubor je neplatný a přeskočí se (s varováním), když: název nemá tvar YYYY-MM-DD.json, soubor není běžný soubor nebo je větší než 1 MB, JSON nejde parsovat, chybí/je špatné date, date nesedí s názvem souboru, nebo items není pole. Vadná položka se vynechá (chybí publisher, title, summary nebo platné url; položka není objekt), přebytečné položky nad 40 se vynechají, delší texty se zkrátí, neplatné published_at a generated_at se ignorují. Prázdné items je platný soubor (den bez novinek). Texty jsou čistý text (HTML se escapuje, řídicí a neviditelné znaky se odstraní, bílé znaky včetně odřádkování se sloučí do jednoho odstavce). URL smí být jen absolutní http/https (max 2048 znaků, bez mezer a řídicích znaků, bez přihlašovacích údajů). Stejná URL (bez #fragmentu) se na webu zobrazí jen jednou, v nejstarším dni, kde je. Týden na webu je ISO týden (pondělí až neděle) podle data souboru. Neznámá pole se ignorují.",
+  "type": "object",
+  "required": ["date", "items"],
+  "properties": {
+    "date": {
+      "description": "Kalendářní datum (Europe/Prague), shodné s názvem souboru.",
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "examples": ["2026-12-15"]
+    },
+    "generated_at": {
+      "description": "Okamžik vygenerování souboru, ISO 8601 včetně časové zóny. Volitelné.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "items": {
+      "description": "Zprávy dne, v pořadí zobrazení. Nejvýše 40. Prázdné pole = den bez novinek.",
+      "type": "array",
+      "maxItems": 40,
+      "items": { "$ref": "#/$defs/item" }
+    }
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "required": ["publisher", "title", "summary", "url"],
+      "properties": {
+        "publisher": { "description": "Vydavatel AI modelu, např. Anthropic. Text odkazu na článek.", "type": "string", "minLength": 1, "maxLength": 60 },
+        "title": { "description": "Název zprávy česky.", "type": "string", "minLength": 1, "maxLength": 200 },
+        "summary": { "description": "Jeden odstavec česky (3 až 5 vět), napsaný z přečteného článku.", "type": "string", "minLength": 1, "maxLength": 1200 },
+        "url": { "description": "Absolutní http(s) URL konkrétního článku, bez přihlašovacích údajů.", "type": "string", "format": "uri", "pattern": "^https?://", "maxLength": 2048 },
+        "published_at": { "description": "Čas zveřejnění článku, ISO 8601 včetně zóny. Volitelné; zobrazí se v Europe/Prague.", "type": "string", "format": "date-time" }
+      }
+    }
+  }
+}

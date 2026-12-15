@@ -2,10 +2,12 @@
 // pre-validated (http/https only) in editions.mjs and still escaped as attributes.
 
 import { emptyHiddenSections } from './hidden-pages.mjs';
-import { longDate, shortDate, dayMonthLong, monthLabel, weekdayLong, itemTimeLabel, pragueParts } from './format.mjs';
+import { AI_PAGE } from './ai.mjs';
+import { longDate, shortDate, dayMonthLong, monthLabel, weekdayLong, itemTimeLabel, pragueParts, weekRangeLong, weekRangeShort } from './format.mjs';
 
 const SITE_URL = 'https://info4me.cz';
 const ARCHIVE_STRIP_DAYS = 14;
+const ARCHIVE_STRIP_WEEKS = 8;
 const FONTS =
   'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@600..800&family=Manrope:wght@400..800&display=swap';
 // GitHub Pages cannot send headers, so the policy is a <meta> tag: no inline scripts or styles, only own files
@@ -40,8 +42,8 @@ const ARROW = '<span class="obs-arrow" aria-hidden="true"></span>';
 const MARK =
   '<svg class="site-mark" viewBox="285 385 838 632" width="40" height="30" aria-hidden="true" focusable="false"><g class="sun"><path d="M704 390 737 655 672 655ZM613 563 661 655 628 664ZM794 563 780 664 746 655ZM445 485 619 669 566 703ZM962 485 843 703 789 669ZM468 661 557 712 535 738ZM940 661 873 738 851 712ZM292 690 527 746 500 805ZM1115 690 908 805 881 746ZM399 826 497 817 491 851ZM1009 826 917 851 911 817ZM508 898V864A196 196 0 0 1 900 864V898Z"/></g><path class="arc" d="M416 850Q705 1175 993 850Q705 1130 416 850Z"/></svg>';
 
-/** Page shell shared by all pages. `base` is the relative prefix to the site root ("" or "../"). */
-function layout({ base, title, description, canonical, active, ctx, body, absoluteAssets = false, noindex = false }) {
+/** Page shell shared by all pages. `base` is the relative prefix to the site root ("" or "../"); `author` is the AI that writes the content (footer). */
+function layout({ base, title, description, canonical, active, ctx, body, absoluteAssets = false, noindex = false, author = 'Grok' }) {
   const assets = absoluteAssets ? '/assets/' : `${base}assets/`;
   const root = absoluteAssets ? '/' : base || './';
   const latest = ctx.latestDate;
@@ -90,7 +92,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap">
     <span><span class="footer-brand">info4me.cz</span> · osobní agregátor zpráv</span>
-    <span>Obsah generuje AI (Grok) – ověřujte v uvedených zdrojích</span>
+    <span>Obsah generuje AI (${author}) – ověřujte v uvedených zdrojích</span>
   </div>
 </footer>
 <script src="${assets}filter.js" defer></script>
@@ -147,16 +149,31 @@ function dayMeta({ date, generatedAt, count, topicCount, home }) {
   </div>`;
 }
 
-/** Strip of the newest days with a link to the full archive; `dates` are newest first, `home` is the prefix to the page family root. */
-function archiveStrip({ dates, home, current }) {
-  const days =
-    dates
-      .slice(0, ARCHIVE_STRIP_DAYS)
-      .map((d) => `<a class="mono" href="${home}${d}/" title="${esc(longDate(d))}"${d === current ? ' aria-current="page"' : ''}>${esc(shortDate(d))}</a>`)
-      .join('') + `<a class="all" href="${home}archiv/">Celý archiv</a>`;
+/** Strip of the newest links (days, weeks) with a link to the full archive; `links` are `<a>` elements, `home` is the prefix to the page family root. */
+function stripSection({ heading, links, home }) {
   return `<section class="strip" aria-labelledby="archiv-h">
-    <h2 id="archiv-h" class="strip-title">Archiv vydání</h2>
-    <div class="days">${days}</div>
+    <h2 id="archiv-h" class="strip-title">${heading}</h2>
+    <div class="days">${links.join('')}<a class="all" href="${home}archiv/">Celý archiv</a></div>
+  </section>`;
+}
+
+/** Strip of the newest days; `dates` are newest first, `home` is the prefix to the page family root. */
+function archiveStrip({ dates, home, current }) {
+  const links = dates
+    .slice(0, ARCHIVE_STRIP_DAYS)
+    .map((d) => `<a class="mono" href="${home}${d}/" title="${esc(longDate(d))}"${d === current ? ' aria-current="page"' : ''}>${esc(shortDate(d))}</a>`);
+  return stripSection({ heading: 'Archiv vydání', links, home });
+}
+
+/** One group of the archive list (a month, a year); rows are {href, a, b, c} = link, date column, name column, count column. */
+function archiveGroup({ id, label, rows }) {
+  return `<section class="month" aria-labelledby="${esc(id)}">
+    <h2 id="${esc(id)}" class="topic-title">${esc(label)}</h2>
+    <ul class="alist">
+      ${rows
+        .map((r) => `<li><a href="${r.href}"><span class="ad mono">${esc(r.a)}</span><span class="aw">${esc(r.b)}</span><span class="ac mono">${esc(r.c)}</span></a></li>`)
+        .join('\n      ')}
+    </ul>
   </section>`;
 }
 
@@ -242,8 +259,8 @@ export function renderArchivePage({ ctx, editions, base = '../', home = base, pa
   for (const ed of editions) {
     const label = monthLabel(ed.date);
     let g = groups[groups.length - 1];
-    if (!g || g.label !== label) groups.push((g = { label, list: [] }));
-    g.list.push(ed);
+    if (!g || g.label !== label) groups.push((g = { id: `m-${ed.date.slice(0, 7)}`, label, rows: [] }));
+    g.rows.push({ href: `${home}${ed.date}/`, a: shortDate(ed.date), b: weekdayLong(ed.date), c: plural(ed.count, 'zpráva', 'zprávy', 'zpráv') });
   }
   const count = plural(editions.length, 'vydání', 'vydání', 'vydání');
   const body = `  ${intro(
@@ -255,21 +272,7 @@ export function renderArchivePage({ ctx, editions, base = '../', home = base, pa
         }
       : { eyebrow: count, title: 'Archiv vydání', lead: 'Každé ranní vydání zůstává uložené. Vyberte den.' },
   )}
-  ${groups
-    .map(
-      (g) => `<section class="month" aria-labelledby="m-${esc(g.list[0].date.slice(0, 7))}">
-    <h2 id="m-${esc(g.list[0].date.slice(0, 7))}" class="topic-title">${esc(g.label)}</h2>
-    <ul class="alist">
-      ${g.list
-        .map(
-          (ed) =>
-            `<li><a href="${home}${ed.date}/"><span class="ad mono">${esc(shortDate(ed.date))}</span><span class="aw">${esc(weekdayLong(ed.date))}</span><span class="ac mono">${esc(plural(ed.count, 'zpráva', 'zprávy', 'zpráv'))}</span></a></li>`,
-        )
-        .join('\n      ')}
-    </ul>
-  </section>`,
-    )
-    .join('\n  ')}`;
+  ${groups.map(archiveGroup).join('\n  ')}`;
   return layout(
     page
       ? {
@@ -342,6 +345,86 @@ export function renderHiddenPage({ ctx, page, days, day, root }) {
     ctx,
     body,
     noindex: true,
+  });
+}
+
+/** Strip of the newest weeks; `weeks` are newest first, `home` is the prefix to /ai/. */
+function weekStrip({ weeks, home, current }) {
+  const links = weeks
+    .slice(0, ARCHIVE_STRIP_WEEKS)
+    .map((w) => `<a class="mono" href="${home}${w.id}/" title="${esc(weekRangeLong(w.monday, w.sunday))}"${w.id === current ? ' aria-current="page"' : ''}>${esc(`Týden ${w.week}`)}</a>`);
+  return stripSection({ heading: 'Archiv týdnů', links, home });
+}
+
+/**
+ * Week page of the unlisted /ai/ page (see ai.mjs): nothing links to it, it asks not to be indexed, same look as the
+ * unlisted day pages. News are grouped by day (newest first, file order inside a day).
+ * @param {object[]} p.weeks  all weeks with news, newest first, from collectAiWeeks
+ * @param {object|null} p.week  week to show (entry of weeks); null = there is no news yet
+ * @param {boolean} p.root  true for /ai/ (newest week), false for /ai/YYYY-WTT/
+ */
+export function renderAiWeekPage({ ctx, weeks, week, root }) {
+  const base = root ? '../' : '../../'; // to the site root
+  const home = root ? '' : '../'; // to /ai/
+  let body;
+  let heading = '';
+  let range = '';
+  if (!week) {
+    body = `  ${intro({ eyebrow: esc(AI_PAGE.eyebrow), title: esc(AI_PAGE.title), lead: esc(AI_PAGE.lead) })}
+  ${topicSection({ id: 'ai', name: 'Novinky', desc: '', items: [] }, { date: ctx.latestDate }, 'Zatím tu nic není.')}`;
+  } else {
+    range = weekRangeLong(week.monday, week.sunday);
+    heading = `týden ${week.week}`;
+    const notice =
+      week === weeks[0]
+        ? ''
+        : `\n  <p class="panel s small" role="status">Archivní týden: ${esc(`${heading} (${range})`)}. <a href="${home || './'}">Přejít na nejnovější týden</a></p>`;
+    body = `  ${intro({ eyebrow: esc(`${AI_PAGE.eyebrow} · ${heading}`), title: esc(AI_PAGE.title), lead: esc(AI_PAGE.lead) })}${notice}
+  <div class="meta">
+    <p class="mono small muted">Týden ${week.week} · ${esc(range)} · <a href="${home}${week.id}/">trvalý odkaz</a></p>
+    <p class="mono small muted">${esc(plural(week.count, 'zpráva', 'zprávy', 'zpráv'))}</p>
+  </div>
+  ${week.days.map((day) => topicSection({ id: day.date, name: longDate(day.date), desc: '', items: day.items }, day)).join('\n  ')}
+  ${weekStrip({ weeks, home, current: week.id })}`;
+  }
+  return layout({
+    base,
+    title: `${AI_PAGE.title}${heading ? ` – ${heading} (${range})` : ''} – info4me.cz`,
+    description: `Novinky z blogů vydavatelů AI modelů${heading ? `, ${heading} (${range})` : ''}.`,
+    canonical: '',
+    active: '',
+    ctx,
+    body,
+    noindex: true,
+    author: 'Claude',
+  });
+}
+
+/** /ai/archiv/: all weeks with news by ISO year, newest first. */
+export function renderAiArchivePage({ ctx, weeks }) {
+  const groups = [];
+  for (const w of weeks) {
+    let g = groups[groups.length - 1];
+    if (!g || g.label !== String(w.year)) groups.push((g = { id: `y-${w.year}`, label: String(w.year), rows: [] }));
+    g.rows.push({ href: `../${w.id}/`, a: `Týden ${w.week}`, b: weekRangeShort(w.monday, w.sunday), c: plural(w.count, 'zpráva', 'zprávy', 'zpráv') });
+  }
+  const count = plural(weeks.length, 'týden', 'týdny', 'týdnů');
+  const body = `  ${intro({
+    eyebrow: esc(`${AI_PAGE.eyebrow} · ${count}`),
+    title: esc(`Archiv: ${AI_PAGE.title}`),
+    lead: 'Každý týden se zprávami zůstává uložený. Vyberte týden nebo se vraťte na <a href="../">nejnovější týden</a>.',
+  })}
+  ${groups.map(archiveGroup).join('\n  ')}`;
+  return layout({
+    base: '../../',
+    title: `Archiv – ${AI_PAGE.title} – info4me.cz`,
+    description: 'Archiv týdnů se zprávami: AI.',
+    canonical: '',
+    active: '',
+    ctx,
+    body,
+    noindex: true,
+    author: 'Claude',
   });
 }
 

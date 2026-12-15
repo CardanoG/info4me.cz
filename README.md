@@ -27,21 +27,37 @@ Dnem stránky je každé vydání, které má pro její témata aspoň jednu zpr
 
 Jinde na webu ani v `latest.json` skrytý obsah není. Stránky a jejich témata definuje `scripts/lib/hidden-pages.mjs`; nové skryté téma musí patřit na některou z nich, jinak build skončí chybou.
 
+## Stránka /ai/ (AI novinky)
+
+Třetí neodkazovaná stránka (`noindex, nofollow`, bez canonical, mimo sitemapu, odnikud na ni nevede odkaz) se shrnutími článků z blogů vydavatelů AI modelů (Anthropic, OpenAI, Google, Meta, xAI, Mistral, Microsoft, Amazon, DeepSeek, Alibaba Qwen aj.), jeden odstavec na článek s odkazem na něj. Má **vlastní zdroj dat**, který zapisuje cloudová rutina Claude (ne Grok): `data/ai/YYYY-MM-DD.json`, formát v `schema/ai.schema.json`, návod v `docs/AI_ROUTINE.md`. Archiv je po **týdnech** (ISO týden, pondělí až neděle, podle data souboru):
+
+- `/ai/`: nejnovější týden, který má aspoň jednu zprávu; zprávy po dnech, nejnovější den nahoře; pruh posledních týdnů a odkaz „Celý archiv“
+- `/ai/2026-W51/`: jeden týden (starší týdny mají poznámku „Archivní týden“ s odkazem na nejnovější)
+- `/ai/archiv/`: všechny týdny po letech s počtem zpráv
+
+Dokud nemá žádný den zprávu, je `/ai/` jedna prázdná stránka („Zatím tu nic není.“) bez archivu. Stejná URL se zobrazí jen jednou, v nejstarším dni. Obsah z `data/ai` není nikde mimo `dist/ai/`. Logika je v `scripts/lib/ai.mjs` (načtení, validace, týdny) a v `renderAi*` v `scripts/lib/render.mjs`.
+
+Chyba v `data/ai` **nikdy nezablokuje hlavní web**: neplatný soubor (nejde parsovat, špatné `date`, chybí `items`, příliš velký) se při buildu přeskočí s výrazným varováním, vadná položka se vynechá a hlavní stránky vzniknou vždy. `node scripts/validate.mjs --ai` kontroluje jen `data/ai` a každou chybu i varování hlásí kódem 1 (rutina Claude ho spouští před commitem). Obyčejné `node scripts/validate.mjs` (CI) hlásí problémy v `data/ai` jen výpisem a jeho kód závisí jen na `data/editions`.
+
 ## Struktura
 
 ```
 data/editions/YYYY-MM-DD.json   vstup: ranní vydání (zapisuje Grokbot), jeden soubor na den
+data/ai/YYYY-MM-DD.json         vstup: AI novinky pro /ai/ (zapisuje rutina Claude), jeden soubor na den
 config/topics.json              seznam a pořadí témat, i skrytých (jediný zdroj pravdy)
-schema/edition.schema.json      kontrakt vstupních dat
+schema/edition.schema.json      kontrakt vstupních dat (vydání)
+schema/ai.schema.json           kontrakt dat pro /ai/
 scripts/build.mjs               generátor: data -> dist/
-scripts/validate.mjs            jen validace dat
+scripts/validate.mjs            jen validace dat (--ai = jen data/ai, přísně)
 scripts/serve.mjs               lokální náhled dist/ (jen 127.0.0.1)
 scripts/lib/editions.mjs        načtení, validace a normalizace dat, limity
 scripts/lib/render.mjs          HTML šablony (escapování, CSP)
 scripts/lib/format.mjs          české datum a čas (Europe/Prague)
 scripts/lib/hidden-pages.mjs    neodkazované stránky (/kluby/, /kosmo/): definice a výběr dnů a zpráv ze skrytých témat
+scripts/lib/ai.mjs              stránka /ai/: načtení a validace data/ai, deduplikace URL, ISO týdny
 templates/assets/               style.css, filter.js (filtr témat), favicon.svg -> dist/assets/
 docs/GROK_ROUTINE.md            návod a prompt pro Grokbota
+docs/AI_ROUTINE.md              návod pro cloudovou rutinu Claude (/ai/)
 design/canvas/                  původní návrh titulní strany (Claude Design), jen historický podklad
 .github/workflows/deploy.yml    build a nasazení na GitHub Pages
 ```
@@ -59,16 +75,17 @@ design/canvas/                  původní návrh titulní strany (Claude Design)
 Potřebuješ jen Node 20+, žádné npm závislosti.
 
 ```
-node scripts/validate.mjs        # validace data/editions
+node scripts/validate.mjs        # validace data/editions (data/ai jen vypíše)
+node scripts/validate.mjs --ai   # jen data/ai, každý problém = kód 1
 node scripts/build.mjs           # validace + build do dist/ (--validate = jen validace)
 node scripts/serve.mjs [port]    # náhled na http://localhost:8080/ (nejdřív build)
 ```
 
-- Nevalidní vydání přeruší build dřív, než se změní `dist/`.
+- Nevalidní vydání přeruší build dřív, než se změní `dist/`. Nevalidní soubor v `data/ai` build nepřeruší (viz /ai/ výše).
 - Web je čistě textový, bez obrázků a bez síťových kroků při buildu. Neznámá pole v datech (např. `image`) se ignorují.
 - Vzhled: `templates/assets/style.css` (paleta a typografie v `:root`; písma Inter Tight, Manrope a IBM Plex Mono z Google Fonts), HTML v `scripts/lib/render.mjs`. Filtr témat je volitelné vylepšení, bez JS fungují záložky jako kotvy.
 - Po pushi na `main` nasadí `deploy.yml` web na GitHub Pages (v nastavení repozitáře musí být Pages source = „GitHub Actions“). Akce jsou připnuté na commit SHA, aktualizace hlídá Dependabot.
 
 ## Bezpečnost
 
-Data od Groka jsou nedůvěryhodný vstup. Generátor je čte přísně: texty se escapují a čistí od řídicích a neviditelných znaků, odkazy smí být jen absolutní http(s), soubor smí mít nejvýše 1 MB a počty zpráv jsou omezené (viz `scripts/lib/editions.mjs`). Stránky mají Content-Security-Policy v `<meta>` (jen vlastní soubory a Google Fonts, žádné inline skripty). `dist/latest.json` se generuje z ověřených dat, ne kopií vstupu. Build běží s `contents: read`, nasazení má samostatný job s `pages: write` a `id-token: write`. Oprávnění bota viz `docs/GROK_ROUTINE.md`.
+Data od Groka (a od rutiny Claude v `data/ai`) jsou nedůvěryhodný vstup. Generátor je čte přísně: texty se escapují a čistí od řídicích a neviditelných znaků, odkazy smí být jen absolutní http(s), soubor smí mít nejvýše 1 MB a počty zpráv jsou omezené (viz `scripts/lib/editions.mjs`). Stránky mají Content-Security-Policy v `<meta>` (jen vlastní soubory a Google Fonts, žádné inline skripty). `dist/latest.json` se generuje z ověřených dat, ne kopií vstupu. Build běží s `contents: read`, nasazení má samostatný job s `pages: write` a `id-token: write`. Oprávnění bota viz `docs/GROK_ROUTINE.md`.

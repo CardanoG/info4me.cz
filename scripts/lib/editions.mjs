@@ -13,7 +13,7 @@ const EDITIONS_DIR = path.join(ROOT, 'data', 'editions');
 const TOPICS_FILE = path.join(ROOT, 'config', 'topics.json');
 
 const FILE_RE = /^(\d{4}-\d{2}-\d{2})\.json$/;
-const MAX_FILE_BYTES = 1024 * 1024; // one edition file
+export const MAX_FILE_BYTES = 1024 * 1024; // one data file (edition, AI day)
 const MAX_EDITIONS = 2000; // newest N editions are built (~5.5 years)
 const MAX_TITLE = 300;
 const MAX_TEXT = 1500;
@@ -25,7 +25,7 @@ const MAX_BRIEF = 30;
 const MAX_SOURCES = 5; // sources of the headline
 
 /** Plain text only: collapse whitespace, drop control, format (bidi, zero-width, tag), private-use and lone-surrogate characters. */
-function clean(value, max) {
+export function clean(value, max) {
   if (typeof value !== 'string') return '';
   const s = value.replace(/\s+/g, ' ').replace(/[\p{Cc}\p{Cf}\p{Co}\p{Cs}]/gu, '').trim();
   const chars = [...s]; // count code points, never cut a surrogate pair
@@ -33,7 +33,7 @@ function clean(value, max) {
 }
 
 /** Normalized href of an absolute http(s) URL without credentials, or null. */
-function safeUrl(value) {
+export function safeUrl(value) {
   if (typeof value !== 'string') return null;
   const raw = value.trim();
   // The URL parser silently removes tabs/newlines and fixes up "https:host"; reject such input instead.
@@ -70,15 +70,15 @@ export function loadTopics() {
 }
 
 /** Strict ISO 8601 instant with an explicit zone (a bare local time would be ambiguous), or null. */
-function toDate(value) {
+export function toDate(value) {
   if (typeof value !== 'string') return null;
   if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:?\d{2})$/.test(value.trim())) return null;
   const d = new Date(value.trim());
   return Number.isNaN(d.getTime()) ? null : d;
 }
 
-/** Reads and parses one edition file; returns {data} or {error}. Never echoes file content into messages (CI logs are public). */
-function readEditionFile(filePath) {
+/** Reads and parses one JSON data file (edition, AI day); returns {data} or {error}. Never echoes file content into messages (CI logs are public). */
+export function readJsonFile(filePath) {
   let st;
   try {
     st = fs.lstatSync(filePath);
@@ -116,7 +116,7 @@ export function loadEdition(filePath, topics) {
     return fail();
   }
 
-  const { data, error } = readEditionFile(filePath);
+  const { data, error } = readJsonFile(filePath);
   if (error) {
     errors.push(error);
     return fail();

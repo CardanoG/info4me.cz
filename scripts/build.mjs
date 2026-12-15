@@ -8,7 +8,8 @@ import path from 'node:path';
 import { ROOT, loadAllEditions, publicEdition, report } from './lib/editions.mjs';
 import { HIDDEN_PAGES, checkHiddenPages, collectHiddenDays } from './lib/hidden-pages.mjs';
 import { todayPrague } from './lib/format.mjs';
-import { renderEditionPage, renderArchivePage, renderHiddenPage, render404 } from './lib/render.mjs';
+import { loadAllAi, collectAiWeeks, reportAi } from './lib/ai.mjs';
+import { renderEditionPage, renderArchivePage, renderHiddenPage, renderAiWeekPage, renderAiArchivePage, render404 } from './lib/render.mjs';
 
 const args = new Set(process.argv.slice(2));
 const unknown = [...args].filter((a) => a !== '--validate');
@@ -67,10 +68,26 @@ for (const page of HIDDEN_PAGES) {
   for (const day of days) write(`${page.slug}/${day.date}/index.html`, renderHiddenPage({ ctx, page, days, day, root: false }));
   if (days.length) write(`${page.slug}/archiv/index.html`, renderArchivePage({ ctx, editions: days, base: '../../', home: '../', page }));
 }
+// Unlisted /ai/ (own data source data/ai, see lib/ai.mjs): newest week, one page per week, list of weeks. Whatever is wrong
+// with its data or rendering must never stop the main site, so nothing here can fail the build: invalid files are skipped
+// with a warning, pages are rendered completely before the first one is written, any exception only drops /ai/.
+let aiLabel = 'stránka /ai/ nevznikla';
+try {
+  const ai = loadAllAi();
+  reportAi(ai, { strict: false, log: console.warn });
+  const weeks = collectAiWeeks(ai.days);
+  const pages = new Map([['ai/index.html', renderAiWeekPage({ ctx, weeks, week: weeks[0] ?? null, root: true })]]);
+  for (const week of weeks) pages.set(`ai/${week.id}/index.html`, renderAiWeekPage({ ctx, weeks, week, root: false }));
+  if (weeks.length) pages.set('ai/archiv/index.html', renderAiArchivePage({ ctx, weeks }));
+  for (const [rel, html] of pages) write(rel, html);
+  aiLabel = `AI: týdnů ${weeks.length}, zpráv ${weeks.reduce((n, w) => n + w.count, 0)}`;
+} catch (e) {
+  console.warn(`VAROVÁNÍ AI: stránky /ai/ se nepodařilo sestavit (${e.message}), hlavní web je hotový bez nich.`);
+}
 write('404.html', render404({ ctx }));
 write('CNAME', 'info4me.cz\n');
 // latest.json is regenerated from the validated data, never copied from the untrusted input file
 write('latest.json', JSON.stringify(publicEdition(editions[0]), null, 2) + '\n');
 
 const label = editions[0].date < today ? `poslední dostupné vydání ${editions[0].date}, dnes je ${today}` : `vydání ${editions[0].date}`;
-console.log(`Hotovo: ${editions.length} vydání, na titulní straně ${label}. Výstup: dist/`);
+console.log(`Hotovo: ${editions.length} vydání, na titulní straně ${label}; ${aiLabel}. Výstup: dist/`);
