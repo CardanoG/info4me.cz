@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T06:40:00+01:00",
+  "items": [
+    {
+      "publisher": "OpenAI",
+      "title": "Skydive: rychlé ovládání počítače hlasem a textem v aplikaci ChatGPT pro macOS",
+      "summary": "OpenAI představila Skydive, nové rozhraní v desktopové aplikaci ChatGPT pro macOS, které umí ovládat počítač na pokyn hlasem nebo textem. Podle firmy je více než 10× rychlejší než dosavadní funkce ovládání počítače; na benchmarku OSWorld 2.1 měl podobnou přesnost, ale úlohy trvaly asi 2 minuty místo 11. Místo opakovaných snímků obrazovky dostává živý video přenos plochy a hlas zpracovává jako audio tokeny. Před citlivými akcemi, například odesláním zprávy nebo trvalým smazáním souborů, na pár vteřin počká a uživatel jej může kdykoli zastavit. Spouští se pro uživatele Pro mimo EHP, Švýcarsko a Spojené království a pro všechny uživatele Business Premium; podpora Windows má přijít brzy.",
+      "url": "https://openai.com/index/meet-skydive",
+      "published_at": "2026-12-14T18:00:00Z"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "Zachování lidského porozumění ve věku superinteligence",
+      "summary": "OpenAI v textu Kai Chena, vedoucího alignmentu, varuje, že delegování stále důležitějších rozhodnutí na AI se může změnit v závislost a oslabit schopnost lidí soudit samostatně. Tvrdí, že lidské porozumění je nutné pro smysluplný dohled i samo o sobě cílem, i kdyby to znamenalo pomalejší pokrok. Firma chce rozšířit výzkum interpretovatelnosti, monitorování a čitelnosti vysvětlení modelů a zachovat lidskou odpovědnost za bezpečnostní argumentaci. Uvádí také, že neusiluje o plně uzavřené rekurzivní sebezlepšování bez lidské kontroly, a tým „RSI“ přejmenovává na „Research Intelligence“. Volá po společných oborových standardech.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published_at": "2026-12-14T12:00:00Z"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Reseller program Claude Partner Network startuje v Japonsku a Koreji",
+      "summary": "Anthropic spustil reseller program pro Claude Partner Network: resellerové prodávají Claude zákazníkům a drží s nimi obchodní vztah, zatímco servisní partneři pomáhají s nasazením. Program začíná v Japonsku a Koreji s devíti partnery, mezi nimi NEC, Nomura Research Institute, Samsung SDS, LG CNS a SK AX. Zákazníci dostanou jednu smlouvu a jednu fakturu v místní měně a partneři mohou Claude prodávat i přes Amazon Bedrock. Anthropic slibuje 100 milionů dolarů na školení partnerů, technickou podporu a společný marketing a další partnery a země v následujících měsících.",
+      "url": "https://claude.com/resources/articles/introducing-reseller-program",
+      "published_at": "2026-12-14T00:00:00Z"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Model router „Auto“ pro Claude Enterprise (beta)",
+      "summary": "Claude Enterprise dostal v betě model router: po zapnutí administrátorem se „Auto“ stane výchozí volbou v nabídce modelů. Podle první zprávy v novém chatu vybere model (Haiku 5.5, Sonnet 5.5 nebo Opus 5.5) a úroveň úsilí a v konverzaci pak obvykle zůstane u téhož modelu kvůli zachování cache promptu. Za router se neplatí navíc, účtuje se standardní cena zvoleného modelu; v testech Anthropicu byl celkově zhruba nákladově neutrální. Funkce zatím není dostupná například pro organizace se zero data retention, konfigurací HIPAA-ready nebo vlastními šifrovacími klíči. Administrátoři mají v Analytics nový přehled využití.",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "published_at": "2026-12-14T00:00:00Z"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Claude umí vytvářet vlastní widgety na domovskou obrazovku telefonu",
+      "summary": "Uživatelé mohou nechat Clauda vytvořit widget na domovskou obrazovku iPhonu, iPadu nebo Androidu: popíšou, co a jak se má zobrazovat, a později ho nechají upravit. Widget může využívat jednu připojenou aplikaci nebo schválené weby a aktualizuje se typicky každých 15 až 60 minut. Funkce je v betě pro tarify Pro, Max a Ultra a vyžaduje iOS 26.4 nebo novější, případně Android 12 a novější. Widgety zatím nelze sdílet a nepodporují většinu zdravotních a finančních konektorů; spotřeba se počítá do limitů tarifu.",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "published_at": "2026-12-14T00:00:00Z"
+    },
+    {
+      "publisher": "Microsoft",
+      "title": "MAI Transcribe nasazen v Dragon Copilot: 10 milionů klinických konverzací měsíčně",
+      "summary": "Microsoft AI nasadil lékařsky vyladěnou verzi modelu MAI Transcribe na všechny konverzace lékařů s pacienty v Dragon Copilot po celém světě; ten zpracovává přes 10 milionů klinických setkání měsíčně v 59 jazycích. Podle článku zvýšil přesnost lékařské terminologie o 20 % a oproti dříve používaným modelům Whisper snížil chybovost slov i chyby detekce jazyka o polovinu. Jeden model nahradil několik dřívějších a projektované snížení nákladů na provoz je asi 83 %. Na třech veřejných benchmarcích měl nejnižší chybovost mezi porovnávanými modely. Stejný model má brzy přijít i do diktování.",
+      "url": "https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/",
+      "published_at": "2026-12-14T00:00:00Z"
+    },
+    {
+      "publisher": "Microsoft",
+      "title": "Malé úpravy vah modelu odstraní odmítání škodlivých požadavků, obrana trénováním ale přetrvá",
+      "summary": "Mark Russinovich z Microsoftu popisuje experiment, v němž agent založený na Claude Opus 5.5 upravil jen 0,04–0,39 % uložených vah modelů Qwen3-14B a Qwen3.5-27B tak, že přestaly odmítat škodlivé požadavky (0 % odmítnutí v HarmBench), přičemž výkon v MMLU a IFEval zůstal v rozmezí 0,1 bodu. Autoři také představují nástroj Sparbliterate, který je na sedmi modelech většinou účinnější než dosavadní metody. Obrana nazvaná Fool's Gold učí model dávat na škodlivé dotazy odpovědi, které vypadají užitečně, ale obsahují kritickou chybu; u části otestovaných modelů tato chyba přetrvala i po úpravě vah. Autor upozorňuje, že jde o výzkumnou verzi s neškodnými návnadami a že práce nepřináší nové riziko, protože nástroje na odstranění odmítání jsou veřejně známé.",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "published_at": "2026-12-14T00:00:00Z"
+    },
+    {
+      "publisher": "Nvidia",
+      "title": "Do čeho firmy investovat, když se AI modely neustále zlepšují",
+      "summary": "Blog Nvidie v sérii Nemotron Labs tvrdí, že přínos silnějšího modelu závisí na tom, jak dobře je přizpůsoben datům, úlohám a workflow firmy, a že hlavním aktivem jsou znalosti, evaluace a pracovní postupy. Doporučuje kombinovat frontier modely pro náročné uvažování s otevřenými modely pro časté a jasně definované úlohy a opírat se o čtyři praktiky: evaluace, observabilitu, procesy kontroly a monitorování po nasazení. Uvádí příklady, například Shopify Sidekick, jehož přesnost úloh po šesti kolech post-trainingu Nemotronu vzrostla z asi 37 na přes 74 při poklesu nákladů inference o 90 %. Jako nástroje zmiňuje NeMo Gym a NeMo RL.",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "published_at": "2026-12-14T00:00:00Z"
+    }
+  ]
+}
