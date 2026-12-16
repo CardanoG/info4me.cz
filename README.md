@@ -39,6 +39,10 @@ Dokud nemá žádný den zprávu, je `/ai/` prázdná stránka („Zatím tu nic
 
 Chyba v `data/ai` **nikdy nezablokuje hlavní web**: neplatný soubor (nejde parsovat, špatné `date`, chybí `items`, příliš velký) se při buildu přeskočí s výrazným varováním, vadná položka se vynechá a hlavní stránky vzniknou vždy. `node scripts/validate.mjs --ai` kontroluje jen `data/ai` a každou chybu i varování hlásí kódem 1 (rutina Claude ho spouští před commitem). Obyčejné `node scripts/validate.mjs` (CI) hlásí problémy v `data/ai` jen výpisem a jeho kód závisí jen na `data/editions`.
 
+## Stránka /cryptodeck/ (Crypto Deck)
+
+Samostatná neodkazovaná webová aplikace (`noindex`): stolní displej s cenami kryptoměn a widgety. Build jen zkopíruje `static/` do `dist/`. Zdroj je repozitář `CardanoG/crypto-deck`; tady ji neupravovat, jen sem zkopírovat `index.html`, `sw.js`, `manifest.json` a `icon.svg`.
+
 ## Struktura
 
 ```

@@ -56,6 +56,8 @@ fs.rmSync(DIST, { recursive: true, force: true });
 
 // static assets (css, js, favicon)
 fs.cpSync(path.join(ROOT, 'templates', 'assets'), path.join(DIST, 'assets'), { recursive: true });
+// standalone pages copied as they are (static/cryptodeck -> /cryptodeck/)
+fs.cpSync(path.join(ROOT, 'static'), DIST, { recursive: true });
 
 write('index.html', renderEditionPage({ edition: editions[0], base: '', ctx }));
 for (const ed of editions) write(`${ed.date}/index.html`, renderEditionPage({ edition: ed, base: '../', ctx }));
