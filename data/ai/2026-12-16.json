@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T06:35:45+01:00",
+  "items": [
+    {
+      "publisher": "Anthropic",
+      "title": "Anthropic narušil operaci, která pomocí Claude verbovala cizince do ruské armády",
+      "summary": "Anthropic popisuje operaci GTG-23003, kterou podle něj vedlo nejméně 52 lidí z moskevské firmy Skala Technologies a která lákala zranitelné uchazeče o práci ze zemí jako Zimbabwe nebo Ekvádor k vojenské službě v Rusku. Claude operace využívala jako „back office“: k tvorbě CRM, náborových skriptů ve třech jazycích, mobilní aplikace i sítě falešných zpravodajských webů, některé požadavky (např. falšování dokladů) ale odmítl. Anthropic účty zablokoval, vytvořil nové detekční metody a sdílel indikátory s vládami, platformami a organizací INPACT. Zprávu zveřejnil společně s OpenAI a Metou, které narušily související aktivitu na svých službách. Přímý podíl ruského státu Anthropic neprokázal.",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Anthropic navrhuje zásady pro vložení nezávislých hodnotitelů do firem s frontier AI",
+      "summary": "Anthropic vyzývá zákonodárce, aby v roce 2027 přijali zákony vyžadující, aby nezávislí hodnotitelé působili přímo uvnitř vývojářů nejpokročilejších modelů. Navrhuje sedm principů, mimo jiné zaměření na ztrátu kontroly, automatizovaný vývoj AI, biologické zbraně a kybernetické útoky, přístup hodnotitelů srovnatelný s interními bezpečnostními týmy a zveřejňování zpráv bez redakčního zásahu vývojáře. Regulace by se měla týkat modelů trénovaných nad 10^25 FLOP. Anthropic už u sebe jeden tým METR zapojil a otevřené otázky podle něj nemají zákonodárce zdržovat.",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Claude Science se přesouvá do Claude na webu a desktopu",
+      "summary": "Claude Science přestává být samostatnou aplikací a funkce se přesouvají do Claude na webu a desktopu. Umožňuje prohledávat vědecké databáze, spouštět dlouhé analýzy a GPU úlohy na vlastních clusterech a vytvářet reprodukovatelné grafy s kódem; na plánech Team a Enterprise lze práci sdílet s kolegy. Samostatná aplikace funguje do 16. prosince 2026 (Enterprise do 8. ledna 2027) a existující práci lze přenést přes claude.ai/move-claude-science. Funkce je v betě a je součástí placených plánů bez změny ceny.",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Salesforce v Claude: plugin pro obchodníky je obecně dostupný",
+      "summary": "Anthropic spolu se Salesforce uvedl plugin, který do Claude přináší účty, příležitosti a pipeline obchodníka v rámci jeho existujících oprávnění. Obsahuje 37 dovedností, například denní přehled, přípravu na hovory, revizi obchodů, následné e-maily a dashboardy pipeline. Claude před zápisem změn do Salesforce standardně žádá o schválení. Plugin je dostupný pro plány Team a Enterprise, nasadily ho například GitLab, Siemens a Legora a podle článku ho používá asi 14 000 obchodníků Salesforce.",
+      "url": "https://claude.com/resources/articles/salesforce-in-claude"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "Využití AI ve firmách zrychluje, rozdíl mezi předními a typickými firmami roste",
+      "summary": "OpenAI v analýze uvádí, že přední firmy (horních 10 %) v listopadu 2026 generovaly na aktivního uživatele 8,1× víc výstupních tokenů než typické firmy, zatímco v květnu to bylo 4,9×. Agentní produkty (Codex, ChatGPT Work a Dots) tvořily na konci listopadu 76 % podnikových výstupních tokenů, před šesti měsíci 38 %. Článek uvádí příklady Asany, BNY a Amplitude a pro rok 2027 očekává „agentní podniky“. Doporučuje firmám přepracovat procesy kolem agentů, nasadit trvalé agenty, vybavit je dokumentací a nástroji, školit zaměstnance a hned nastavit správu a přístupová pravidla.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published_at": "2026-12-15T06:00:00Z"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "Esej „The judgement bubble“: co za nás nedokáže ani superinteligence",
+      "summary": "Esej Hemantha Asirvathama a Elliotta Mokského je třetím dílem série o „příští ekonomice“ a podle autorů vyjadřuje jejich osobní názory, ne názor OpenAI. Tvrdí, že i superinteligentní poradce má komunikační náklady, a proto kolem lidských rozhodnutí vzniká „bublina úsudku“, v níž je vlastní rozhodování efektivnější než externí rady. U přípravných asynchronních úkolů se bublina může zmenšovat, u rychlých živých situací zůstává chráněná. Autoři z toho vyvozují, že pěstování moudrosti zůstane praktickou nutností.",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published_at": "2026-12-15T18:00:00Z"
+    },
+    {
+      "publisher": "Google DeepMind",
+      "title": "Lyria 4: hudební model pro společnou tvorbu",
+      "summary": "Google DeepMind představil Lyria 4, model pro generování hudby, který před generováním vytvoří časově ukotvenou osnovu písně a podporuje skladby od 45 sekund do pěti minut. Umožňuje nahrávat vlastní stopy či zabroukanou melodii jako oporu, upravovat vybrané úseky, stopy a texty a překládat texty do šesti jazyků. Skladby se renderují ve 48 kHz a nesou vodoznak SynthID. Model je dostupný ve Flow Music a přes Gemini API a Google AI Studio, v aplikaci Gemini jako raný náhled pro předplatitele AI Ultra.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "published_at": "2026-12-15T18:01:30Z"
+    },
+    {
+      "publisher": "Google DeepMind",
+      "title": "Gemini Decision 2: rozhodovací model s pravděpodobnostními skóre",
+      "summary": "Gemini Decision 2 nepíše text, ale pro vstup (text, obrázek, zvuk, video, PDF) a sadu otázek vrací pravděpodobnostní skóre jednotlivých možností v jednom kroku. Podle příspěvku sdílí první místo v Artificial Analysis Decision Index se skóre 79 a má latenci API 120–170 ms a kontext 256K tokenů. Cena je 0,10 USD za milion vstupních tokenů, výstup se neúčtuje. Je dostupný přes Gemini Decisions API v Google AI Studiu a ve veřejném náhledu v Gemini for business na Google Cloud; model se označuje „gemini-decision-2“.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "published_at": "2026-12-15T09:55:26Z"
+    },
+    {
+      "publisher": "Google",
+      "title": "Google Flow agent umí plánovat a stříhat videa až o délce 60 sekund",
+      "summary": "Google předělal agenta ve Flow tak, aby v jednom chatu naplánoval, vygeneroval, ohodnotil a upravil vícezáběrové video až do 60 sekund. Umí vytvořit seznam záběrů, použít nahrané reference a logo, napsat a namluvit komentář, přidat hudbu z Lyria a motion graphiku a exportovat ve formátech 16:9, 9:16 a 1:1. Časný přístup dostali způsobilí předplatitelé Google AI Ultra na webu flow.google.com, širší nasazení je plánováno na začátek roku 2027. Během náhledu je plánování agenta zdarma, generované obrázky a videa spotřebovávají standardní kredity Flow.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "published_at": "2026-12-15T18:00:00Z"
+    },
+    {
+      "publisher": "Google DeepMind",
+      "title": "Jak Gemini 4 pomáhá vědcům urychlit výzkum",
+      "summary": "Google DeepMind popisuje případové studie modelů Gemini 4 v platformě Antigravity v kvantové fyzice, predikci struktury proteinů, návrhu enzymů a simulačním softwaru. U cílů CASP17 stoupla průměrná TM-score oproti AlphaFold 3 z 0,66 na 0,84. Gemini pomohlo urychlit 9 z 10 nejcitovanějších open-source simulačních nástrojů, 63 pull requestů bylo začleněno a doby běhu klesly v průměru až o 54 %. V pilotu s bezplatným přístupem k Antigravity je podle článku zapojeno přes 10 000 akademických a neziskových výzkumníků ze 100+ zemí.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "published_at": "2026-12-15T17:30:00Z"
+    },
+    {
+      "publisher": "Cohere",
+      "title": "Vzduchem oddělená (air-gapped) AI: jak funguje, přínosy a omezení",
+      "summary": "Cohere vysvětluje, že air-gapped AI znamená úplné fyzické oddělení celého systému od externích sítí, a nejde tedy o typ modelu, ale o způsob nasazení. Přínosem jsou méně útočných cest a nižší riziko úniku dat, omezením zůstává prompt injection přes importované dokumenty, interní zneužití a složitější údržba. Článek uvádí šest požadavků na provoz, od lokálního běhu modelu po řízené postupy importu dat. Cohere říká, že air-gap nemá být předpokladem nasazení AI ve státní správě ani regulovaných odvětvích, a zmiňuje model Command A+ běžící na dvou GPU H100.",
+      "url": "https://cohere.com/blog/air-gapped-ai"
+    }
+  ]
+}
