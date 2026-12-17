@@ -1,0 +1,543 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T05:35:40+01:00",
+ "headline": {
+  "topic": "reg",
+  "title": "EU a Indie podepsaly dohodu o volném obchodu",
+  "summary": "Rada EU oznámila, že EU a Indie podepsaly historickou dohodu o volném obchodu, podle ní největší, jakou kdy obě strany uzavřely. EU a Indie podle Rady představují téměř 20 % světového obchodu a 25 % světové populace.",
+  "sources": [
+   {
+    "name": "@EUCouncil (Rada EU)",
+    "url": "https://x.com/EUCouncil/status/2133228088976982511"
+   }
+  ]
+ },
+ "brief": [
+  {
+   "topic": "macro",
+   "text": "Bessent kritizuje Fed za nedostatečně výhledovou politiku, Apple si zajišťuje paměti od Micronu."
+  },
+  {
+   "topic": "reg",
+   "text": "EU a Indie podepsaly dohodu o volném obchodu, OCC otevřel licence pro vydavatele stablecoinů."
+  },
+  {
+   "topic": "aicorp",
+   "text": "Google uvedl bezpečnostní model Gemini Titanium, Anthropic zpřístupnil Claude for Outlook."
+  },
+  {
+   "topic": "aiprax",
+   "text": "Cognition kupuje Zellic a V12, Meta Muse Video 2 vede Video Arenu."
+  },
+  {
+   "topic": "ua",
+   "text": "Zelenskyj na Evropské radě v Bruselu odmítl Trumpova slova o Putinovi."
+  },
+  {
+   "topic": "world",
+   "text": "Argentinský kongres podpořil Mileiho volební reformu."
+  },
+  {
+   "topic": "sci",
+   "text": "Studie spojuje metylaci DNA s téměř třetinou vlivu stárnutí na Alzheimerovu chorobu."
+  }
+ ],
+ "topics": [
+  {
+   "id": "macro",
+   "items": [
+    {
+     "title": "Bessent: Fed nepostupuje dostatečně výhledově",
+     "summary": "Ministr financí USA Scott Bessent podle Bloombergu prohlásil, že Federální rezervní systém při nastavování sazeb nepostupuje výhledově. Obavy z přílišného zvyšování sazeb podle něj přispěly k nedávnému výprodeji na akciových trzích.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://x.com/business/status/2133343964723827096"
+     },
+     "published_at": "2026-12-17T00:30:11+01:00"
+    },
+    {
+     "title": "Apple si zajišťuje paměti za zhruba 8,5 mld. USD z americké továrny Micronu",
+     "summary": "Podle Yahoo Finance si Apple při trvajícím nedostatku pamětí zajišťuje čipy za přibližně 8,5 miliardy dolarů z americké továrny Micronu. Čipy mají jít do vlastních 5G modemů Applu, výroba v Manassasu ve Virginii má začít v roce 2028.",
+     "source": {
+      "name": "Yahoo Finance",
+      "url": "https://x.com/YahooFinance/status/2133231160553513388"
+     },
+     "published_at": "2026-12-16T17:01:56+01:00"
+    },
+    {
+     "title": "Hackeři zasáhli největšího australského maloobchodníka: data 14 milionů lidí a ztráta 4 mld. USD na hodnotě",
+     "summary": "Podle Bloombergu získali hackeři za něco přes týden přístup k datům více než 14 milionů lidí. Útok podle agentury smazal z tržní hodnoty největšího australského maloobchodníka 4 miliardy dolarů.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://x.com/business/status/2133350218787594340"
+     },
+     "published_at": "2026-12-17T00:55:02+01:00"
+    }
+   ]
+  },
+  {
+   "id": "reg",
+   "items": [
+    {
+     "title": "EU a Indie podepsaly dohodu o volném obchodu",
+     "summary": "Rada EU oznámila, že EU a Indie podepsaly historickou dohodu o volném obchodu, podle ní největší, jakou kdy obě strany uzavřely. EU a Indie podle Rady představují téměř 20 % světového obchodu a 25 % světové populace.",
+     "source": {
+      "name": "@EUCouncil (Rada EU)",
+      "url": "https://x.com/EUCouncil/status/2133228088976982511"
+     },
+     "published_at": "2026-12-16T16:49:44+01:00"
+    },
+    {
+     "title": "OCC přijímá žádosti o licence pro vydavatele platebních stablecoinů",
+     "summary": "Americký bankovní regulátor OCC oznámil, že přijímá žádosti a žádosti o výjimky od vydavatelů platebních stablecoinů. Licenční příručka OCC popisuje kritéria posuzování, průběh podání, přezkum a rozhodování o žádostech.",
+     "source": {
+      "name": "@USOCC (OCC)",
+      "url": "https://x.com/USOCC/status/2133303538147090835"
+     },
+     "published_at": "2026-12-16T21:49:33+01:00"
+    },
+    {
+     "title": "SEC: výklad, jak se zákony o cenných papírech vztahují na DeFi půjčky",
+     "summary": "Podle novinářky Eleanor Terrett vydala divize Corporation Finance americké SEC prohlášení o uplatnění stávajících zákonů o cenných papírech na DeFi půjčky. Podle stanoviska zaměstnanců některé onchain půjčovací aktivity nepředstavují nabídku či prodej cenných papírů; jde o stanovisko útvaru, ne o pravidlo komise.",
+     "source": {
+      "name": "@EleanorTerrett (Eleanor Terrett)",
+      "url": "https://x.com/EleanorTerrett/status/2133325918860894589"
+     },
+     "published_at": "2026-12-16T23:18:28+01:00"
+    },
+    {
+     "title": "OFAC sankcionuje pašeráky kokainu a zkorumpované úředníky",
+     "summary": "Americké ministerstvo financí uvedlo, že jeho úřad OFAC zasáhl proti obchodníkům s drogami a zkorumpovaným úředníkům, kteří necelých 50 mil od Floridy zneužívali svá postavení k pašování kokainu do USA. Ministr Scott Bessent slíbil další tvrdé kroky.",
+     "source": {
+      "name": "@USTreasury (US Treasury)",
+      "url": "https://x.com/USTreasury/status/2133264933399986294"
+     },
+     "published_at": "2026-12-16T19:16:08+01:00"
+    },
+    {
+     "title": "Bessent jednal s Macronem na okraji G20 v Doralu",
+     "summary": "Ministr financí USA Scott Bessent se na okraji summitu G20 v Doralu setkal s francouzským prezidentem Emmanuelem Macronem. Probírali ekonomické a bezpečnostní priority včetně průmyslové nadkapacity a podpory trvalého míru.",
+     "source": {
+      "name": "@SecScottBessent (Treasury Secretary Scott Bessent)",
+      "url": "https://x.com/SecScottBessent/status/2133195238831247823"
+     },
+     "published_at": "2026-12-16T14:39:12+01:00"
+    }
+   ]
+  },
+  {
+   "id": "aicorp",
+   "items": [
+    {
+     "title": "Google představil Gemini Titanium, model pro kybernetickou bezpečnost",
+     "summary": "Sundar Pichai oznámil Gemini Titanium, nový špičkový model Googlu pro nejtěžší bezpečnostní úlohy. Podle něj vyniká v sedmi oblastech kybernetické obrany včetně hledání zranitelností, penetračních testů, oprav kódu a reverzního inženýrství malwaru; Google DeepMind uvádí špičkové výsledky mimo jiné v CWE-Bench v2 a WebExploitBench v1.2.",
+     "source": {
+      "name": "@sundarpichai (Sundar Pichai)",
+      "url": "https://x.com/sundarpichai/status/2133230996388827377"
+     },
+     "published_at": "2026-12-16T17:01:17+01:00"
+    },
+    {
+     "title": "Claude for Outlook je obecně dostupný",
+     "summary": "Anthropic oznámil obecnou dostupnost Claude for Outlook, který se přidává k doplňkům pro Excel, PowerPoint a Word ve všech placených plánech. Ve Wordu přibyly nové funkce pro revize (redlining) a v PowerPointu rychlejší tvorba prezentací.",
+     "source": {
+      "name": "@claudeai (Claude)",
+      "url": "https://x.com/claudeai/status/2133249367868092649"
+     },
+     "published_at": "2026-12-16T18:14:17+01:00"
+    },
+    {
+     "title": "Aplikace Gemini pro Mac: ovládání počítače nyní zdarma",
+     "summary": "Google oznámil aktualizace aplikace Gemini pro Mac. Funkce computer use, která za uživatele kliká, píše a vyplňuje formuláře napříč soubory, aplikacemi a webem, je nyní zdarma a běží na pozadí.",
+     "source": {
+      "name": "@GeminiApp (Google Gemini)",
+      "url": "https://x.com/GeminiApp/status/2133238511910396355"
+     },
+     "published_at": "2026-12-16T17:31:09+01:00"
+    },
+    {
+     "title": "Anthropic vydal Rust SDK ve veřejné betě",
+     "summary": "Anthropic zpřístupnil SDK pro jazyk Rust ve veřejné betě. Umožňuje používat celé Messages API i Claude Managed Agents, instaluje se příkazem cargo add anthropic.",
+     "source": {
+      "name": "@ClaudeDevs (ClaudeDevs)",
+      "url": "https://x.com/ClaudeDevs/status/2133275978743087178"
+     },
+     "published_at": "2026-12-16T20:00:02+01:00"
+    }
+   ]
+  },
+  {
+   "id": "aiprax",
+   "items": [
+    {
+     "title": "Cognition kupuje bezpečnostní firmy Zellic a V12",
+     "summary": "Cognition oznámil akvizici firem Zellic a V12. Chce tak spojit špičkové soutěžní hackery a zabezpečovat software firem.",
+     "source": {
+      "name": "@cognition (Cognition)",
+      "url": "https://x.com/cognition/status/2133261022601544130"
+     },
+     "published_at": "2026-12-16T19:00:36+01:00"
+    },
+    {
+     "title": "Meta Muse Video 2 vede žebříček Video Arena",
+     "summary": "Podle LMArena (Arena) se novou jedničkou ve Video Areně stal model Muse Video 2 od Meta AI. V text-to-video má 1595 bodů (o 56 více než druhý Gemini Omni 1.2 Flash), v image-to-video 1580 bodů a vede i v editaci videa.",
+     "source": {
+      "name": "@arena (LMArena)",
+      "url": "https://x.com/arena/status/2133330905263702017"
+     },
+     "published_at": "2026-12-16T23:38:17+01:00"
+    },
+    {
+     "title": "Cerebras a Nvidia spustily disagregovanou inferenci v provozu",
+     "summary": "Cerebras oznámil, že společná disagregovaná inference s Nvidií je v produkci: NVIDIA GB300 NVL72 zpracovává prompt a Cerebras CS-3 generuje tokeny. Prvním nezávislým cloudem, který ji nabízí, je podle firmy Gimlet Labs.",
+     "source": {
+      "name": "@cerebras (Cerebras)",
+      "url": "https://x.com/cerebras/status/2133263659187232782"
+     },
+     "published_at": "2026-12-16T19:11:05+01:00"
+    },
+    {
+     "title": "Epoch AI: na výzkumné matematice se AI zlepšuje s vyšším výpočetním rozpočtem",
+     "summary": "Epoch AI testoval modely GPT-6 Astra a GPT-6.2 Astra s 32násobkem obvyklého rozpočtu na FrontierMath Erdős. Podle organizace se výkon na výzkumné matematice zlepšuje s vyššími výdaji na inferenci minimálně do 9 600 dolarů na úlohu; zkoumal více pokusů, delší běhy a více agentů.",
+     "source": {
+      "name": "@EpochAIResearch (Epoch AI)",
+      "url": "https://x.com/EpochAIResearch/status/2133324137750003761"
+     },
+     "published_at": "2026-12-16T23:11:24+01:00"
+    }
+   ]
+  },
+  {
+   "id": "ua",
+   "items": [
+    {
+     "title": "Zelenskyj: Trumpova slova o Putinovi jsou nesmysl a stranění Rusku",
+     "summary": "Ukrajinský prezident Volodymyr Zelenskyj odmítl výrok amerického prezidenta, že ruský prezident chce válku ukončit a ukrajinský ne. Podle Zelenského to je nesmysl, který ukazuje, že Trump stojí na straně Ruska.",
+     "source": {
+      "name": "@ZelenskyyUa (Volodymyr Zelenskyy / Володимир Зеленський)",
+      "url": "https://x.com/ZelenskyyUa/status/2133311560793669824"
+     },
+     "published_at": "2026-12-16T22:21:25+01:00"
+    },
+    {
+     "title": "Zelenskyj na Evropské radě v Bruselu: udržujeme jednotu",
+     "summary": "Zelenskyj se v Bruselu setkal s lídry členských států EU na zasedání Evropské rady a koordinovali další kroky. Podle něj je jednota zvlášť patrná po summitu G20; rozhovory s partnery pokračují i ve čtvrtek.",
+     "source": {
+      "name": "@ZelenskyyUa (Volodymyr Zelenskyy / Володимир Зеленський)",
+      "url": "https://x.com/ZelenskyyUa/status/2133333927230124452"
+     },
+     "published_at": "2026-12-16T23:50:18+01:00"
+    },
+    {
+     "title": "Ministerstvo obrany: domů se vrací 502 Ukrajinců",
+     "summary": "Ukrajinské ministerstvo obrany napsalo, že 502 rodin dnes uslyší „Jsem doma“, a slíbilo pokračovat, dokud se nevrátí všichni. Příspěvek neuvádí podrobnosti; jde zřejmě o návrat zajatců, to však ministerstvo v příspěvku výslovně nespecifikovalo.",
+     "source": {
+      "name": "@DefenceU (Ministerstvo obrany Ukrajiny)",
+      "url": "https://x.com/DefenceU/status/2133242475833635146"
+     },
+     "published_at": "2026-12-16T17:46:54+01:00"
+    },
+    {
+     "title": "OSINT: video ukrajinské rakety ničící ruský dron Geran-5",
+     "summary": "OSINT účet Osinttechnical zveřejnil záběry, na nichž ukrajinská protiletadlová raketa zasahuje nízko letící ruský dron či střelu Geran-5 nad Záporožskou oblastí. Jde o neověřené tvrzení OSINT účtu, datum záběrů je uvedeno jen jako „letos v zimě“.",
+     "source": {
+      "name": "@Osinttechnical (OSINTtechnical)",
+      "url": "https://x.com/Osinttechnical/status/2133241038190068081"
+     },
+     "published_at": "2026-12-16T17:41:11+01:00"
+    },
+    {
+     "title": "Zelenskyj: Putina do Kyjeva nepozvu",
+     "summary": "Podle překladu účtu WarTranslated Zelenskyj vysvětlil, proč nepozve Putina do Kyjeva: zabil mnoho Ukrajinců a jeho bezpečnost by nikdo nemohl zaručit. Přirovnal to k návštěvě Hitlera za války.",
+     "source": {
+      "name": "@wartranslated (WarTranslated)",
+      "url": "https://x.com/wartranslated/status/2133291819840479292"
+     },
+     "published_at": "2026-12-16T21:02:59+01:00"
+    },
+    {
+     "title": "NEXTA: Ukrajinci zatlačili Rusy k hranici v části Charkovské oblasti",
+     "summary": "Podle běloruského média NEXTA ukrajinské síly v jednom úseku Charkovské oblasti zatlačily ruské jednotky zpět k ruské hranici. Tvrzení nebylo nezávisle ověřeno.",
+     "source": {
+      "name": "@nexta_tv (NEXTA)",
+      "url": "https://x.com/nexta_tv/status/2133306179472519603"
+     },
+     "published_at": "2026-12-16T22:00:02+01:00"
+    },
+    {
+     "title": "OSINT: Ukrajina se vrací k digitální kamufláži MM14",
+     "summary": "Podle OSINT účtu Osinttechnical Ukrajina od úterý vyřazuje domácí variantu vzoru Multicam a vrací se k digitálnímu maskování MM14. Oficiální potvrzení v příspěvku uvedeno není.",
+     "source": {
+      "name": "@Osinttechnical (OSINTtechnical)",
+      "url": "https://x.com/Osinttechnical/status/2133385356645224659"
+     },
+     "published_at": "2026-12-17T03:14:40+01:00"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "items": [
+    {
+     "title": "Argentinský kongres schválil Mileiho volební reformu",
+     "summary": "Podle Financial Times argentinský kongres podpořil volební reformu prezidenta Javiera Mileiho. Krok má podle listu oslabit jeho oponenty před říjnovými prezidentskými volbami.",
+     "source": {
+      "name": "Financial Times",
+      "url": "https://x.com/FT/status/2133363689713484114"
+     },
+     "published_at": "2026-12-17T01:48:34+01:00"
+    },
+    {
+     "title": "Indie uzavřela tři obchodní dohody za šest dní",
+     "summary": "Podle The Economic Times indický ministr obchodu Piyush Goyal uvedl, že Indie za šest dní uzavřela tři obchodní dohody, které ji propojují s 30 zeměmi představujícími 50 % světového HDP.",
+     "source": {
+      "name": "The Economic Times",
+      "url": "https://x.com/EconomicTimes/status/2133385101811847175"
+     },
+     "published_at": "2026-12-17T03:13:39+01:00"
+    },
+    {
+     "title": "V Asii prudce přibývá kybernetických útoků posílených AI",
+     "summary": "South China Morning Post informuje o prudkém nárůstu kybernetických útoků posílených umělou inteligencí v Asii; jeden z citovaných hlasů situaci přirovnává téměř ke zhroucení.",
+     "source": {
+      "name": "South China Morning Post",
+      "url": "https://x.com/SCMPNews/status/2133401672600924302"
+     },
+     "published_at": "2026-12-17T04:19:30+01:00"
+    },
+    {
+     "title": "Economist: čínská fiskální mašinérie přestala fungovat",
+     "summary": "The Economist v analýze píše, že čínský fiskální aparát býval velmi účinný při podpoře poptávky, nyní se však podle listu zdá být zaseknutý. Jde o analytický text.",
+     "source": {
+      "name": "The Economist",
+      "url": "https://x.com/TheEconomist/status/2133381702152065502"
+     },
+     "published_at": "2026-12-17T03:00:08+01:00"
+    },
+    {
+     "title": "Singapur otevře příští rok vysoký komisariát v Ottawě",
+     "summary": "Podle South China Morning Post Singapur příští rok otevře vysoký komisariát v kanadské Ottawě.",
+     "source": {
+      "name": "South China Morning Post",
+      "url": "https://x.com/SCMPNews/status/2133380422495248863"
+     },
+     "published_at": "2026-12-17T02:55:03+01:00"
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "items": [
+    {
+     "title": "Hubble zachytil supernovu v galaxii ESO 480-G11",
+     "summary": "NASA zveřejnila nový snímek Hubbleova teleskopu galaxie ESO 480-G11 viděné z boku. Malá modrá tečka pod jejím středem je supernova, výbuch hmotné hvězdy na konci života.",
+     "source": {
+      "name": "@NASAHubble (Hubble)",
+      "url": "https://x.com/NASAHubble/status/2133231428066242781"
+     },
+     "published_at": "2026-12-16T17:03:00+01:00"
+    },
+    {
+     "title": "Studie: metylace DNA zprostředkuje téměř 30 % vlivu stárnutí na Alzheimerovu chorobu",
+     "summary": "Kardiolog Eric Topol upozornil na studii v Nature Aging, podle níž metylace DNA zprostředkuje téměř 30 % vlivu stárnutí na Alzheimerovu chorobu. Topol to označuje za silné tvrzení, které by v případě potvrzení otevřelo cestu epigenetickým zásahům.",
+     "source": {
+      "name": "@EricTopol (Eric Topol)",
+      "url": "https://x.com/EricTopol/status/2133222905186328667"
+     },
+     "published_at": "2026-12-16T16:29:08+01:00"
+    },
+    {
+     "title": "Chandra a Webb: mlhovina Orion A jako „rampouchy ve vesmíru“",
+     "summary": "Rentgenová observatoř Chandra zveřejnila snímek oblaku Orion A, kombinující rentgenové světlo s infračerveným z Webbova teleskopu. Jde o obří oblak plynu a prachu tvořený hlavně vodíkem, ideální místo pro vznik hvězd.",
+     "source": {
+      "name": "@chandraxray (Chandra Observatory)",
+      "url": "https://x.com/chandraxray/status/2133264777363566977"
+     },
+     "published_at": "2026-12-16T19:15:31+01:00"
+    },
+    {
+     "title": "Caltech spouští AI Discovery Initiative s granty 7,5 mil. USD",
+     "summary": "Caltech zahajuje iniciativu AI Discovery Initiative podpořenou výzkumnými granty ve výši 7,5 milionu dolarů. Má podpořit odvážný výzkum poháněný umělou inteligencí.",
+     "source": {
+      "name": "@Caltech (Caltech)",
+      "url": "https://x.com/Caltech/status/2133291113632903626"
+     },
+     "published_at": "2026-12-16T21:00:10+01:00"
+    },
+    {
+     "title": "Lancet: „Atlas zdraví“ celé populace Anglie",
+     "summary": "Eric Topol upozornil na studii v The Lancet, která mapuje zdraví celé 57milionové populace Anglie před covidem a jeho následný dopad. Studie ukazuje mimo jiné základní onemocnění s nejvyšším rizikem.",
+     "source": {
+      "name": "@EricTopol (Eric Topol)",
+      "url": "https://x.com/EricTopol/status/2133348581105164313"
+     },
+     "published_at": "2026-12-17T00:48:32+01:00"
+    }
+   ]
+  },
+  {
+   "id": "barca",
+   "items": [
+    {
+     "title": "Cancelo si připsal hattrick asistencí",
+     "summary": "FC Barcelona vyzdvihla tři asistence Joãa Cancela v posledním zápase: v 7. a 43. minutě na Gabriela Jesuse a ve 12. minutě na Karima Adeyemiho. Klub v příspěvku neuvedl soupeře ani výsledek.",
+     "source": {
+      "name": "@FCBarcelona (FC Barcelona)",
+      "url": "https://x.com/FCBarcelona/status/2133276223346237927"
+     },
+     "published_at": "2026-12-16T20:01:00+01:00"
+    }
+   ]
+  },
+  {
+   "id": "spurs",
+   "items": [
+    {
+     "title": "Ženy Tottenhamu vyhrály v Ipswichi 5:0",
+     "summary": "Tottenham Hotspur Women zvítězily na hřišti Ipswiche 5:0, klub zveřejnil sestřih. Soutěž v příspěvku uvedena není.",
+     "source": {
+      "name": "@SpursWomen (Tottenham Hotspur Women)",
+      "url": "https://x.com/SpursWomen/status/2133329991911805131"
+     },
+     "published_at": "2026-12-16T23:34:40+01:00"
+    }
+   ]
+  },
+  {
+   "id": "space",
+   "items": [
+    {
+     "title": "Starship Flight 16 už nečeká na regulační schválení",
+     "summary": "Podle NASASpaceflight zmizel u letu Starship Flight 16 status „čeká na regulační schválení“ a běží odpočet ke startu. Datum startu příspěvek neuvádí.",
+     "source": {
+      "name": "@NASASpaceflight (NSF)",
+      "url": "https://x.com/NASASpaceflight/status/2133290871017685068"
+     },
+     "published_at": "2026-12-16T20:59:12+01:00"
+    },
+    {
+     "title": "SpaceX převezla první booster Starship na rampu 39A",
+     "summary": "Podle NASASpaceflight SpaceX dopravila první booster Starship na startovní komplex 39A na Floridě. NSF avizoval přenos z převozu a na čtvrtek tankovací test.",
+     "source": {
+      "name": "@NASASpaceflight (NSF)",
+      "url": "https://x.com/NASASpaceflight/status/2133406108320457173"
+     },
+     "published_at": "2026-12-17T04:37:07+01:00"
+    },
+    {
+     "title": "Rocket Lab: nový roční rekord ve startech",
+     "summary": "Rocket Lab oznámil, že letos překonal svůj roční rekord v počtu startů a v roce 2027 ho chce znovu pokořit. Kvůli plnějšímu manifestu a vyšší výrobě raket staví novou testovací infrastrukturu.",
+     "source": {
+      "name": "@RocketLab (Rocket Lab)",
+      "url": "https://x.com/RocketLab/status/2133292273106620471"
+     },
+     "published_at": "2026-12-16T21:04:47+01:00"
+    },
+    {
+     "title": "Blue Origin testuje tryskový motor BT-7 pro Artemis III",
+     "summary": "Blue Origin zahájil další testovací kampaň trysky pro řízení polohy BT-7 v NASA White Sands Test Facility, kde ověřuje výkon a životnost ve vakuu. Jde o první vlastní hypergolickou trysku firmy s tahem 356 N, která má sloužit misi Artemis III.",
+     "source": {
+      "name": "@blueorigin (Blue Origin)",
+      "url": "https://x.com/blueorigin/status/2133254156651581934"
+     },
+     "published_at": "2026-12-16T18:33:19+01:00"
+    },
+    {
+     "title": "Návrat New Glenn k letům plánován na začátek roku 2027",
+     "summary": "Podle Aviation Week má mise New Glenn společnosti Blue Origin, která znamená návrat k letům, odstartovat počátkem roku 2027 a vynést i první operační víceúčelovou družici.",
+     "source": {
+      "name": "Aviation Week",
+      "url": "https://x.com/AviationWeek/status/2133315232088944808"
+     },
+     "published_at": "2026-12-16T22:36:01+01:00"
+    },
+    {
+     "title": "ESA obnovila spojení s BepiColombo po plánovaném výpadku",
+     "summary": "Operační středisko ESA oznámilo, že po téměř dvou hodinách znovu zachytilo signál sondy BepiColombo stanicí Malargüe. Výpadek byl plánovaný, protože signál modulu MPO dočasně blokoval Merkur.",
+     "source": {
+      "name": "@esaoperations (ESA Operations)",
+      "url": "https://x.com/esaoperations/status/2133300505359032426"
+     },
+     "published_at": "2026-12-16T21:37:29+01:00"
+    },
+    {
+     "title": "BepiColombo odhodila sluneční štít MOSIF",
+     "summary": "Operační středisko ESA oznámilo oddělení štítu MOSIF, který osm let chránil japonský orbiter Mio mise BepiColombo. Modul MPO jej měl uvolnit pomocí pružin; ESA potvrzení avizovala v dalších příspěvcích.",
+     "source": {
+      "name": "@esaoperations (ESA Operations)",
+      "url": "https://x.com/esaoperations/status/2133315061334835680"
+     },
+     "published_at": "2026-12-16T22:35:20+01:00"
+    }
+   ]
+  },
+  {
+   "id": "aviation",
+   "items": [
+    {
+     "title": "GE Aerospace investuje téměř 350 mil. USD do nové továrny v Ohiu",
+     "summary": "GE Aerospace staví v jihozápadním Ohiu nový závod na vojenské motory za téměř 350 milionů dolarů. Vytvoří zhruba 250 pracovních míst.",
+     "source": {
+      "name": "@GE_Aerospace (GE Aerospace)",
+      "url": "https://x.com/GE_Aerospace/status/2133279763577880581"
+     },
+     "published_at": "2026-12-16T20:15:04+01:00"
+    },
+    {
+     "title": "Raketa Sentinel prošla rozhodnutím Milestone B",
+     "summary": "Northrop Grumman oznámil, že program mezikontinentální rakety Sentinel získal rozhodnutí Milestone B. S letectvem USA podle firmy pokročí v testování, návrhu a budování infrastruktury.",
+     "source": {
+      "name": "@northropgrumman (Northrop Grumman)",
+      "url": "https://x.com/northropgrumman/status/2133313742079131881"
+     },
+     "published_at": "2026-12-16T22:30:05+01:00"
+    },
+    {
+     "title": "Austrálie dostane 12 nových C-130J",
+     "summary": "Lockheed Martin uvedl, že ve výrobě je 12 nových letounů C-130J Super Hercules pro australské letectvo.",
+     "source": {
+      "name": "@LockheedMartin (Lockheed Martin)",
+      "url": "https://x.com/LockheedMartin/status/2133275995557745010"
+     },
+     "published_at": "2026-12-16T20:00:06+01:00"
+    },
+    {
+     "title": "Kanadský úřad TSB upozorňuje na automatizaci po vysazení obou motorů A220",
+     "summary": "Podle The Air Current kanadský úřad pro bezpečnost dopravy vyjádřil obavy z automatizace po neočekávaném vysazení obou motorů u letadla Airbus A220.",
+     "source": {
+      "name": "The Air Current",
+      "url": "https://x.com/theaircurrent/status/2133303743097537013"
+     },
+     "published_at": "2026-12-16T21:50:21+01:00"
+    },
+    {
+     "title": "Předběžná zpráva: Learjet 60 padal před havárií na Floridě rychlostí přes 50 000 stop za minutu",
+     "summary": "Podle AirLive předběžná zpráva o havárii Learjetu 60 na Floridě uvádí, že letoun klesal rychlostí přes 50 000 stop za minutu (915 km/h).",
+     "source": {
+      "name": "@airlivenet (AirLive)",
+      "url": "https://x.com/airlivenet/status/2133345325356077361"
+     },
+     "published_at": "2026-12-17T00:35:35+01:00"
+    },
+    {
+     "title": "Vietnam Airlines dál jedná o dalších širokotrupých Boeinzích",
+     "summary": "Podle Aviation Week Vietnam Airlines potvrdily, že stále jednají o objednávce dalších širokotrupých letadel Boeing a zvažují i spolupráci v nákladní dopravě.",
+     "source": {
+      "name": "Aviation Week",
+      "url": "https://x.com/AviationWeek/status/2133332850569089414"
+     },
+     "published_at": "2026-12-16T23:46:01+01:00"
+    },
+    {
+     "title": "United nasazuje 41místný CRJ450",
+     "summary": "Novinář Jon Ostrower uvedl, že United ve čtvrtek nasadí do provozu 41místný CRJ450 na lince Chicago O'Hare – South Bend.",
+     "source": {
+      "name": "@jonostrower (Jon Ostrower)",
+      "url": "https://x.com/jonostrower/status/2133278669523349695"
+     },
+     "published_at": "2026-12-16T20:10:43+01:00"
+    }
+   ]
+  }
+ ]
+}
