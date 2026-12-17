@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:35:36+01:00",
+  "items": [
+    {
+      "publisher": "Anthropic",
+      "title": "Anthropic a Arm posouvají standard Model Hardware Standard",
+      "summary": "Anthropic spolu s HHMI Janelia Research Campus a firmou Arm rozšířil Model Hardware Standard (MHS), specifikaci, která umožňuje AI agentům bezpečně ovládat fyzická zařízení od senzorů po roboty. MHS je ve fázi výzkumného náhledu a nabízí jednotné rozhraní s bezpečnostními limity pro každé zařízení. Arm pomohl škálovat standard z jednotlivých zařízení na velké flotily a MHS lze provozovat i na omezeném hardwaru, například v čipu teplotního senzoru. Podporu zkoumají nebo přidávají mimo jiné Infineon, NXP, Universal Robots, AWS (Strands Agents) a Oracle. Anthropic, Arm a HHMI Janelia chystají standard zveřejnit jako open source, bližší informace slibují brzy.",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Claude pro Microsoft 365: Outlook je obecně dostupný, vylepšení Wordu a PowerPointu",
+      "summary": "Claude pro Outlook je obecně dostupný na všech placených plánech a doplňuje Claude pro Excel, PowerPoint a Word. Ve Wordu byly přepracovány revize, takže všechny sledované změny jsou na jednom místě k přijetí či zamítnutí. PowerPoint lépe dodržuje firemní šablony, volí vhodnější grafy a umí pracovat na více slidech najednou. Enterprise plány přidávají kontrolu relací přes Compliance API nebo OpenTelemetry, šifrování klíči zákazníka a v Microsoft Purview možnost vyloučit určité citlivostní štítky. Doplňky instalují administrátoři z administračního centra Microsoft 365.",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Jak tým Claude Code využívá Artifacts",
+      "summary": "Článek popisuje, jak tým Claude Code rozlišuje dva typy artefaktů podle toho, jak dlouho zůstanou užitečné. Krátkodobé (například přehledy schůzek, časové osy nebo podklady k review) se po použití odloží, dlouhodobé (sledování projektů, dashboardy, fronty review) se udržují a napojují na živá data. Aktuálnost zajišťuje jeden odkaz s verzemi, konektory na živá data, úložiště s výchozím limitem 100 MB a naplánované úlohy běžící v cloudu. Většina funkcí je dostupná v Claude Code a ve webové i desktopové aplikaci na placených plánech.",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "OpenAI: dynamické programování „weird machine“ při exploitaci zranitelností",
+      "summary": "Výzkumný článek Davea Aitela popisuje techniku, při níž model za běhu upravuje payload a postup útoku podle stavu cílového systému, například obsahu haldy. Na zranitelnosti HTTP/2 v NGINX (CVE-2026-123007), kterou našla firma Ikotas Labs, dosáhl GPT-6 Cyber v testech spuštění kódu v každém pokusu, zatímco skriptovaný exploit za stejných podmínek selhával. Model přitom nepotřeboval předem znát operační systém. F5 vydala opravy v NGINX Open Source 1.31.9 a 1.30.7. OpenAI obráncům doporučuje zařadit AI testování do triáže zranitelností a přehodnocovat skóre CVSS.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published_at": "2026-12-15T18:00:00Z"
+    },
+    {
+      "publisher": "Google",
+      "title": "Gemini Titanium: špičkový model pro kybernetickou obranu",
+      "summary": "Google představil Gemini Titanium, svůj nejvýkonnější model pro kybernetickou obranu. Přístup mají zatím jen schválení partneři v nové úrovni Fairwind Beacon programu Fairwind, a to přes API a CodeMender; integrace do CodeMenderu se čeká v následujících týdnech. Cena je 6 USD za milion vstupních a 30 USD za milion výstupních tokenů. Google uvádí například 92,2 % na SEC-bench Pro a v týmu zabezpečení Chrome 5× více ověřených zranitelností než srovnatelné modely, včetně 140 dosud neznámých. Všechny údaje pocházejí z vlastních a partnerských testů společnosti.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "published_at": "2026-12-16T16:00:00Z"
+    },
+    {
+      "publisher": "Google DeepMind",
+      "title": "Gemini Live 1 a Gemini Live Duplex 1: modely pro přirozenější hlasové konverzace",
+      "summary": "Google představil dva modely pro konverzaci v reálném čase. Gemini Live 1 je model pro hlasové agenty s podporou více než 70 jazyků a 2 000 hlasů; úspěšnost úloh v Tau-Bench 3.0 Voice vzrostla z 79,2 % na 88,0 %. Gemini Live Duplex 1 je první plně duplexní model, který současně vidí, slyší a mluví, a je optimalizován především pro angličtinu. Oba jsou dostupné v Google AI Studiu a přes API, Gemini Live 1 se zároveň zavádí do aplikace Gemini. Zvukový výstup nese vodoznak SynthID.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "published_at": "2026-12-16T20:03:38Z"
+    },
+    {
+      "publisher": "Google",
+      "title": "Google Research: iniciativa Outbreak Resilience proti epidemiím",
+      "summary": "Google spouští iniciativu Outbreak Resilience, která využívá Google Earth AI k přípravě na výskyt nemocí a k včasným opatřením. Zahrnuje model Population Dynamics Foundation Model, agenta Geospatial Reasoning orchestrujícího přes 70 nástrojů a experimentální Planetary Prediction Engine. V hodnocení epidemie eboly v DRC dosáhl PPE úspěšnosti Recall@10 83,3 %, o 10,3 procentního bodu lépe než publikovaný bayesovský základ. Experimentální funkce jsou v předběžném přístupu pro vybrané partnery a o přístup se mohou ucházet akademické a zdravotnické organizace.",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/"
+    },
+    {
+      "publisher": "Cohere",
+      "title": "Cohere uvádí North Code, suverénní platformu pro AI programování",
+      "summary": "Cohere oznámil North Code, podnikovou platformu pro programování s AI agenty, která dodává otestované změny ke schválení inženýry. Obsahuje volitelnou bezpečnostní kontrolu pull requestů, centrální řízení modelů, nástrojů a MCP serverů s rozpočty a auditním logem a automatizace spouštěné plánem či událostmi. Platforma je modelově nezávislá a staví na akvizici firmy cubic z listopadu 2026 a open-source projektech OpenCode a T3 Code. Pro podniky je dostupná od 17. prosince 2026, nasazení on-premises je plánováno na rok 2027.",
+      "url": "https://cohere.com/blog/introducing-north-code"
+    },
+    {
+      "publisher": "Cohere",
+      "title": "Cohere Parse 5.1: rychlejší parsování dokumentů v 80 jazycích",
+      "summary": "Cohere vydal Parse 5.1, model pro převod obrázků stránek na Markdown pro vyhledávání, RAG a agenty. Podpora jazyků vzrostla z 9 na 80 a rychlost na jedné GPU H100 z 2,3 na 8,7 stránky za sekundu. Cohere uvádí průměr 78,5 na 12 benchmarcích, nejvyšší mezi testovanými specializovanými parsery. Cena je 1 USD za 1 000 stránek. Přechod vyžaduje jen nastavit model na parse-v5.1, Parse 5.0 bude vyřazen 15. února 2027.",
+      "url": "https://cohere.com/blog/parse-5-1"
+    }
+  ]
+}
