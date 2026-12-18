@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T06:35:38+01:00",
+  "items": [
+    {
+      "publisher": "Anthropic",
+      "title": "Claude Conjectures: otevřený katalog kandidátů na biologické objevy a granty do 100 milionů dolarů",
+      "summary": "Anthropic představil Claude Conjectures, otevřený katalog několika stovek kandidátních biologických objevů, které za zhruba dva měsíce vygenerovaly týmy agentů Claude nad veřejnými genomickými a proteinovými daty. Z desítek tisíc kandidátů vybrali lidští vědci ty nejslibnější; každá „domněnka“ obsahuje tvrzení, důkazy, možný význam a návrh dalšího výzkumu. Anthropic uvolnil nástroj VIA-align pro porovnání tvarů proteinů a databázi mgdb jako veřejný konektor Claude. Předběžné laboratorní testy podle firmy podpořily čtyři domněnky, včetně nové rodiny RNA-řízených enzymů štěpících DNA zvané FRIDGE. Výzkumníci z akademických a neziskových institucí se mohou ucházet o granty až do 100 milionů dolarů: každý projekt dostane 120 000 USD a kredity Claude za 100 000 USD, přihlášky jsou otevřené a hodnocení začíná v prvním lednovém týdnu.",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Claude umí diktovat do jakékoli aplikace a nově zvládá více jazyků i živý překlad",
+      "summary": "Anthropic oznámil tři hlasové novinky Claude, všechny v betě. Funkce Quick write v desktopové aplikaci (Mac, Windows, Linux) umožňuje po stisku klávesové zkratky diktovat text přímo do jiné aplikace, Claude přitom upraví řeč nebo navrhne odpověď; dostupná je v plánech Free, Pro, Max a Ultra, zatím ne v Team a Enterprise. Diktování nově podporuje 60 jazyků (dříve 23) a hlasový režim 50 jazyků (dříve 15). Živý překlad na telefonu umožňuje dvěma lidem sdílet jeden telefon, přičemž Claude překládá nahlas pro oba; je k dispozici v plánech Pro, Max a Ultra. Hlasový režim navíc zvládá zadávat pracovní úkoly, například tvorbu prezentací nebo úpravu tabulek.",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Nulové uchovávání dat s Enterprise Frontier Safeguards nově i pro zákazníky vývojářů nad Claude",
+      "summary": "Firmy, které staví produkty nad Claude, mohou svým oprávněným zákazníkům nově nabídnout nulové uchovávání dat (ZDR) s funkcí Enterprise Frontier Safeguards (EFS), a to ve veřejné betě. Zákazníci tak mohou používat nejvýkonnější modely, například Claude Fable 5.2, spolu s automatizovaným bezpečnostním monitoringem, který hledá vzorce zneužití napříč více požadavky. Anthropic ani poskytovatel cloudu data neuchovávají a nemají k nim lidský přístup; vstupy a výstupy se používají jen pro automatizovaný monitoring. Data o bezpečnostních případech se ukládají do úložiště (Amazon S3 nebo Google Cloud Storage) pod kontrolou zákazníka nebo firmy. Funkce je dostupná na Claude Platform, Claude Platform on AWS, Amazon Bedrock a Claude on Google Cloud, podpora Microsoft Foundry má přijít brzy.",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "OpenAI shrnuje, jak postupovala při volbách 2026: ochrana voličů, boj se zneužitím a podpora obránců",
+      "summary": "OpenAI zveřejnila zprávu o své práci během celosvětového volebního cyklu 2026 ve třech oblastech: podpora voličů, boj se zneužitím a podpora obránců. Partneři Democracy Works a Associated Press zodpověděli desítky milionů dotazů k registraci a volbám, včetně živých výsledků v USA a Brazílii. Kolem voleb bylo „kartoonizováno“ více než milion citlivých obrázků a k obrázkům a zvuku přibyl vodoznak SynthID vedle metadat C2PA. Kvůli pokusům o volební interference nebo související kybernetické aktivity firma zablokovala téměř 10 000 účtů; jedinou operací, která podle OpenAI oslovila širší publikum, byla íránská „Bogus Bylines“. V USA a Brazílii OpenAI neviděla žádné důvěryhodné ohrožení volební infrastruktury.",
+      "url": "https://openai.com/index/global-post-election-report"
+    },
+    {
+      "publisher": "Google",
+      "title": "EmbeddingGemma for Biomedicine: otevřený lehký multimodální embedding model pro zdravotnictví",
+      "summary": "Google představil EmbeddingGemma for Biomedicine, otevřený lehký multimodální embedding model pro vývojáře zdravotnické AI, který mapuje lékařské snímky, klinické texty a jednobuněčné genové profily do společného prostoru. Je postavený na architektuře Gemma 4 a nabízí textový enkodér s 270 miliony parametrů nebo text-obrazový se 440 miliony parametrů, oba s 768rozměrnými vektory a kontextem 8 192 tokenů. Podle model card překonává základní modely v 32 z 33 hlavních biomedicínských benchmarků. Modely jsou ke stažení na Hugging Face, v Model Garden a na Kaggle pod licencí HAI-DEF a běží lokálně, například přes LiteRT-LM, Ollama či llama.cpp. Ukázky nejsou schválené produkty.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    },
+    {
+      "publisher": "Mistral AI",
+      "title": "Mistral 5 Nano a Flash: nové open-weight modely vyvinuté s NVIDIA (preview)",
+      "summary": "Mistral AI spustil preview rodiny Mistral 5 s modely Nano (95 mld. parametrů, 7 mld. aktivních) a Flash (422 mld. parametrů, 24 mld. aktivních), vyvinutými s NVIDIA a Nemotron Coalition. Nano podle firmy běží na jedné GPU Hopper; Flash dosahuje 40,4 bodu v Artificial Analysis Intelligence Index. Ceny za milion tokenů jsou u Flash 0,21 USD za vstup a 0,60 USD za výstup, u Nano 0,105 a 0,30 USD. Váhy jsou na Hugging Face, modely běží přes API Mistralu, OpenRouter a Mistral Vibe pod modifikovanou licencí MIT. Výsledky benchmarků pocházejí od samotného Mistralu.",
+      "url": "https://mistral.ai/news/mistral-5/"
+    }
+  ]
+}
