@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T06:35:48+01:00",
+  "items": [
+    {
+      "publisher": "Anthropic",
+      "title": "Anthropic rozšiřuje ochranná opatření u výzkumu AI",
+      "summary": "Anthropic oznámil, že počínaje příštím modelem Opus bude Claude blokovat pomoc s výzkumem předtrénování LLM (data, tokenizery, architektury, optimalizátory, škálování). Od uvedení Claude Fable 5.2 navíc upravuje trénink veřejných modelů tak, aby se jejich schopnosti ve výzkumu a vývoji LLM nezlepšovaly výrazně nad úroveň Claude Opus 5.5. Blokace jsou pro uživatele viditelné a v aplikacích Anthropic se automaticky přechází na starší model, vývojáři v API se k tomu mohou přihlásit. Netýká se to ML mimo LLM, například doporučovacích systémů nebo detekce podvodů. Anthropic uvádí, že u Fable 5.2 se kvalita, například poctivost a halucinace, kvůli úpravám podstatně nezměnila, a zároveň vyzývá ostatní vývojáře, aby zveřejňovali, jak jejich modely urychlují výzkum AI.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Sedm bezpečnostních projektů, které mohou obránci začít hned",
+      "summary": "Druhý díl série Anthropicu „Giving defenders the advantage“ představuje sedm delších projektů pro bezpečnostní týmy. Jde o sjednocenou observabilitu včetně AI agentů, průběžně aktualizovanou mapu infrastruktury, odolnost a flexibilitu (neměnné zálohy, výchozí zákaz odchozího provozu), zkrácení lhůt pro záplatování, bezpečnostní review a threat modeling u každé změny kódu, rychlejší řešení překrývajících se incidentů a přechod na postkvantovou kryptografii. Autor argumentuje, že útočníci jsou dnes mnohem rychlejší, a uvádí případ, kdy z jednoho odcizeného tokenu vznikl za zhruba tři hodiny plný administrátorský přístup do cloudu. Každý projekt by měl mít vlastníka, rozpočet a výchozí metriku. Anthropic zároveň plánuje dokončit vlastní migraci na postkvantovou kryptografii v první polovině roku 2027.",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "OpenAI uvádí GPT-Live-1.2 s plně duplexním videem",
+      "summary": "OpenAI představil hlasový model GPT-Live-1.2, který dokáže současně poslouchat, mluvit a sledovat obraz z kamery nebo sdílené obrazovky. Model lépe dodržuje instrukce, pozná, kdy do hovoru vstoupit, a v hlučném prostředí rozliší mluvčí. V ChatGPT přibylo 15 nových hlasů (celkem 41 v 11 jazycích), v API 10 nových (celkem 40) a nový parametr speech_eagerness řídí rychlost reakce. GPT-Live-1.2 je výchozí hlasový model v ChatGPT, Codexu a Dots pro placené tarify, uživatelé Free a Go dostanou variantu GPT-Live-1.2 Quip. Živé video a sdílení obrazovky jsou v ChatGPT na iOS a Androidu pro Plus, Pro, Business a Enterprise. OpenAI uvádí omezení: model může přehlédnout rychlé pohyby nebo špatně přečíst malý text.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published_at": "2026-12-18T08:00:00Z"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "Jak moc lidé dohlížejí na výzkum řízený AI agenty",
+      "summary": "OpenAI zveřejnil studii o tom, nakolik výzkumníci spoléhají na agenty (hlavně Codex) a zda rozumí jejich rozhodnutím. Analýza zhruba 150 000 interních kontextů ukázala, že počet designových rozhodnutí agentů vzrostl od dubna do listopadu 16×, při 8× vyšším provozu. Výzkumníci se k rozhodnutím vyjádřili s námitkou asi v 6 % případů a Codex v závěrečné odpovědi uvedl necelou polovinu svých rozhodnutí. V průzkumu mezi 94 výzkumníky odpověděli na otázky o proběhlé relaci správně v 45 % případů a v 43 % si nebyli jistí, co agent udělal. Autoři uvádějí omezení, například že šlo o zpětné dotazování a mnoho experimentů má nízké sázky.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_at": "2026-12-18T11:30:00Z"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "Modely OpenAI optimalizují inferenční software pro hardware Etched",
+      "summary": "OpenAI ve spolupráci s Etched ověřoval, zda jeho modely umějí psát a ladit inferenční software pro architekturu, kterou neviděly při tréninku, jen podle dokumentace. Model vytvořil kernel Kimi-K3 Gated MLA, který za 28 hodin dosáhl 97 % teoretického stropu (roofline). U již optimalizované implementace Kimi-K3 2.8T zvýšil propustnost prefillu na čip o 14,21 %. U dekódování DeepSeek-V3.1 671B se rychlost zlepšila o 27 % při souběžnosti 1, o 49 % při 16 a o 116 % při 256. OpenAI uvádí, že tak lze práci trvající týdny či měsíce zkrátit na hodiny či dny, a se spoluprací pokračuje, jak se první generace systému Etched blíží sériové výrobě.",
+      "url": "https://openai.com/index/faster-inference-with-etched"
+    },
+    {
+      "publisher": "Google",
+      "title": "Google: rok 2026 ve výzkumu AI pro éru agentů",
+      "summary": "Hassabis, Kavukcuoglu a Manyika shrnují rok 2026 v Googlu. Z modelů zmiňují rodinu Gemini (Helium, Argon, Carbon, Neon, Hydrogen), kybernetický model Gemini Titanium pro vybrané partnery, světový model Genie 4, kreativní Nano Banana 3 a Lyria 4 a otevřené modely Gemma 4 a EmbeddingGemma 2. V infrastruktuře popisují TPU 8t a 8i, v kvantové oblasti 40× nižší chybovost u magic state cultivation. Ve vědě uvádějí systémy Antigravity, Cogentic a Co-Scientist, v medicíně MedGemma 2 a studii, v níž AI odhalila 25 % intervalových rakovin prsu přehlédnutých při mamografii. Dále zmiňují bezpečnostní rámec Frontier Safety Framework a rozšíření SynthID.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "published_at": "2026-12-18T16:00:00Z"
+    },
+    {
+      "publisher": "Google",
+      "title": "Objevování matematických důkazů s Gemini a systémem Cogentic",
+      "summary": "Google Research popisuje matematické výsledky systému Cogentic, v němž specializovaní agenti postavení na modelech Gemini 4 Argon, Carbon a Neon navrhují, zkoušejí a formalizují důkazy. Výsledky ověřili lidé nebo je strojově zkontrolovali v Lean 4. Uvádí například polynomiální algoritmus pro 1/5-aproximativní Nashovo equilibrium ve hrách dvou hráčů (dříve 1/3), první dokázaný algoritmus pro faktorizaci s exponentem LN[1/3] (v praxi mnohem pomalejší než stávající metody), posun u log-rank hypotézy a zlepšení hranice pro rekonstrukci grafů z hran. Tým uvádí i souběžnou nezávislou práci lidských autorů a vede průběžný katalog výsledků.",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+    },
+    {
+      "publisher": "Google",
+      "title": "Model Specializer: agent pro rychlé přizpůsobení LLM vlastním datům",
+      "summary": "Google Research představil experimentální autonomní systém Model Specializer, který odborníkům z praxe pomáhá přizpůsobit velké jazykové modely jejich datům. Provádí kontroly dat, optimalizaci promptů i jemné ladění a volí mezi SFT a automatickou optimalizací promptů. Ve simulovaném prostředí na 13 datasetech, převážně klinických a biomedicínských, workflow trval v průměru pod 1,5 hodiny a správný postup dodržel v 98 % případů. Výkon se zlepšil v 76 % běhů, v průměru o 11,7 procentního bodu u open-weight modelů a o 7,5 bodu u modelů přes API. Jde o výzkumný prototyp, ne zdravotnický prostředek; včasný přístup je omezen na výzkum a prototypování s ne-klinickými či deidentifikovanými daty.",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+    }
+  ]
+}
