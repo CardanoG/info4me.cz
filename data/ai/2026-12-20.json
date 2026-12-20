@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T06:35:23+01:00",
+  "items": [
+    {
+      "publisher": "OpenAI",
+      "title": "Jak OpenAI vytvořilo Intelligent UI v ChatGPT",
+      "summary": "OpenAI popisuje Intelligent UI, systém, který umožňuje ChatGPT odpovídat rozhraním vytvořeným na míru konkrétní odpovědi. Vychází z nového formátu odpovědí postaveného na Markdownu, JSX a JavaScriptu, který řídí, co uživatel vidí i jak s tím může pracovat. Systém tvoří serverový kompilátor, klientský runtime v izolovaném sandboxu a nativní renderery (na mobilu nativní komponenty místo webového zobrazení). Bezpečnost OpenAI ověřovalo automatizovaným red-teamingem a zátěž serverů se podařilo díky agentům Codexu snížit na nízké jednotky procent CPU navíc. Článek neuvádí datum ani rozsah nasazení.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "ChatGPT for Marketing: plugin pro marketingové týmy",
+      "summary": "OpenAI představuje ChatGPT for Marketing, jehož jádrem je Marketing plugin propojující ChatGPT s nástroji, které tým už používá. Plugin čerpá z výzkumu zákazníků, brandových pravidel a minulých kampaní a pomáhá s plánováním, tvorbou i měřením, například u briefů, e-mailů, reklam a videa. Nastavení spočívá v instalaci pluginu, propojení nástrojů a vytvoření brandové identity v marketingovém Space. Partnerské pluginy zahrnují například Adobe Creative Cloud, Canva, Figma, HubSpot či Asana. Dostupnost se liší podle tarifu, regionu a nastavení workspace.",
+      "url": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Morgan Stanley s Claudem vyšetřuje nesrovnalosti v účetnictví a správě fondů",
+      "summary": "Morgan Stanley ve spolupráci s Anthropic vytvořil AI agenta, který dohledává informace napříč systémy a zjišťuje příčiny rozdílů v záznamech při měsíčních uzávěrkách. Agent vznikl za méně než pět měsíců na Claude Sonnet 4.6, je v produkci a první měsíc zpracoval 18 000 takových případů; navrhuje kroky, které posuzují kontroloři. Banka plánuje přechod na Claude Opus 5.5. Divize Morgan Stanley Fund Services (přes 350 klientů, téměř bilion dolarů spravovaných aktiv) do denních a měsíčních procesů zavádí agenty na Opus 5.5. Za dohled a kontroly zůstávají odpovědní lidé.",
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Meir Amiel ze Salesforce: ochranná opatření patří do architektury",
+      "summary": "Rozhovor s Meirem Amielem, prezidentem a ředitelem pro důvěru a infrastrukturu Salesforce, o spolupráci bezpečnostních týmů Salesforce a Anthropic v programu Enterprise Frontier Safeguards (nyní ve veřejné betě). Amiel zdůrazňuje, že bezpečnost a soukromí se mají řešit na úrovni architektury, nikoli jen politik. Automatická kontrola je podle něj čistě strojová a pomíjivá: obsah zákazníků se analyzuje v paměti, neukládá se a výstupem jsou jen vymezená zjištění a provozní signály. Bezpečnostním lídrům radí ptát se, kdo drží klíče, kde data leží a co se uchovává. Článek uvádí, že Salesforce Ventures je investorem Anthropic.",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
+    },
+    {
+      "publisher": "Google",
+      "title": "Google Research: evropský mandát ke sdílení dat z vyhledávání ohrožuje soukromí",
+      "summary": "Google Research varuje, že anonymizační opatření, která podle nařízení DMA stanovila Evropská komise pro sdílení dat z vyhledávání s jinými vyhledávači, jsou netestovaná a nepoužívají zavedené metody jako k-anonymitu či diferenciální soukromí. Studie „How Not to Anonymize Search Logs“ popisuje čtyři útočné cesty: identifikující dotazy, odvozování z dotazů a metadat, propojování dotazů jednoho uživatele a spojení s externími daty. Podle Googlu by se sdílelo asi 91,8 % událostí s původním textem dotazů a AI tyto útoky zjednodušuje. Google samo schéma změnit nemůže, volá po zapojení odborné komunity a Komise a uvádí, že zranitelnosti Komisi nahlásil.",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
+    }
+  ]
+}
