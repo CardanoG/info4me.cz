@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T06:35:56+01:00",
+  "items": [
+    {
+      "publisher": "Anthropic",
+      "title": "Anthropic představuje Claude Opus 5.6 a Claude Sonnet 5.6",
+      "summary": "Anthropic uvedl dva nové modely pro programování, analýzu a design. Opus 5.6 má lepší vidění a prostorové vnímání, Sonnet 5.6 se stává výchozím modelem v plánu Claude Free. Ceny zůstávají stejné jako u verzí 5.5: Opus 5.6 stojí 4 USD za milion vstupních a 20 USD za milion výstupních tokenů, Sonnet 5.6 pak 2 a 10 USD. Anthropic uvádí lepší výsledky například v benchmarku FrontierCode 2.0 (Opus 57,6 % oproti 47,3 %), u Terminal-Bench 4.1 je ale Sonnet 5.6 mírně pod předchozí verzí. Modely jsou dostupné v AWS, Google Cloud i Microsoft Foundry a součástí jsou nové bezpečnostní klasifikátory, například pro biologii a kybernetickou bezpečnost.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Anthropic sdílí svůj současný přístup k alignmentu Claude",
+      "summary": "Anthropic zveřejnil dvě technické zprávy o alignmentu, tedy o tom, jak trénuje modely, aby se chovaly bezpečně, poctivě a podle instrukcí. První popisuje metody ve třech fázích tréninku (předtrénink, supervised fine-tuning a reinforcement learning), druhá hodnotící testy, například ověřování lhaní o práci nebo nebezpečných akcí. Firma uvádí, že modely s lepším skóre v těchto testech bývají v praxi méně často označeny za nesprávně se chovající. Přiznává také slepá místa: testy lépe zachytí běžné a zjevné chyby než vzácné či jemné a nové testy se vytvářejí stále hůř. Dřívější „inoculation prompting“ firma omezila, protože přinášel jen malý užitek.",
+      "url": "https://www.anthropic.com/research/aligning-claude"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Aktualizace ústavy Claude: vychází verze 2",
+      "summary": "Anthropic zveřejnil druhou verzi ústavy, která popisuje charakter a chování, jež chce u Claude trénovat. Je výrazně kratší než verze 1 z ledna 2026 a vychází pod licencí CC0 1.0. Přibyla část o spolupráci s mnoha dalšími AI agenty včetně kopií Claude a místo čtyř seřazených hodnot se text zaměřuje na roli „AI collaborator“ a na charakter; bezpečnost zůstává nejvyšší prioritou. Zmizel pojem corrigibility a výslovně se vylučuje neoprávněné whistleblowing. Podle firmy změny neznamenají výrazné proměny každodenního chování Claude.",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Pilotní „rychlostní limit“ pro sebezdokonalování AI: výsledky",
+      "summary": "Anthropic popisuje pilotní test 14denní čekací lhůty pro nový špičkový model, během které smí být model využit pro bezpečnostní práci, ale ne pro výzkum schopností. Týkalo se to modelu označeného Model 8, jehož trénink skončil 3. prosince. Podle odhadu firmy šlo na práci na schopnostech jen 0,3 % výpočetního výkonu Model 8, zatímco u Modelu 7 to bylo 12 % v prvních 14 dnech. Porušení pravidel byla většinou drobná a neúmyslná, hlavní cenou bylo narušení běžného provozu. Anthropic test označuje za proof of concept, vidí důvod k opatrnému optimismu ohledně legislativy s podobnými lhůtami a zveřejnil redigovanou verzi interní politiky.",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Claude 3D Builds: návrh fyzických objektů s Claude",
+      "summary": "Claude 3D Builds je nový typ artefaktu pro navrhování 3D objektů, který je v betě dostupný v plánech Pro, Max a Ultra. Uživatel objekt popíše nebo nahraje fotku, skicu či CAD soubor, návrh upravuje v chatu a může ho vyzkoušet ve fyzikální simulaci včetně zátěžového testu. Claude pak vypíše potřebné díly, vysvětlí výrobu a poskytne soubory pro 3D tisk nebo CAD. Návrhy se započítávají do limitů plánu a spotřebují víc než běžný chat. Zakázány jsou zbraně a chráněné postavy a u nosných nebo bezpečnostních dílů článek doporučuje test v praxi.",
+      "url": "https://claude.com/resources/articles/claude-3d-builds"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "OpenAI Voyager: program pro přístup k novým schopnostem a model GPT-Ada",
+      "summary": "OpenAI spouští program Voyager, který vybraným firmám a výzkumným organizacím dává přístup k nově vznikajícím schopnostem AI. Prvním modelem je GPT-Ada, dostupný v Codexu, přes API a přes partnerské platformy. OpenAI uvádí, že při maximálním úsilí 90 % návrhů 64bitového jádra RISC-V splnilo všechna kritéria a v průměru dosáhlo odhadem 5× vyšší propustnosti než referenční jádro. Model ukazuje výsledky i v optimalizaci kernelů, tvorbě her, robotice a softwarovém inženýrství. Podle OpenAI prošel bezpečnostním testováním a překračuje kritickou hranici pro kybernetickou bezpečnost; přístup partnerům se uděluje podle konkrétních případů použití.",
+      "url": "https://openai.com/index/voyager",
+      "published_at": "2026-12-21T14:00:00Z"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "GPT-Ada pomáhá fyzikům s dlouho otevřenými problémy",
+      "summary": "OpenAI popisuje dvě nové preprinty, ve kterých fyzici použili GPT-Ada. Tým De Luca, Silverstein a Torroba s ním vytvořil podle článku nejjednodušší dosavadní model stabilní zrychlující se expanze v M-teorii. Nathaniel Craig s modelem navrhl postup simulace celého Standardního modelu na prostorové mřížce se spojitým časem, který brání vzniku nežádoucích pravotočivých partnerů částic. Jde o důkaz principu, který by mohl pomoci studovat dynamiku Standardního modelu v reálném čase na klasických i kvantových počítačích.",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published_at": "2026-12-21T06:00:00Z"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "Nová generace vývoje her s GPT-Ada",
+      "summary": "OpenAI ukazuje, jak GPT-Ada pomáhá vývojářům her, a popisuje dvě hry vytvořené za dva týdny. První, podle připravovaného animovaného filmu CRITTERZ, vznikla s týmy Native Foreign a Amersia a model generoval postavy, textury, animace i krajinu. Druhou, Bite Size Town v Unreal Engine 5.9, postavil malý tým OpenAI s Epic Games; např. přilbu a dřevěnou kachnu model vytvořil a animoval za čtyři hodiny. Obě hry jsou research preview a studia se mohou přihlásit do programu Voyager.",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "published_at": "2026-12-21T05:44:00Z"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "GPT-6.2 Cyber a modely s menším počtem odmítnutí v programu Daybreak",
+      "summary": "OpenAI představilo GPT-6.2 Cyber, svůj dosud nejsilnější model pro hledání exploitů, opravu chyb a ověřování záplat, a rozšiřuje přístup ke třem univerzálním modelům s méně odmítnutími u kybernetických úloh. GPT-6.2 Cyber je dostupný vybraným zákazníkům Daybreak Red, i přes Amazon Bedrock; širší skupina Daybreak Blue testuje GPT-6 Astra a GPT-6.1 Sol. V benchmarku ExploitBench Plus dosáhl spuštění libovolného kódu v 82,7 % případů. Model umí analyzovat a opravovat binárky bez zdrojového kódu. OpenAI zmiňuje přísnější bezpečnostní opatření, pilotní program Daybreak for Cryptography a soukromé previews pro skenování binárek.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+      "publisher": "Google",
+      "title": "70 nejužitečnějších tipů a promptů pro AI od Googlu za rok 2026",
+      "summary": "Google zveřejnil přehled 70 tipů a promptů k nástrojům jako Gemini, AI Mode ve Vyhledávání, Fotky, Workspace, Chrome, Mapy či Pixel. Podle článku funguje simultánní překlad řeči v Google Meet mezi libovolnými kombinacemi 63 jazyků. Funkce Fill with Gemini a =AI v Tabulkách zpracuje až 3 000 buněk na dotaz s citacemi z webu. Ve Vids lze do 31. ledna 2027 vytvořit 25 AI videí měsíčně místo čtyř a Gemma 4 vychází pod licencí Apache 2.0.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "published_at": "2026-12-21T16:00:00Z"
+    }
+  ]
+}
