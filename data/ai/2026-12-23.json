@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:35:29+01:00",
+  "items": [
+    {
+      "publisher": "OpenAI",
+      "title": "ChatGPT pro finanční služby se zlepšuje díky GPT-6.3 Astra",
+      "summary": "OpenAI aktualizoval ChatGPT for Financial Services o model GPT-6.3 Astra, nový finanční vyhledávací index a datové sady LSEG I/B/E/S a Grata Intelligence. Na interním testu investičního bankovnictví (56 úloh) dosáhl GPT-6.3 Astra průměrně 50,9 % oproti 46,8 % u Claude Fable 5.2, a to při asi o 70 % nižší ceně za úlohu. Mezi novinkami jsou Company Screeners, Email with ChatGPT pro srovnání term sheetů, sdílená historie a doplňky pro Excel, Word a PowerPoint a funkce Earnings Calls & Live Events. Služba je dostupná bankám, správcům aktiv a investičním firmám; stávající zákazníci ChatGPT Enterprise žádají o přístup přes svého account managera.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "OpenAI aktualizuje přístup k bezpečnostním případům (safety cases)",
+      "summary": "OpenAI po incidentu s Hugging Face vyžaduje schválený safety case pro každou nově navrženou výzkumnou úlohu zahrnující inferenci a vynucuje ho systém Control Room. Případ řeší soulad checkpointů modelu, perimetr úlohy a únik výstupů a možnost sledovat nežádoucí chování. Komplexní revize mohou trvat týdny; výzkum s flotilou agentů byl po výsledku k Navierovým–Stokesovým rovnicím od 10. září do 20. října pozastaven a pak obnoven s limitem 64 agentů, od 28. října 2 048. Od září do listopadu bylo zdokumentováno nejméně 41 pozastavení běhů frontier RL a post-trainingu, 33 kvůli selhání monitoringu či kontrol. Red-teaming odhalil několik zranitelností umožňujících únik na internet, všechny kritické a vysoké byly opraveny před spuštěním úlohy.",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "OpenAI otevírá kancelář v kanadském Torontu",
+      "summary": "OpenAI oznámil otevření nové kanceláře v Torontu jako další investici do Kanady a její ekonomiky. Podle George Osborna, šéfa OpenAI for Countries, chce firma tamní tým výrazně rozšířit a vytvořit nová pracovní místa. Kanada patří mezi deset největších trhů OpenAI z hlediska vývojářů používajících API. Článek zmiňuje například nasazení u Loblaw a KPMG Canada, partnerství s Creative Destruction Lab a s Village Media na nástroji Open Door.",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    {
+      "publisher": "Google DeepMind",
+      "title": "Bezpečnostní dohled nad AI agenty v reálném čase",
+      "summary": "Google DeepMind představil agenta pro bezpečnostní dohled, který kontroluje akce autonomních agentů před jejich provedením, včetně vícekrokových workflow, a chrání proti prompt injection. Systém už hlídá desítky milionů interních vývojářských akcí Googlu a začíná se nasazovat v režimu Auto v Google Antigravity a při spouštění kódu v aplikaci Gemini. V testech snížil počet útoků čtyřnásobně oproti čistě AI monitoru a v hodnocení Gray Swan AI téměř třikrát snížil úspěšné prompt injection útoky. Většinu rozhodnutí dělá deterministický kód, AI se volá selektivně; akce jsou povoleny, pozastaveny ke schválení nebo zamítnuty a asi 99 % akcí projde bez přerušení.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "publisher": "Google",
+      "title": "Objevování témat v Google Shopping bez embeddingů a s diferenciálním soukromím",
+      "summary": "Google Research a Google Shopping popsaly metodu objevování témat, která používá LLM přímo nad textem místo vektorových embeddingů a shlukování a zároveň dodržuje formální diferenciální soukromí. Pohání funkci „AI insights“ v Google Merchant Center. Metoda staví hierarchii témat (L1–L3) třemi rekurzivními kroky: abstrakce, syntéza taxonomie a přiřazení. Soukromí zajišťuje šum přidaný k počtům klíčových slov a práh, a při přísnějším nastavení vznikne hrubší taxonomie místo kolapsu kvality. Automatický LLM auditor kontroluje uzly taxonomie proti pravidlům Merchant Center a nevyhovující odstraňuje.",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/"
+    },
+    {
+      "publisher": "Mistral AI",
+      "title": "Mistral Discovery: špičková AI pro vědce",
+      "summary": "Mistral založil výzkumný tým a partnerský program Mistral Discovery zaměřený na vědecké objevy; čítá zhruba tucet vědců a firma plánuje růst. Podle článku vedou modely Mistral 5 Flash a Nano mezi open-weight modely v testech CritPt a RiemannBench. Na IMO 2026 získal Flash 42/42 bodů za méně než 1 dolar, Nano překonal zlatou hranici za zhruba 2 dolary a na Putnamu oba vyřešily 11 z 12 úloh. Mistral podepsal záměr s CERN na fyzikální model a spolupracuje například s ASML, CNRS a INRIA; buduje také otevřený matematický dataset.",
+      "url": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+      "publisher": "Cohere",
+      "title": "Od AI agentů k lidské autonomii: čtyři trendy pro rok 2027",
+      "summary": "Výzkumníci Cohere se v textu ptají, co přinese rok 2027 pro lidskou autonomii (human agency) po roce 2026 ve znamení AI agentů. Rozebírají čtyři trendy: nové úkoly a nové práce, nové osoby na trhu práce, lidi ve smyčce a produktivitu. Uvádějí například, že zaměstnanost 22–25letých v nejvíce AI-exponovaných profesích klesla k polovině roku 2026 o zhruba 19 % vůči méně exponovaným a že 80 % britských finančních firem má agenty podporující rozhodování, ale jen 2 % je nechávají jednat s širokou autonomií. Závěrem autoři tvrdí, že výsledek závisí na rozhodnutích organizací a vlád, ne jen na schopnostech agentů.",
+      "url": "https://cohere.com/blog/from-ai-agents-to-human-agency"
+    }
+  ]
+}
