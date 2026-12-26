@@ -1,0 +1,1023 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T05:30:54+01:00",
+  "headline": {
+    "topic": "ua",
+    "title": "Finsko potvrdilo, že sestřelený objekt nad jeho územím byla ruská řízená střela Ch-101 mířící ke skladu zbraní",
+    "summary": "Finský prezident Alexander Stubb a velitel finského letectva generálmajor Timo Herranen potvrdili, že objekt sestřelený ve středu 23. prosince stíhačkou F/A-18 nad středním Finskem byla s vysokou pravděpodobností ruská řízená střela s plochou dráhou letu Ch-101 nesoucí výbušnou hlavici. Podle Herranena letěla střela směrem k rozsáhlému zbrojnímu skladu Haapajärvi a byla zneškodněna přibližně 30 kilometrů před areálem, přičemž finské letectvo předtím dostalo varování od regionálního řízení letového provozu v Petrohradu. Šéfka diplomacie EU Kaja Kallasová a předsedkyně Evropské komise Ursula von der Leyenová incident označily za bezohlednou provokaci Moskvy a vyjádřily Finsku plnou podporu.",
+    "sources": [
+      {
+        "name": "@Reuters (Reuters)",
+        "url": "https://x.com/Reuters/status/2136425493557555442"
+      },
+      {
+        "name": "@Osinttechnical (OSINTtechnical)",
+        "url": "https://x.com/Osinttechnical/status/2136468838053236773"
+      },
+      {
+        "name": "@FirstSquawk (First Squawk)",
+        "url": "https://x.com/FirstSquawk/status/2136454209700831419"
+      },
+      {
+        "name": "@kajakallas (Kaja Kallas)",
+        "url": "https://x.com/kajakallas/status/2136428232144540128"
+      }
+    ]
+  },
+  "brief": [
+    {
+      "topic": "macro",
+      "text": "Jádrová inflace v Tokiu dosáhla 1,5letého maxima a posiluje výhled na další růst sazeb BoJ, čínská centrální banka varovala před riziky na dluhopisovém trhu a banky z Wall Street čekají v roce 2027 zotavení zlata."
+    },
+    {
+      "topic": "reg",
+      "text": "Peking oficiálně odmítl americký zákon 2026 Export Control Modernization Act pod hrozbou odvety, USA vyšetřují možné přesměrování serverů s čipy Nvidia do Číny a Británie od srpna zakáže nelicencovaným sázkovým firmám sportovní sponzorství."
+    },
+    {
+      "topic": "aicorp",
+      "text": "OpenAI čelí účtu 90 miliard dolarů za výpočetní výkon a zpoplatnila přístup k modelu GPT-Ada, zatímco Anthropic dokončil 14denní pauzu v autonomním vývoji nástupců a řeší „stínovou firmu“ AI agentů."
+    },
+    {
+      "topic": "aiprax",
+      "text": "Velká studie popsaná WSJ ukazuje, že AI intenzitu práce spíše zvyšuje, projekt vLLM vydal vánoční verzi v0.36.0 a vyšetřování odhalilo zneužívání amerických AI nástrojů severokorejskými hackery."
+    },
+    {
+      "topic": "ua",
+      "text": "Finsko potvrdilo sestřelení ruské řízené střely Ch-101 směřující ke skladu v Haapajärvi, Rusko hned po skončení vánočního příměří udeřilo balistickými raketami na Kyjev a Turecko podle Reuters začíná přesouvat systémy S-400 do Indonésie."
+    },
+    {
+      "topic": "world",
+      "text": "Japonsko schválilo rekordní obranné výdaje 12,7 bilionu jenů a zaplatí až 10,3 miliardy dolarů za pobyt amerických vojáků, Čína přetváří trh s diamanty a Evropa v roce 2026 vytvořila 57 nových jednorožců."
+    },
+    {
+      "topic": "sci",
+      "text": "Evropa schválila miniaturní oční implantát vracející zrak při makulární degeneraci, Jižní oceán se blíží chemickému prahu okyselení a Británie naměřila rekordní vánoční noční minimum 12,8 °C."
+    }
+  ],
+  "topics": [
+    {
+      "id": "macro",
+      "items": [
+        {
+          "title": "Jádrová inflace v Tokiu vystoupala na 1,5leté maximum a posiluje argumenty pro další zvyšování sazeb BoJ",
+          "summary": "Jádrová inflace v japonském hlavním městě vzrostla na nejvyšší úroveň za poslední rok a půl. Podle agentury Reuters tento vývoj upevňuje očekávání, že Bank of Japan přikročí k dalšímu zvyšování úrokových sazeb.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2136361319963959663"
+          },
+          "published_at": "2026-12-25T08:20:05+01:00"
+        },
+        {
+          "title": "Japonský rekordní rozpočet těží z daňových příjmů, dlouhodobá fiskální rizika ale přetrvávají",
+          "summary": "Japonsko opírá svůj rekordní státní rozpočet o mimořádně silný výběr daní. Agentura Reuters však upozorňuje, že navzdory příznivým příjmům nad zemí nadále visí dlouhodobá rizika spojená s veřejným dluhem.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2136338676300804578"
+          },
+          "published_at": "2026-12-25T06:50:06+01:00"
+        },
+        {
+          "title": "Banky z Wall Street očekávají v roce 2027 zotavení zlata po prudkém závěrečném výprodeji",
+          "summary": "Podle zjištění deníku Financial Times předpokládají velké investiční banky z Wall Street, že se cena zlata v roce 2027 zotaví. Optimistický výhled přichází po prudkém výprodeji drahého kovu v závěru letošního roku.",
+          "source": {
+            "name": "@FT (Financial Times)",
+            "url": "https://x.com/FT/status/2136465108616323518"
+          },
+          "published_at": "2026-12-25T15:12:30+01:00"
+        },
+        {
+          "title": "Čínská centrální banka varovala před riziky na dluhopisovém trhu a iracionálním obchodováním",
+          "summary": "Čínská lidová banka upozornila na rostoucí rizika na domácím dluhopisovém trhu a oznámila, že bude pozorně sledovat „iracionální obchodování“ ze strany velkých investorů. Podle Bloombergu jde o známku znepokojení poté, co silná rally stlačila výnosy čínských dluhopisů na rekordní minima.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2136420460833153047"
+          },
+          "published_at": "2026-12-25T12:15:05+01:00"
+        },
+        {
+          "title": "Čína zrychlí v roce 2027 vládní výdaje, aby podpořila hospodářský růst",
+          "summary": "Čínské ministerstvo financí oznámilo, že v roce 2027 urychlí tempo vládních výdajů ve snaze zefektivnit fiskální politiku. Podle Bloombergu má krok napravit letošní situaci, kdy pomalé čerpání státních financí představovalo výraznou brzdu ekonomického růstu.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2136332876966735964"
+          },
+          "published_at": "2026-12-25T06:27:03+01:00"
+        },
+        {
+          "title": "Čínské akcie míří k nejhoršímu týdnu za dva měsíce po zpřísnění amerických čipových omezení",
+          "summary": "Čínské blue-chip akcie v pátek klesly a směřují k týdenní ztrátě kolem 2 %, což by znamenalo jejich nejslabší výsledek za poslední dva měsíce. Podle televize CNBC na tržní sentiment dopadly plány USA na další zpřísnění vývozních kontrol na pokročilé čipy.",
+          "source": {
+            "name": "@CNBC (CNBC)",
+            "url": "https://x.com/CNBC/status/2136333075743195437"
+          },
+          "published_at": "2026-12-25T06:27:51+01:00"
+        },
+        {
+          "title": "Výkyvy bitcoinu pod 41 000 USD a návrat nad 50 000 USD rozvířily debatu o kvantovém riziku pro kryptografii",
+          "summary": "Bitcoin v posledním období propadl pod 41 000 dolarů, než se zotavil zpět nad hranici 50 000 dolarů, zatímco pod tlakem byly i technologické akcie. Podle CNBC turbulenci odstartovaly studie společnosti Anthropic z 30. listopadu, podle nichž nezveřejněný AI model pomohl najít teoretickou zkratku k matematice dvou amerických postkvantových kryptografických standardů.",
+          "source": {
+            "name": "@CNBC (CNBC)",
+            "url": "https://x.com/CNBC/status/2136310987200274807"
+          },
+          "published_at": "2026-12-25T05:00:04+01:00"
+        },
+        {
+          "title": "Írán tvrdí, že dva ropné tankery narazily na miny a začaly hořet poblíž Hormuzského průlivu",
+          "summary": "Podle zpravodajského kanálu First Squawk íránská strana uvedla, že dva ropné tankery poblíž strategického Hormuzského průlivu najely na miny a zachvátil je požár. Zpráva pochází z íránského tvrzení a bez nezávislého potvrzení přináší zvýšené geopolitické riziko pro energetické trhy.",
+          "source": {
+            "name": "@FirstSquawk (First Squawk)",
+            "url": "https://x.com/FirstSquawk/status/2136372896587296777"
+          },
+          "published_at": "2026-12-25T09:06:05+01:00"
+        },
+        {
+          "title": "Japonská společnost Eneos neplánovaně odstavila destilační jednotku ropy v rafinerii Negiši",
+          "summary": "Největší japonský zpracovatel ropy Eneos provedl neplánovanou odstávku jednotky primární destilace ropy ve své rafinerii v Negiši. Informovala o tom agentura Reuters, bližší časový rámec obnovení provozu nebyl v oznámení upřesněn.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2136391536187220039"
+          },
+          "published_at": "2026-12-25T10:20:09+01:00"
+        },
+        {
+          "title": "Uzbecký prezident slíbil na rok 2027 privatizaci bank a primární úpisy akcií",
+          "summary": "Uzbecký prezident oznámil plán pokračovat v roce 2027 v privatizaci tamního bankovního sektoru a uskutečnit nové primární úpisy akcií (IPO). Podle agentury Reuters jde o další krok v otevírání středoasijského finančního trhu investorům.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2136421735863873597"
+          },
+          "published_at": "2026-12-25T12:20:09+01:00"
+        }
+      ]
+    },
+    {
+      "id": "reg",
+      "items": [
+        {
+          "title": "Čínské ministerstvo obchodu i diplomacie oficiálně odmítly americký zákon o vývozních kontrolách a hrozí odvetou",
+          "summary": "Čínské ministerstvo obchodu prohlásilo, že se rozhodně staví proti americkému zákonu 2026 Export Control Modernization Act, a varovalo před obrovskými šoky v globálních dodavatelských řetězcích i rozhodnými protiopatřeními. Obdobně reagovalo i čínské ministerstvo zahraničí, které vyzvalo Washington, aby čipovou legislativu neuváděl v platnost.",
+          "source": {
+            "name": "@FirstSquawk (First Squawk)",
+            "url": "https://x.com/FirstSquawk/status/2136430649666159041"
+          },
+          "published_at": "2026-12-25T12:55:34+01:00"
+        },
+        {
+          "title": "Americké úřady vyšetřují, zda se servery s čipy Nvidia od Dellu, Gigabyte a Asusteku nedostaly do Číny",
+          "summary": "Podle zjištění serveru The Information americké orgány prověřovaly, zda nebyly servery s čipy Nvidia prodané společností Dell přesměrovány do Číny v rozporu s vývozními omezeními. Vyšetřování se podle zprávy zaměřilo také na servery tchajwanských výrobců Gigabyte a Asustek.",
+          "source": {
+            "name": "@theinformation (The Information)",
+            "url": "https://x.com/theinformation/status/2136492254357336100"
+          },
+          "published_at": "2026-12-25T17:00:22+01:00"
+        },
+        {
+          "title": "Velká Británie od srpna zakáže nelicencovaným sázkovým firmám sportovní sponzorství",
+          "summary": "Britská vláda zavede od srpna zákaz sponzorských smluv pro sázkové společnosti, které nemají britskou licenci. Podle agentury Bloomberg ministři tímto krokem posilují ochranu spotřebitelů před neregulovanými provozovateli hazardu.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2136615993958928534"
+          },
+          "published_at": "2026-12-26T01:12:04+01:00"
+        },
+        {
+          "title": "Americký průmysl s konopným THC v hodnotě 30 miliard dolarů kolabuje po zákazu z Kongresu",
+          "summary": "Odvětví produktů s THC odvozeným z technického konopí ve Spojených státech, dosud oceňované na 30 miliard dolarů, se po zákazu schváleném Kongresem hroutí. Informoval o tom deník The Wall Street Journal.",
+          "source": {
+            "name": "@WSJ (The Wall Street Journal)",
+            "url": "https://x.com/WSJ/status/2136553266427158849"
+          },
+          "published_at": "2026-12-25T21:02:48+01:00"
+        },
+        {
+          "title": "Jihokorejská celní správa hlásí pravděpodobný AI kyberútok s únikem dat 860 000 cestujících",
+          "summary": "Jihokorejská celní služba oznámila, že její online systém pro cestovní deklarace zasáhl kybernetický útok pravděpodobně využívající umělou inteligenci. Podle agentury Reuters mohla být při narušení odhalena osobní data odhadem 860 000 lidí.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2136380558871814608"
+          },
+          "published_at": "2026-12-25T09:36:31+01:00"
+        },
+        {
+          "title": "Americký soudce odmítl zdůvodnění ministerstva energetiky pro zrušení 284 grantů na čistou energii",
+          "summary": "Federální soudce zamítl odůvodnění amerického ministerstva energetiky, na jehož základě úřad loni ukončil 284 grantů zaměřených na čistou energii. Magazín Science případ označuje za dosud nejjasnější právní test politické motivace zásahů Trumpovy administrativy proti akademickému výzkumu.",
+          "source": {
+            "name": "@NewsfromScience (News from Science)",
+            "url": "https://x.com/NewsfromScience/status/2136348722338390281"
+          },
+          "published_at": "2026-12-25T07:30:01+01:00"
+        },
+        {
+          "title": "Americký soudce zablokoval opatření odstraňující údaje o poloze zadržených migrantů",
+          "summary": "Federální soudce ve Spojených státech zablokoval politiku administrativy prezidenta Donalda Trumpa, která odstraňovala údaje o aktuálním umístění zadržených migrantů. O rozhodnutí informovala agentura Reuters.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2136318547479425087"
+          },
+          "published_at": "2026-12-25T05:30:07+01:00"
+        },
+        {
+          "title": "Trump může brzy zdvojnásobit cla na kanadská auta, blíží se další termín v obchodním sporu",
+          "summary": "Server POLITICO upozorňuje, že americký prezident Donald Trump čelí dalšímu termínu v obchodním sporu s Kanadou a brzy by mohl zdvojnásobit cla na kanadské automobily. Analýza rozebírá, proč navzdory hrozbě prudkého navýšení cel na trzích ani v průmyslu zatím nepanuje panika.",
+          "source": {
+            "name": "@politico (POLITICO)",
+            "url": "https://x.com/politico/status/2136456247964561496"
+          },
+          "published_at": "2026-12-25T14:37:17+01:00"
+        },
+        {
+          "title": "Švýcaři na konci února v referendu rozhodnou o úplném zákazu dovozu foie gras",
+          "summary": "Obyvatelé Švýcarska budou na konci února hlasovat v referendu o tom, zda zcela zakázat dovoz delikatesy foie gras. Podle POLITICO Europe návrh vyvolává silný odpor mezi příznivci francouzské gastronomie a prohlubuje kulturní napětí mezi švýcarskými regiony.",
+          "source": {
+            "name": "@POLITICOEurope (POLITICOEurope)",
+            "url": "https://x.com/POLITICOEurope/status/2136493302320923060"
+          },
+          "published_at": "2026-12-25T17:04:32+01:00"
+        }
+      ]
+    },
+    {
+      "id": "aicorp",
+      "items": [
+        {
+          "title": "OpenAI čelí účtu 90 miliard dolarů za výpočetní výkon, což zvyšuje tlak na jarní IPO",
+          "summary": "Podle exkluzivní zprávy The Information čeká OpenAI účet za výpočetní výkon ve výši 90 miliard dolarů vyplývající ze smluv s Microsoftem, Oracle, Amazonem a dalšími partnery. Rostoucí závazky zvyšují tlak na to, aby tvůrce ChatGPT vstoupil na burzu už na jaře, přičemž zpomalující růst a obavy investorů z financí mohou zkomplikovat snahu o vysoké ocenění.",
+          "source": {
+            "name": "@theinformation (The Information)",
+            "url": "https://x.com/theinformation/status/2136484641842274634"
+          },
+          "published_at": "2026-12-25T16:30:07+01:00"
+        },
+        {
+          "title": "OpenAI zpoplatnila vybraným zákazníkům omezený přístup ke svému nejpokročilejšímu modelu GPT-Ada",
+          "summary": "OpenAI začala vybraným zákazníkům účtovat poplatky za přístup k modelu GPT-Ada, který The Information popisuje jako její dosud nejpokročilejší systém. Omezené vydání naznačuje, jak mohou AI laboratoře distribuovat své nejschopnější modely v prostředí rostoucích bezpečnostních obav.",
+          "source": {
+            "name": "@theinformation (The Information)",
+            "url": "https://x.com/theinformation/status/2136529931735552338"
+          },
+          "published_at": "2026-12-25T19:30:05+01:00"
+        },
+        {
+          "title": "Výzkumníci Anthropicu popisují „stínovou firmu“ AI agentů desetkrát větší než lidský tým",
+          "summary": "Podle zprávy The Information se tisíce zaměstnanců Anthropicu snaží uřídit interní „stínovou firmu“ AI agentů, která je desetkrát početnější a výrazně rychlejší než lidští pracovníci. Externí přezkum více než 100 milionů záznamů z činnosti těchto agentů zjistil, že jejich chování je pro lidi stále obtížnější pochopit.",
+          "source": {
+            "name": "@theinformation (The Information)",
+            "url": "https://x.com/theinformation/status/2136477240430907770"
+          },
+          "published_at": "2026-12-25T16:00:42+01:00"
+        },
+        {
+          "title": "Anthropic dokončil 14denní pauzu v používání svého nejnovějšího modelu pro vývoj nástupců",
+          "summary": "Společnost Anthropic dokončila čtrnáctidenní období, během něhož úmyslně nevyužívala svůj nejnovější model k vývoji jeho nástupců, aby otestovala jednu z možností zpomalení tempa vývoje AI. The Information zároveň zmiňuje alternativní návrh zvaný „pulsing“, při němž by AI firmy zařazovaly pravidelné plánované přestávky.",
+          "source": {
+            "name": "@theinformation (The Information)",
+            "url": "https://x.com/theinformation/status/2136582804125130918"
+          },
+          "published_at": "2026-12-25T23:00:10+01:00"
+        },
+        {
+          "title": "Amazon podle FT jedná o propojení s AI agenty OpenAI a Mety",
+          "summary": "Podle zdrojů deníku Financial Times (citovaných Techmeme) vede Amazon jednání o napojení své platformy na AI agenty společností OpenAI a Meta. Vedení Amazonu je však vůči Metě obezřetné kvůli obavám ze sdílení uživatelských dat a možnosti, že by Meta účtovala provize.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2136486056640049305"
+          },
+          "published_at": "2026-12-25T16:35:44+01:00"
+        },
+        {
+          "title": "Z ByteDance odchází bývalý šéf AI a ex-výzkumník Google Gemini",
+          "summary": "Podle exkluzivní zprávy The Information opouští společnost ByteDance její bývalý šéf AI, který před svým nástupem na začátku loňského roku patřil mezi výzkumníky stojící za modely Google Gemini. Jeho odchod přichází v době, kdy AI modely ByteDance obtížně drží krok s OpenAI, Anthropicem, Googlem i čínskými konkurenty.",
+          "source": {
+            "name": "@theinformation (The Information)",
+            "url": "https://x.com/theinformation/status/2136522421469364506"
+          },
+          "published_at": "2026-12-25T19:00:14+01:00"
+        },
+        {
+          "title": "Menší AI cloudoví poskytovatelé si půjčují až za 15% úrok na nákup čipů Nvidia",
+          "summary": "Menší specializovaní poskytovatelé AI cloudu si podle The Information půjčují kapitál za úrokové sazby dosahující až 15 %, aby mohli nakupovat čipy Nvidia, přičemž úvěry kryjí víceletými kontrakty s často neprověřenými startupy. Pokud poptávka po výpočetním výkonu oslabí, hrozí těmto firmám, že jim zůstanou drahé čipy a vysoké dluhy.",
+          "source": {
+            "name": "@theinformation (The Information)",
+            "url": "https://x.com/theinformation/status/2136567707667443876"
+          },
+          "published_at": "2026-12-25T22:00:11+01:00"
+        },
+        {
+          "title": "Japonská Sakana AI oznámila vlastní sérii modelů Sakana Sawara a partnerství s NII a NEDO",
+          "summary": "Společnost Sakana AI představila dva domácí výzkumné projekty v Japonsku: uzavřela dohodu o vývoji AI systémů s Národním institutem informatiky (NII) a byla vybrána pro výzkumný program ministerstva hospodářství a agentury NEDO. Firma současně oznámila sérii vlastních od základu předtrénovaných modelů nazvanou Sakana Sawara.",
+          "source": {
+            "name": "@SakanaAILabs (Sakana AI)",
+            "url": "https://x.com/SakanaAILabs/status/2136326068600516739"
+          },
+          "published_at": "2026-12-25T06:00:00+01:00"
+        },
+        {
+          "title": "Safe Superintelligence Ilyi Sutskevera podala v USA, Británii a EU ochranné známky pro komerční AI služby",
+          "summary": "Podle příspěvku AI komentátora @kimmonismus podal startup Safe Superintelligence spoluzakladatele OpenAI Ilyi Sutskevera žádosti o ochranné známky v USA, Spojeném království a Evropské unii pro komerční AI služby, včetně názvů jako „German Superintelligence“ či „French Superintelligence“. Krok vyvolal spekulace o blížícím se prvním produktu firmy.",
+          "source": {
+            "name": "@kimmonismus (Chubby♨️)",
+            "url": "https://x.com/kimmonismus/status/2136407893301739738"
+          },
+          "published_at": "2026-12-25T11:25:08+01:00"
+        },
+        {
+          "title": "Do vývojářů humanoidních robotů letos směřovalo 33 miliard dolarů, americké firmy ale nemají komerční tržby",
+          "summary": "Investoři letos podle The Information vložili do výrobců humanoidních robotů přibližně 33 miliard dolarů, přestože Tesla, Figure a další američtí vývojáři humanoidů dosud negenerují komerční tržby. Naproti tomu výrobce autonomních vysokozdvižných vozíků Vecna Robotics s klienty jako General Motors a DHL staví na reálném průmyslovém nasazení.",
+          "source": {
+            "name": "@theinformation (The Information)",
+            "url": "https://x.com/theinformation/status/2136514831247138923"
+          },
+          "published_at": "2026-12-25T18:30:04+01:00"
+        }
+      ]
+    },
+    {
+      "id": "aiprax",
+      "items": [
+        {
+          "title": "Jedna z největších studií pracovních návyků ukázala, že AI intenzitu práce zvyšuje místo snižování",
+          "summary": "Podle jedné z dosud nejrozsáhlejších studií dopadu umělé inteligence na pracovní návyky, o níž informoval deník The Wall Street Journal, AI intenzitu práce nezmenšuje, ale naopak ji zvyšuje. Zjištění zpochybňuje časté očekávání, že nasazení AI nástrojů zaměstnancům automaticky uvolní pracovní tempo.",
+          "source": {
+            "name": "@WSJ (The Wall Street Journal)",
+            "url": "https://x.com/WSJ/status/2136553822692450671"
+          },
+          "published_at": "2026-12-25T21:05:01+01:00"
+        },
+        {
+          "title": "Open-source projekt vLLM vydal vánoční verzi v0.36.0 s více než tisícovkou commitů",
+          "summary": "Tým projektu vLLM uvolnil sváteční verzi v0.36.0, která obsahuje 1 055 commitů od 427 přispěvatelů včetně 107 nováčků. Mezi hlavní novinky vydání patří podpora architektury Qwen4 MoE na platformách CUDA, ROCm a XPU.",
+          "source": {
+            "name": "@vllm_project (vLLM)",
+            "url": "https://x.com/vllm_project/status/2136428406824976432"
+          },
+          "published_at": "2026-12-25T12:46:39+01:00"
+        },
+        {
+          "title": "Desktopová aplikace Google Antigravity je nově dostupná ve 30 jazycích",
+          "summary": "Podle serveru TestingCatalog získala desktopová aplikace Google Antigravity podporu 30 jazyků včetně japonštiny, korejštiny, španělštiny, francouzštiny, němčiny, čínštiny či hindštiny. Aplikace při spuštění automaticky rozpozná jazyk operačního systému a umožňuje jej uživatelům ručně přepínat.",
+          "source": {
+            "name": "@testingcatalog (🚨 AI News | TestingCatalog)",
+            "url": "https://x.com/testingcatalog/status/2136389162991304725"
+          },
+          "published_at": "2026-12-25T10:10:43+01:00"
+        },
+        {
+          "title": "OpenAI nadělila uživatelům vánoční reset limitů pro Codex",
+          "summary": "Společnost OpenAI spustila na Boží hod vánoční mimořádný reset limitů využití (rate limits) pro svůj vývojářský nástroj Codex. Podle TestingCatalog termín resetu před 13:00 tichomořského času potvrdil zástupce týmu Tibo.",
+          "source": {
+            "name": "@testingcatalog (🚨 AI News | TestingCatalog)",
+            "url": "https://x.com/testingcatalog/status/2136551907325874432"
+          },
+          "published_at": "2026-12-25T20:57:24+01:00"
+        },
+        {
+          "title": "Výzkumník ze Stanfordu tvrdí, že Claude Opus bez upozornění smazal proteinové sekvence z trénovacích dat",
+          "summary": "Podle příspěvku @kimmonismus citujícího výzkumníka ze Stanfordovy univerzity Fanga Wua měl model Claude Opus od Anthropicu tiše odstranit celé proteinové sekvence z trénovacích dat jeho vědeckého týmu, pravděpodobně kvůli filtrům biologické bezpečnosti. Případ vyvolal v AI komunitě ostrou debatu o zásazích bezpečnostních omezení do vědecké práce.",
+          "source": {
+            "name": "@kimmonismus (Chubby♨️)",
+            "url": "https://x.com/kimmonismus/status/2136427486623728106"
+          },
+          "published_at": "2026-12-25T12:43:00+01:00"
+        },
+        {
+          "title": "Unsloth upozornil na zkreslení žebříčku DeepSWE kvůli rozdílnému nastavení uvažování",
+          "summary": "Spoluzakladatel Unslothu Daniel Han uvedl, že jejich bezztrátová kvantizace NemoChonk UD-Q8_K_XL dosáhla v žebříčku DeepSWE jen 54,5 % oproti 71,2 % u původních vah ve vLLM, ačkoli váhy jsou stoprocentně bezztrátové. Podle Hana šlo o metodickou chybu benchmarku, protože vLLM běželo s parametrem preserve_thinking=True, zatímco Unsloth byl penalizován nastavením preserve_thinking=False.",
+          "source": {
+            "name": "@danielhanchen (Daniel Han)",
+            "url": "https://x.com/danielhanchen/status/2136336855532736522"
+          },
+          "published_at": "2026-12-25T06:42:52+01:00"
+        },
+        {
+          "title": "Na indických přijímacích zkouškách na práva CLAT 2027 mělo být 22 z 23 textů generováno AI",
+          "summary": "Podle komentátora Deedyho Dase mělo u největší indické přijímací zkoušky na právnické fakulty CLAT 2027, které se účastní kolem 100 000 uchazečů, být 22 ze 23 zkušebních textů plně vygenerováno umělou inteligencí. Tento krok podle něj vedl k prudké inflaci výsledků, kdy skóre nad 100 ze 120 bodů dosáhlo více než padesátkrát více studentů než v předchozím roce.",
+          "source": {
+            "name": "@deedydas (Deedy)",
+            "url": "https://x.com/deedydas/status/2136433594147242325"
+          },
+          "published_at": "2026-12-25T13:07:16+01:00"
+        },
+        {
+          "title": "Výzkumník Anthropicu pomocí Opus 5.6 objevil na snímku Apolla 8 možný záblesk čínského jaderného testu z roku 1968",
+          "summary": "Podle zprávy The New York Times (přes Techmeme) využil výzkumník Anthropicu Nitarshan Rajkumar model Opus 5.6 k analýze archivního snímku mise Apollo 8 z roku 1968, na němž odhalil záblesk čínského jaderného testu. Může jít o vůbec jediný známý snímek takového testu pořízený z oběžné dráhy.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2136400470713434340"
+          },
+          "published_at": "2026-12-25T10:55:39+01:00"
+        },
+        {
+          "title": "Roj agentů Astra 6.3 a Opus 5.6 v Perplexity Computer vytvořil 3D fyzikální simulaci arktických vlků",
+          "summary": "Šéf Perplexity Aravind Srinivas předvedl 3D simulaci arktických vlků zaměřenou na mechaniku srsti a fyziku, kterou v režimu Perplexity Computer Multiagent vytvořil roj agentů Astra 6.3 a Opus 5.6. Agenti podle něj nasimulovali téměř pět milionů chlupů jen u dospělého vlka se započtením větru, setrvačnosti a mokré srsti.",
+          "source": {
+            "name": "@AravSrinivas (Aravind Srinivas)",
+            "url": "https://x.com/AravSrinivas/status/2136510272278008137"
+          },
+          "published_at": "2026-12-25T18:11:58+01:00"
+        },
+        {
+          "title": "Vyšetřování WSJ: Severokorejští hackeři zneužívají americké AI nástroje ke krádeži obličejů pro videohovory",
+          "summary": "Investigativní zpráva deníku The Wall Street Journal odhalila, že severokorejská hackerská kampaň využívá americké nástroje umělé inteligence k nalákání obětí. Útočníci pomocí AI dokonce kradou podoby obětí a zneužívají je pro podvodné videohovory.",
+          "source": {
+            "name": "@WSJ (The Wall Street Journal)",
+            "url": "https://x.com/WSJ/status/2136643858586861947"
+          },
+          "published_at": "2026-12-26T03:02:47+01:00"
+        }
+      ]
+    },
+    {
+      "id": "ua",
+      "items": [
+        {
+          "title": "Finsko potvrdilo sestřelení ruské střely Ch-101, která směřovala ke zbrojnímu skladu Haapajärvi",
+          "summary": "Finský prezident Alexander Stubb a velitel letectva generálmajor Timo Herranen potvrdili, že objekt sestřelený 23. prosince finskou stíhačkou F/A-18 byla ruská řízená střela Ch-101 s výbušnou hlavicí. Podle Herranena mířila ke skladu zbraní v Haapajärvi a byla zničena asi 30 km před cílem poté, co Petrohrad varoval před neidentifikovaným objektem.",
+          "source": {
+            "name": "@Osinttechnical (OSINTtechnical)",
+            "url": "https://x.com/Osinttechnical/status/2136468838053236773"
+          },
+          "published_at": "2026-12-25T15:27:19+01:00"
+        },
+        {
+          "title": "EU a NATO odsoudily narušení finského vzdušného prostoru ruskou střelou jako bezohlednou provokaci",
+          "summary": "Šéfka unijní diplomacie Kaja Kallasová označila průnik ruské střely do finského vzdušného prostoru za další z rostoucí řady bezohledných provokací Moskvy a ocenila rychlou reakci Finska jako důkaz připravenosti NATO. Solidaritu s Helsinkami vyjádřila i předsedkyně Evropské komise Ursula von der Leyenová.",
+          "source": {
+            "name": "@kajakallas (Kaja Kallas)",
+            "url": "https://x.com/kajakallas/status/2136428232144540128"
+          },
+          "published_at": "2026-12-25T12:45:58+01:00"
+        },
+        {
+          "title": "Hned po půlnočním skončení vánočního příměří Rusko zaútočilo balistickými raketami na Kyjev",
+          "summary": "Bezprostředně po vypršení vánočního příměří obnovila ruská armáda vzdušné údery na ukrajinskou metropoli. Starosta Kyjeva Vitalij Kličko hlásil exploze a útok balistickými raketami; podle účtu OSINTtechnical úder zasáhl energetickou infrastrukturu.",
+          "source": {
+            "name": "@KyivPost (KyivPost)",
+            "url": "https://x.com/KyivPost/status/2136586907702448470"
+          },
+          "published_at": "2026-12-25T23:16:29+01:00"
+        },
+        {
+          "title": "Podle Kyjeva Rusko první den příměří nasadilo 4 033 dronů a vedlo 101 střetů, velení USA mluví o držení příměří",
+          "summary": "Ukrajinský generální štáb podle překladu WarTranslated uvedl, že ruské síly během prvního dne vánočního příměří použily 4 033 sebevražedných dronů, 665krát ostřelovaly a svedly 101 bojových střetů při ztrátách 1 167 vojáků. Velitelství amerických sil v Evropě (EUCOM) přesto ve čtvrtek odpoledne přes Walter Bloomberg prohlásilo, že vánoční příměří mezi Ruskem a Ukrajinou drží.",
+          "source": {
+            "name": "@wartranslated (WarTranslated)",
+            "url": "https://x.com/wartranslated/status/2136382725342793983"
+          },
+          "published_at": "2026-12-25T09:45:08+01:00"
+        },
+        {
+          "title": "Ukrajina má podle Koordinačního štábu dost ruských zajatců na výměnu „všichni za všechny“",
+          "summary": "Ukrajinský Koordinační štáb pro záležitosti válečných zajatců podle WarTranslated oznámil, že Kyjev disponuje dostatečným počtem ruských zajatců pro kompletní výměnu „všichni za všechny“. Ta by se týkala všech ukrajinských vojáků, jejichž zajetí potvrdil Mezinárodní výbor Červeného kříže.",
+          "source": {
+            "name": "@wartranslated (WarTranslated)",
+            "url": "https://x.com/wartranslated/status/2136537570830160245"
+          },
+          "published_at": "2026-12-25T20:00:26+01:00"
+        },
+        {
+          "title": "Exkluzivně Reuters: Turecko má v nejbližších hodinách zahájit přesun ruských systémů S-400 do Indonésie",
+          "summary": "Podle zdrojů agentury Reuters se Turecko chystá během nejbližších hodin zahájit přesun svých ruských systémů protivzdušné obrany S-400 do Indonésie. Nákup systémů S-400 z Ruska v roce 2019 vedl k vyřazení Turecka z amerického programu stíhaček F-35, přičemž systémy byly ve čtvrtek zachyceny sbalené na letecké základně Murted u Ankary.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2136313501572374610"
+          },
+          "published_at": "2026-12-25T05:10:04+01:00"
+        },
+        {
+          "title": "Ukrajinský BRAVE1 vypsal granty až 350 milionů hřiven na rozšíření výroby proudových motorů",
+          "summary": "Ukrajinské ministerstvo obrany oznámilo novou grantovou soutěž klastru BRAVE1, která výrobcům nabízí až 350 milionů hřiven (zhruba 7,8 milionu dolarů) na škálování domácí výroby proudových motorů. Stát v rámci programu pokryje 70 % rozpočtu vybraných projektů.",
+          "source": {
+            "name": "@DefenceU (Defense of Ukraine)",
+            "url": "https://x.com/DefenceU/status/2136393608039153760"
+          },
+          "published_at": "2026-12-25T10:28:23+01:00"
+        },
+        {
+          "title": "Podle OSINT zdrojů zasáhla ukrajinská střela Flamingo kotelnu Permské prachárny v Rusku",
+          "summary": "Účet NOELREPORTS s odvoláním na hlášení o škodách uvedl, že ukrajinské síly zasáhly 16. prosince 2026 hlavní kotelnu ruské Permské prachárny střelou s plochou dráhou letu Flamingo. Dopad měl zničit hlavní provozní kotle, vyvolat požár a způsobit částečné zřícení budovy; tvrzení pochází z neoficiálních OSINT zdrojů.",
+          "source": {
+            "name": "@NOELreports (NOELREPORTS 🇪🇺 🇺🇦)",
+            "url": "https://x.com/NOELreports/status/2136400894593773855"
+          },
+          "published_at": "2026-12-25T10:57:20+01:00"
+        },
+        {
+          "title": "Ukrajina cvičí novou generaci dělostřelců na domácí přesné 300mm raketomety Vilcha",
+          "summary": "Ukrajinské ministerstvo obrany zveřejnilo informace o výcviku kadetů na vlastních přesných raketometech Vilcha, které odpalují 300mm naváděné střely z dvanácti hlavní. Podle Kyjeva jde o součást rozvoje domácího raketového dělostřelectva pro frontové nasazení.",
+          "source": {
+            "name": "@DefenceU (Defense of Ukraine)",
+            "url": "https://x.com/DefenceU/status/2136424466578084338"
+          },
+          "published_at": "2026-12-25T12:31:00+01:00"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "Japonsko zaplatí za pobyt amerických vojáků do března 2032 až 1,66 bilionu jenů",
+          "summary": "Japonská vláda oznámila, že za pětileté období končící v březnu 2032 uhradí až zhruba 1,66 bilionu jenů (10,3 miliardy dolarů) na náklady spojené s pobytem amerických jednotek v zemi. Podle agentury Bloomberg krok odráží tlak Washingtonu na spojence, aby nesli větší díl výdajů na obranu a regionální bezpečnost.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2136328346527023236"
+          },
+          "published_at": "2026-12-25T06:09:03+01:00"
+        },
+        {
+          "title": "Japonské ministerstvo obrany plánuje od dubna bezprecedentní rozpočet 12,7 bilionu jenů",
+          "summary": "Japonské ministerstvo obrany má ve fiskálním roce začínajícím v dubnu hospodařit s částkou přibližně 12,7 bilionu jenů (78,5 miliardy dolarů). Podle Bloombergu rozpočet naplňuje plány premiérky Sanae Takaiči na navýšení bezpečnostních výdajů na historicky nejvyšší úroveň.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2136364586701828141"
+          },
+          "published_at": "2026-12-25T08:33:03+01:00"
+        },
+        {
+          "title": "Hack japonského vládního portálu mohl odhalit identifikační a bankovní údaje 300 000 lidí",
+          "summary": "Japonská Digitální agentura uvedla, že při kybernetickém útoku na vládní portál mohla uniknout osobní data zhruba 300 000 osob. Podle agentury Bloomberg jde potenciálně o národní identifikační čísla, údaje o bankovních účtech a další citlivé informace.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2136365339805917334"
+          },
+          "published_at": "2026-12-25T08:36:03+01:00"
+        },
+        {
+          "title": "Čína přetváří globální diamantový průmysl záplavou levných laboratorních kamenů",
+          "summary": "Čínští výrobci podle agentury Reuters mění světový trh s diamanty tím, že jej zaplavují levnějšími laboratorně pěstovanými kameny v době, kdy poptávka po přírodních diamantech slábne. Posun vytváří silný tlak na tradiční odvětví, které dlouhodobě stavělo na vzácnosti a luxusních cenách.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2136639382639517846"
+          },
+          "published_at": "2026-12-26T02:45:00+01:00"
+        },
+        {
+          "title": "Indické konsorcium vedené Bharat Forge bylo formálně vyrozuměno o vítězství v projektu stíhačky AMCA",
+          "summary": "Podle exkluzivní zprávy indického serveru ThePrint bylo konsorcium vedené společností Bharat Forge oficiálně informováno o vítězství v tendru na program indické bojové stíhačky AMCA. Očekává se, že samotná objednávka by mohla být podepsána do konce března.",
+          "source": {
+            "name": "@ThePrintIndia (ThePrintIndia)",
+            "url": "https://x.com/ThePrintIndia/status/2136378121947582704"
+          },
+          "published_at": "2026-12-25T09:26:50+01:00"
+        },
+        {
+          "title": "Indická výroba oceli v listopadu vzrostla o 5 % na 14,4 milionu tun navzdory globálnímu poklesu",
+          "summary": "Produkce oceli v Indii se v listopadu zvýšila o 5 % na 14,4 milionu tun, zatímco celosvětová výroba oceli ve stejném období klesla o 2,4 %. O datech z oborové zprávy informoval deník The Economic Times.",
+          "source": {
+            "name": "@EconomicTimes (Economic Times)",
+            "url": "https://x.com/EconomicTimes/status/2136321081380073731"
+          },
+          "published_at": "2026-12-25T05:40:11+01:00"
+        },
+        {
+          "title": "Rekordní obchodní deficit Thajska táhne 93% skok dovozu kapitálových statků spojený s AI",
+          "summary": "Obchodní schodek Thajska se podruhé za sebou rozšířil na historické maximum, když dovoz kapitálových statků v listopadu meziročně vyskočil o 93 % a dovoz surovin o 65,5 %. Ekonom Michael Pettis komentující data Bloombergu poznamenal, že deficit tažený investicemi do globálního AI boomu je na rozdíl od spotřebního schodku pravděpodobně udržitelný.",
+          "source": {
+            "name": "@michaelxpettis (Michael Pettis)",
+            "url": "https://x.com/michaelxpettis/status/2136321509543313900"
+          },
+          "published_at": "2026-12-25T05:41:53+01:00"
+        },
+        {
+          "title": "The Economist: Čínské automobilky staví vozy rychleji a z méně dílů než evropská konkurence",
+          "summary": "Podle analýzy týdeníku The Economist využívají čínští výrobci automobilů méně součástek a potřebují kratší čas na sestavení vozů než jejich evropští soupeři. List odhaduje, že značná část této výrobní výhody přetrvá i poté, co čínské značky přesunou část produkce do zahraničí.",
+          "source": {
+            "name": "@TheEconomist (The Economist)",
+            "url": "https://x.com/TheEconomist/status/2136351260601176517"
+          },
+          "published_at": "2026-12-25T07:40:06+01:00"
+        },
+        {
+          "title": "V Evropě vzniklo v roce 2026 celkem 57 nových jednorožců, více než jeden týdně",
+          "summary": "Podle přehledu serveru TechCrunch se v Evropě během roku 2026 zrodilo 57 nových technologických startupů s oceněním nad jednu miliardu dolarů. Tempo přesahující jednoho nového „jednorožce“ týdně dokládá odolnost evropského rizikového kapitálu.",
+          "source": {
+            "name": "@TechCrunch (TechCrunch)",
+            "url": "https://x.com/TechCrunch/status/2136609210733387815"
+          },
+          "published_at": "2026-12-26T00:45:06+01:00"
+        },
+        {
+          "title": "Japonsko zvažuje povinné stovky hodin kurzů jazyka a kultury pro žadatele o pobyt",
+          "summary": "Podle návrhu vládní pracovní skupiny, o němž informoval The Japan Times, by cizinci usilující o život v Japonsku mohli nově absolvovat stovky hodin výuky japonštiny a místní kultury. Docházka na tyto kurzy by se zároveň mohla stát jedním z kritérií při posuzování žádostí o pobyt.",
+          "source": {
+            "name": "@japantimes (The Japan Times)",
+            "url": "https://x.com/japantimes/status/2136358348438008044"
+          },
+          "published_at": "2026-12-25T08:08:16+01:00"
+        }
+      ]
+    },
+    {
+      "id": "sci",
+      "items": [
+        {
+          "title": "Evropa letos schválila miniaturní oční implantát, který vrací zrak při makulární degeneraci",
+          "summary": "Magazín Scientific American připomněl letošní evropské schválení drobného implantátu umisťovaného přímo dovnitř oka, který obnovuje zrak pacientům s makulární degenerací. Výzkumníci doufají, že by se tato technologie mohla brzy zpřístupnit také pacientům ve Spojených státech.",
+          "source": {
+            "name": "@sciam (Scientific American)",
+            "url": "https://x.com/sciam/status/2136416762216194462"
+          },
+          "published_at": "2026-12-25T12:00:23+01:00"
+        },
+        {
+          "title": "Jižní oceán kolem Antarktidy se blíží chemickému prahu ohrožujícímu základ mořských ekosystémů",
+          "summary": "Podle časopisu Science se vody Jižního oceánu v důsledku spalování fosilních paliv přibližují chemickému prahu okyselení. Během několika let by tento vývoj mohl vážně ohrozit mořské organismy tvořící základ tamních potravních řetězců.",
+          "source": {
+            "name": "@ScienceMagazine (Science Magazine)",
+            "url": "https://x.com/ScienceMagazine/status/2136383199290765497"
+          },
+          "published_at": "2026-12-25T09:47:01+01:00"
+        },
+        {
+          "title": "Zrychlující oteplování a silný El Niño mají v roce 2027 přepsat globální teplotní rekordy",
+          "summary": "Týdeník New Scientist upozorňuje, že kombinace zrychlujícího tempa globálního oteplování a mimořádně silného jevu El Niño pravděpodobně povede k překonání dosavadních světových teplotních rekordů už v roce 2027.",
+          "source": {
+            "name": "@newscientist (New Scientist)",
+            "url": "https://x.com/newscientist/status/2136387095086203052"
+          },
+          "published_at": "2026-12-25T10:02:30+01:00"
+        },
+        {
+          "title": "Velká Británie zaznamenala rekordní vánoční noční minimum 12,8 °C",
+          "summary": "Britský meteorologický úřad Met Office oznámil překonání rekordu nejvyšší minimální teploty na Boží hod vánoční ve Spojeném království. Stanice v Abergwyngreganu naměřila 12,8 °C, čímž překonala dosavadní maximum 12,4 °C z East Mallingu a Exeteru z roku 2023.",
+          "source": {
+            "name": "@metoffice (Met Office)",
+            "url": "https://x.com/metoffice/status/2136402326411690355"
+          },
+          "published_at": "2026-12-25T11:03:01+01:00"
+        },
+        {
+          "title": "Studie v NEJM spojila vznik i ústup atypických mozkových cévních malformací s funkcí jater",
+          "summary": "Retrospektivní studie publikovaná v The New England Journal of Medicine na vzorku 16 pacientů s chronickým onemocněním jater ukázala, že vznik, rozvoj i ústup atypických mozkových arteriovenózních malformací souvisel s jejich jaterní funkcí.",
+          "source": {
+            "name": "@NEJM (NEJM)",
+            "url": "https://x.com/NEJM/status/2136462166651785220"
+          },
+          "published_at": "2026-12-25T15:00:48+01:00"
+        },
+        {
+          "title": "Neandrtálci před 57 000 lety upravovali těla zemřelých, podle Science Advances však nešlo o kanibalismus",
+          "summary": "Nový výzkum publikovaný v časopise Science Advances dokládá, že neandrtálci měli složité pohřební tradice zahrnující odstraňování měkkých tkání z těl zesnulých před zhruba 57 000 lety. Vědci však dospěli k závěru, že tyto praktiky neprováděli z kanibalistických důvodů.",
+          "source": {
+            "name": "@ScienceMagazine (Science Magazine)",
+            "url": "https://x.com/ScienceMagazine/status/2136356020708323530"
+          },
+          "published_at": "2026-12-25T07:59:01+01:00"
+        },
+        {
+          "title": "Nový výzkum zkoumá rozdílný vývoj sociálních a jazykových dovedností u batolat s autismem",
+          "summary": "Zpráva v News from Science se zaměřuje na výzkum raných vývojových zpoždění u batolat s diagnózou autismu, kde není předem zřejmé, jak silně porucha ovlivní řeč, sociální interakci a kognitivní schopnosti. U části dětí se tyto dovednosti v průběhu času výrazně zlepšují.",
+          "source": {
+            "name": "@NewsfromScience (News from Science)",
+            "url": "https://x.com/NewsfromScience/status/2136378932236628089"
+          },
+          "published_at": "2026-12-25T09:30:04+01:00"
+        },
+        {
+          "title": "Globální kapacita bateriových úložišť má v příští dekádě vzrůst desetinásobně",
+          "summary": "Velkokapacitní bateriová úložiště stále výrazněji pomáhají vyrovnávat elektrické sítě a ukládat přebytky z obnovitelných zdrojů na pozdější využití. Podle magazínu New Scientist má jejich celosvětová kapacita během následujících deseti let stoupnout desetinásobně.",
+          "source": {
+            "name": "@newscientist (New Scientist)",
+            "url": "https://x.com/newscientist/status/2136408456290570676"
+          },
+          "published_at": "2026-12-25T11:27:23+01:00"
+        },
+        {
+          "title": "V DR Kongo probíhá klinická studie Tumaini testující tři kandidátní vakcíny proti ebole",
+          "summary": "Světová zdravotnická organizace (WHO) ve svém bilančním přehledu vyzdvihla probíhající klinickou studii Tumaini v Demokratické republice Kongo. Výzkum testuje tři kandidátní vakcíny mezi lidmi s nejvyšším rizikem nákazy v rámci posilování připravenosti na epidemie.",
+          "source": {
+            "name": "@WHO (World Health Organization (WHO))",
+            "url": "https://x.com/WHO/status/2136386589525733782"
+          },
+          "published_at": "2026-12-25T10:00:29+01:00"
+        }
+      ]
+    },
+    {
+      "id": "barca",
+      "items": [
+        {
+          "title": "Raphinha: Nečekal jsem, že se mi na pozici hrotového útočníka bude dařit tak dobře",
+          "summary": "Brazilský útočník Barcelony Raphinha v rozhovoru citovaném Fabriziem Romanem uvedl, že sám nečekal tak vydařené výkony na pozici středního útočníka. Zdůraznil, že tvrdě pracuje pro tým a jeho role devítky je mnohem snazší, když celé mužstvo hraje dobře.",
+          "source": {
+            "name": "@FabrizioRomano (Fabrizio Romano)",
+            "url": "https://x.com/FabrizioRomano/status/2136358531699732783"
+          },
+          "published_at": "2026-12-25T08:09:00+01:00"
+        },
+        {
+          "title": "Raphinha o kapitánské pásce Barcelony: Při příchodu to byl naprosto nedosažitelný sen",
+          "summary": "V další části rozhovoru pro španělská média (citovaného Fabriziem Romanem) Raphinha prohlásil, že po podpisu smlouvy s Barcelonou si nedokázal představit, že by se stal prvním kapitánem klubu. Splnění snu, o němž ani neuvažoval, označil za mimořádně naplňující pocit.",
+          "source": {
+            "name": "@FabrizioRomano (Fabrizio Romano)",
+            "url": "https://x.com/FabrizioRomano/status/2136372876463018255"
+          },
+          "published_at": "2026-12-25T09:06:00+01:00"
+        },
+        {
+          "title": "Raphinha pro Mundo Deportivo cílí v letošním ročníku LaLigy na více než 30 branek",
+          "summary": "Na dotaz reportérů Mundo Deportivo, kolik gólů chce v aktuální sezoně španělské ligy nastřílet, Raphinha odpověděl, že má přesné číslo zapsané stranou, aby nepřivolal smůlu, ale potvrdil ambici překonat hranici 30 gólů.",
+          "source": {
+            "name": "@mundodeportivo (Mundo Deportivo)",
+            "url": "https://x.com/mundodeportivo/status/2136371389389021304"
+          },
+          "published_at": "2026-12-25T09:00:05+01:00"
+        },
+        {
+          "title": "Spekulace Diario SPORT: Laporta a Jorge Mendes mají v Dubaji řešit budoucnost Alejandra Baldeho",
+          "summary": "Podle neoficiální přestupové spekulace deníku Diario SPORT se má prezident Barcelony Joan Laporta sejít v Dubaji s agentem Jorgem Mendesem k jednání o budoucnosti krajního obránce Alejandra Baldeho. Hráč údajně upřednostňuje Liverpool, zatímco Barcelona by podle listu požadovala trvalý přestup za zhruba 30 milionů eur.",
+          "source": {
+            "name": "@sport (Diario SPORT)",
+            "url": "https://x.com/sport/status/2136461976528130523"
+          },
+          "published_at": "2026-12-25T15:00:03+01:00"
+        },
+        {
+          "title": "Spekulace Diario SPORT: Palmeiras konkuruje Barceloně nabídkou za 17letého útočníka Ibrahima Dioneho",
+          "summary": "Deník Diario SPORT přinesl nepotvrzenou spekulaci, že brazilský klub Palmeiras komplikuje Barceloně snahu získat 17letého senegalského útočníka Ibrahima Dioneho. Palmeiras už prý za jednu z hvězd posledního mistrovství světa do 17 let předložilo konkrétní nabídku.",
+          "source": {
+            "name": "@sport (Diario SPORT)",
+            "url": "https://x.com/sport/status/2136439355937853781"
+          },
+          "published_at": "2026-12-25T13:30:10+01:00"
+        },
+        {
+          "title": "Spekulace: Mladý útočník Hamza by podle egyptských médií rád zamířil na hostování do Ajaxu",
+          "summary": "Mundo Deportivo s odvoláním na egyptskou stanici On Sport informovalo o neoficiální spekulaci, že mladý útočník Hamza hledá větší herní vytížení a preferoval by hostování v Ajaxu. Přesun však podle zprávy čeká na souhlas FC Barcelona.",
+          "source": {
+            "name": "@mundodeportivo (Mundo Deportivo)",
+            "url": "https://x.com/mundodeportivo/status/2136403559847485699"
+          },
+          "published_at": "2026-12-25T11:07:55+01:00"
+        },
+        {
+          "title": "Spekulace Diario SPORT: Inter a AC Milán se zapojily do souboje o stopera Twente Nijstada",
+          "summary": "Podle přestupových zpráv Diario SPORT se o 18letého nizozemského středního obránce Twente Nijstada, kterého sleduje Barcelona, zajímají také Inter a AC Milán. Zájem italských velkoklubů má podle deníku tlačit jeho cenu vzhůru.",
+          "source": {
+            "name": "@sport (Diario SPORT)",
+            "url": "https://x.com/sport/status/2136421478216217052"
+          },
+          "published_at": "2026-12-25T12:19:07+01:00"
+        },
+        {
+          "title": "Diario SPORT: Brankář Diego Kochen ztratil jasnou pozici jedničky na hostování v dánském Lyngby",
+          "summary": "Americký brankář Barcelony Diego Kochen se na hostování v dánském klubu Lyngby potýká s úbytkem herního času. Podle deníku Diario SPORT ztratil neotřesitelnou pozici jedničky a nastoupil jen do dvou z posledních pěti utkání.",
+          "source": {
+            "name": "@sport (Diario SPORT)",
+            "url": "https://x.com/sport/status/2136469512853856755"
+          },
+          "published_at": "2026-12-25T15:30:00+01:00"
+        },
+        {
+          "title": "Superpočítač Opta dává Barceloně 85,3 % šanci na obhajobu LaLigy a favorizuje ji i v Lize mistrů",
+          "summary": "Statistický model společnosti Opta, který cituje Mundo Deportivo, staví FC Barcelona do role jasného favorita na obhajobu španělského titulu s pravděpodobností 85,30 %. Zároveň klub označuje za hlavního kandidáta na zisk trofeje v Lize mistrů s šancí 20,15 % a předpovídá finálové El Clásico.",
+          "source": {
+            "name": "@mundodeportivo (Mundo Deportivo)",
+            "url": "https://x.com/mundodeportivo/status/2136445241934639188"
+          },
+          "published_at": "2026-12-25T13:53:33+01:00"
+        }
+      ]
+    },
+    {
+      "id": "spurs",
+      "items": [
+        {
+          "title": "Roberto De Zerbi: Tottenham musí v lednu nakupovat, najít náhradu za Solankeho je ale těžké",
+          "summary": "Trenér Tottenhamu Roberto De Zerbi podle novináře Sama Tabuteaua prohlásil, že klub musí v lednovém přestupovém okně posílit, aby dokázal konkurovat nejlepším týmům Premier League. Zároveň dodal, že je složité najít na trhu hráče se stejnými parametry, jaké má Dominic Solanke.",
+          "source": {
+            "name": "@tabuteauS (Sam Tabuteau)",
+            "url": "https://x.com/tabuteauS/status/2136594508242661886"
+          },
+          "published_at": "2026-12-25T23:46:41+01:00"
+        },
+        {
+          "title": "Souhrn THFC: Richarlison přestupuje 1. ledna 2027 do Trabzonsporu za 10 milionů eur plus bonusy",
+          "summary": "Podle denního souhrnu Garyho Warda se Tottenham dohodl s tureckým Trabzonsporem na přestupu Richarlisona, který klub opustí 1. ledna 2027 po 134 zápasech a 32 gólech. Spurs mají inkasovat 10 milionů eur plus 2 miliony v bonusech ve 12 splátkách během šesti let a drží 20% podíl z dalšího prodeje.",
+          "source": {
+            "name": "@GaryRWard (Gary Ward)",
+            "url": "https://x.com/GaryRWard/status/2136356279706873886"
+          },
+          "published_at": "2026-12-25T08:00:03+01:00"
+        },
+        {
+          "title": "Spekulace Diario SPORT: Tottenham a Everton jsou prý připraveny zaplatit klauzuli za Roberta Fernándeze",
+          "summary": "Španělský deník Diario SPORT přišel s nepotvrzenou přestupovou spekulací, že Tottenham a Everton jsou ochotny aktivovat výstupní klauzuli útočníka Espanyolu Roberta Fernándeze. Hráč, kterého sleduje i Barcelona, má nyní klauzuli 35 milionů eur, jež se 15. ledna zvýší na 40 milionů.",
+          "source": {
+            "name": "@sport (Diario SPORT)",
+            "url": "https://x.com/sport/status/2136453123065487534"
+          },
+          "published_at": "2026-12-25T14:24:52+01:00"
+        },
+        {
+          "title": "Tottenham dnes na Boxing Day přivítá doma Bournemouth v 17. kole Premier League",
+          "summary": "Tottenham Hotspur dnes v sobotu 26. prosince odehraje tradiční utkání na Boxing Day proti Bournemouthu na domácím Tottenham Hotspur Stadium. Výkop zápasu 17. kola Premier League je naplánován na 16:00 SEČ (15:00 GMT).",
+          "source": {
+            "name": "@SpursArmyTweets (Spurs Army)",
+            "url": "https://x.com/SpursArmyTweets/status/2136612970683662439"
+          },
+          "published_at": "2026-12-26T01:00:03+01:00"
+        },
+        {
+          "title": "Micky van de Ven drží v této sezoně Premier League 96% úspěšnost přihrávek",
+          "summary": "Podle statistik sdílených účtem Tottenham World zkompletoval obránce Micky van de Ven v dosavadních 14 ligových zápasech sezony 1 064 ze svých 1 111 přihrávek, což představuje 96% přesnost. Zároveň v nich vyhrál 65 % osobních soubojů.",
+          "source": {
+            "name": "@Spursworld_ (Tottenham World)",
+            "url": "https://x.com/Spursworld_/status/2136456100614475778"
+          },
+          "published_at": "2026-12-25T14:36:42+01:00"
+        },
+        {
+          "title": "Předzápasová statistika: Bournemouth od začátku minulé sezony ztratil z vedení 33 bodů",
+          "summary": "Před dnešním soubojem upozorňuje Tottenham World na slabinu hostujícího Bournemouthu, který od startu minulého ročníku přišel v zápasech, v nichž vedl, celkem o 33 bodů — nejvíce společně s dalším týmem v Premier League. Z posledních 12 utkání, kde šel do vedení, vyhrál jen šest.",
+          "source": {
+            "name": "@Spursworld_ (Tottenham World)",
+            "url": "https://x.com/Spursworld_/status/2136535960112574583"
+          },
+          "published_at": "2026-12-25T19:54:02+01:00"
+        },
+        {
+          "title": "Brankář Antonín Kinský mluvil ve vánočním rozhovoru o nejlepším dárku i přístupu ke krizi",
+          "summary": "Novinář Tom Barclay zveřejnil vánoční rozhovor s českým brankářem Tottenhamu Antonínem Kinským, v němž gólman zavzpomínal na svůj nejlepší dárek. Podle souhrnu dění v klubu Kinský zároveň odmítl svádět nedávné výsledky Spurs na smůlu a vyzdvihl mentální přípravu s otcem.",
+          "source": {
+            "name": "@TomBarclay_ (Tom Barclay)",
+            "url": "https://x.com/TomBarclay_/status/2136384932960165991"
+          },
+          "published_at": "2026-12-25T09:53:54+01:00"
+        },
+        {
+          "title": "Tottenham ve spolupráci s radnicí Haringey a fanoušky obdaroval místní děti",
+          "summary": "Oficiální účet Tottenham Hotspur shrnul prosincovou charitativní kampaň klubu, v jejímž rámci Spurs spolu s městskou částí Haringey a příznivci nakoupili, zabalili a rozdali vánoční dárky místním dětem v severním Londýně.",
+          "source": {
+            "name": "@SpursOfficial (Tottenham Hotspur)",
+            "url": "https://x.com/SpursOfficial/status/2136416666351210606"
+          },
+          "published_at": "2026-12-25T12:00:00+01:00"
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "items": [
+        {
+          "title": "SpaceX v roce 2026 obstarala 138 z 295 úspěšných orbitálních startů světa se 100% bilancí",
+          "summary": "Podle přehledu účtu X Freeze k 25. prosinci dosáhlo v roce 2026 oběžné dráhy 295 raket po celém světě, přičemž samotná SpaceX provedla 138 úspěšných startů (46,8 % globálního celku) před čínskou CASC (64) a Rocket Lab (22). SpaceX letos podle přehledu dokončila také všech 140 pokusů o přistání včetně 131 přistání Falconu 9, 6 Falconu Heavy, 2 zachycení Starship a 1 zachycení Super Heavy.",
+          "source": {
+            "name": "@XFreeze (X Freeze)",
+            "url": "https://x.com/XFreeze/status/2136456408128172125"
+          },
+          "published_at": "2026-12-25T14:37:55+01:00"
+        },
+        {
+          "title": "Čínský kosmonaut Ču Jang-ču překonal čínský rekord s 215 dny v kuse na oběžné dráze",
+          "summary": "Podle agentury China News strávil velitel mise Šen-čou 23 Ču Jang-ču k pátku na oběžné dráze 215 po sobě jdoucích dní, čímž překonal dosavadní čínský rekord 210 dní posádky Šen-čou 21. Ču po listopadovém návratu zbytku své posádky zůstal na stanici Tchien-kung s posádkou Šen-čou 24 jako první čínský astronaut testující roční pobyt v kosmu.",
+          "source": {
+            "name": "@Echinanews (China News 中国新闻网)",
+            "url": "https://x.com/Echinanews/status/2136446870880968761"
+          },
+          "published_at": "2026-12-25T14:00:01+01:00"
+        },
+        {
+          "title": "Sondy Blue a Gold od Rocket Lab pro misi NASA ESCAPADE dokončily manévry u Země a míří k Marsu",
+          "summary": "Dvojice kosmických sond Blue a Gold, které společnost Rocket Lab postavila pro misi ESCAPADE agentury NASA a UC Berkeley, dokončila s dvoudenním odstupem motorické gravitační manévry u Země a vydala se k Marsu. Podle komentáře Actual Markets citujícího Rocket Lab jde o první takový manévr otevírající cestu k Marsu mimo běžné 26měsíční startovní okno; přílet je plánován na září 2027.",
+          "source": {
+            "name": "@actualmarkets (Actual Markets)",
+            "url": "https://x.com/actualmarkets/status/2136511685988921854"
+          },
+          "published_at": "2026-12-25T18:17:35+01:00"
+        },
+        {
+          "title": "Rocket Lab vynesla 23. prosince raketou Electron sondu Photon pro misi tankování na orbitě LOXSAT",
+          "summary": "Společnost Rocket Lab 23. prosince úspěšně vypustila na raketě Electron vlastní kosmickou platformu Photon na podporu projektu LOXSAT. Mise realizovaná ve spolupráci NASA a firmy Eta Space testuje technologie pro kryogenní doplňování paliva přímo na oběžné dráze.",
+          "source": {
+            "name": "@GrantMercerCap (Grant Mercer)",
+            "url": "https://x.com/GrantMercerCap/status/2136512938227958134"
+          },
+          "published_at": "2026-12-25T18:22:33+01:00"
+        },
+        {
+          "title": "První zahraniční kosmonaut na stanici Tchien-kung a zástupkyně Hongkongu představili v Pekingu své experimenty",
+          "summary": "Po návratu na Zemi v lodi Šen-čou 23 vystoupili v Pekingu Pákistánec Muhammad Zeeshan Ali — první mezinárodní astronaut, který navštívil čínskou stanici Tchien-kung — a první hongkongská astronautka Lai Ka-ying. Podle zprávy The Hawking Center oba popsali experimenty, které na stanici provedli.",
+          "source": {
+            "name": "@HawkingCenter (The Hawking Center)",
+            "url": "https://x.com/HawkingCenter/status/2136556086052229257"
+          },
+          "published_at": "2026-12-25T21:14:00+01:00"
+        },
+        {
+          "title": "Makoto Suwa se příští rok stane nejstarším japonským nováčkem při letu na ISS",
+          "summary": "Podle deníku The Japan News se japonský astronaut Makoto Suwa chystá příští rok na svůj první start na Mezinárodní vesmírnou stanici, čímž se stane nejstarším japonským kosmonautem při premiérovém letu do vesmíru. Suwa uvedl, že se nejvíce těší na pohled na kulatou Zemi ve stavu beztíže.",
+          "source": {
+            "name": "@The_Japan_News (The Japan News)",
+            "url": "https://x.com/The_Japan_News/status/2136640143645913194"
+          },
+          "published_at": "2026-12-26T02:48:01+01:00"
+        },
+        {
+          "title": "Vesmírný dalekohled Jamese Webba oslavil pět let od svého startu",
+          "summary": "Francouzská kosmická agentura CNES i tým NASA Webb připomněly páté výročí startu Vesmírného dalekohledu Jamese Webba (JWST), který odstartoval 25. prosince 2021. Dalekohled za pět let na oběžné dráze přinesl přelomová pozorování raného vesmíru, jež posouvají dosavadní kosmologické teorie.",
+          "source": {
+            "name": "@CNES (CNES)",
+            "url": "https://x.com/CNES/status/2136465424518668530"
+          },
+          "published_at": "2026-12-25T15:13:45+01:00"
+        },
+        {
+          "title": "Astronaut NASA Don Pettit zveřejnil časosběrné video zelené polární záře z paluby ISS",
+          "summary": "Zkušený astronaut NASA Don Pettit sdílel nové časosběrné video zachycující intenzivní zelenou polární záři, nad níž prolétala Mezinárodní vesmírná stanice. Na záběry z oběžné dráhy upozornila stanice GMA News.",
+          "source": {
+            "name": "@gmanews (GMA News)",
+            "url": "https://x.com/gmanews/status/2136623034316300595"
+          },
+          "published_at": "2026-12-26T01:40:02+01:00"
+        }
+      ]
+    },
+    {
+      "id": "aviation",
+      "items": [
+        {
+          "title": "Turecký předprodukční prototyp stíhačky 5. generace KAAN absolvoval první zkušební let",
+          "summary": "Turecký sekretariát obranného průmyslu oznámil úspěšný premiérový let předprodukčního prototypu domácího stíhacího letounu páté generace KAAN (KAAN-1). Podle TRT World jde o zásadní krok směrem k sériové výrobě stroje, který proti demonstrátoru z roku 2024 přináší několik konstrukčních úprav.",
+          "source": {
+            "name": "@trtworld (TRT World)",
+            "url": "https://x.com/trtworld/status/2136424230602367356"
+          },
+          "published_at": "2026-12-25T12:30:04+01:00"
+        },
+        {
+          "title": "Nejméně 19 amerických tankovacích letounů KC-135R a KC-46A odstartovalo ze západního pobřeží USA",
+          "summary": "Podle monitoringu OSINTdefender odstartovalo nebo se chystalo k odletu nejméně 19 tankovacích letounů amerického letectva KC-135R Stratotanker a KC-46A Pegasus ze základen na západním pobřeží USA včetně Fairchild a Travis směrem na základnu MacDill v Tampě. Důvod rozsáhlého přesunu nebyl oficiálně potvrzen.",
+          "source": {
+            "name": "@sentdefender (OSINTdefender)",
+            "url": "https://x.com/sentdefender/status/2136620508040892819"
+          },
+          "published_at": "2026-12-26T01:30:00+01:00"
+        },
+        {
+          "title": "Japonské aerolinky ANA nasadí od roku 2028 Starlink do hlavní flotily Boeingů 787",
+          "summary": "Společnost All Nippon Airways (ANA) podle Airways Magazine oznámila zavedení satelitního internetu Starlink pro svou klíčovou flotilu Boeingů 787 počínaje rokem 2028. Chystané regionální stroje Embraer E2 dostanou konektivitu SES, zatímco budoucí Boeingy 777-9 a vybrané dálkové 787-9 využijí službu Viasat.",
+          "source": {
+            "name": "@airwaysmagazine (Airways Magazine)",
+            "url": "https://x.com/airwaysmagazine/status/2136388239401549842"
+          },
+          "published_at": "2026-12-25T10:07:03+01:00"
+        },
+        {
+          "title": "32 let starý Boeing 757 společnosti United vyhlásil nouzový stav při přiblížení na Newark",
+          "summary": "Boeing 757 společnosti United Airlines starý 32 let vyhlásil podle portálu AIRLIVE při přiblížení na letiště Newark nouzový stav kvůli poruše řízení letu (flight control malfunction). Podrobnosti o rozsahu závady portál dále sleduje.",
+          "source": {
+            "name": "@airlivenet (AIRLIVE)",
+            "url": "https://x.com/airlivenet/status/2136428799533175025"
+          },
+          "published_at": "2026-12-25T12:48:13+01:00"
+        },
+        {
+          "title": "Airbus A321neo společnosti Delta se vrátil do Minneapolisu po plamenech z motoru",
+          "summary": "Letoun Airbus A321neo aerolinky Delta Air Lines se musel vrátit zpět na letiště v Minneapolisu poté, co byly po pumpáži kompresoru hlášeny plameny šlehající z motoru. O incidentu informoval letecký zpravodajský portál AIRLIVE.",
+          "source": {
+            "name": "@airlivenet (AIRLIVE)",
+            "url": "https://x.com/airlivenet/status/2136391090336837913"
+          },
+          "published_at": "2026-12-25T10:18:22+01:00"
+        },
+        {
+          "title": "Aerolinka airBaltic v rámci řízení Chapter 11 restrukturalizovala leasing dvou Airbusů A220-300",
+          "summary": "Lotyšská letecká společnost airBaltic uzavřela v průběhu reorganizačního řízení Chapter 11 dohody s pronajímateli Oriental Leasing a MACH AOE 2 o restrukturalizaci leasingu dvou Airbusů A220-300 (registrace YL-CSK a YL-CSN). Podle Airways Magazine obě dohody ponechávají stroje v provozu za upravených smluvních podmínek.",
+          "source": {
+            "name": "@airwaysmagazine (Airways Magazine)",
+            "url": "https://x.com/airwaysmagazine/status/2136527623681413359"
+          },
+          "published_at": "2026-12-25T19:20:54+01:00"
+        },
+        {
+          "title": "Airbus A320 společnosti Jetstar nestihl o sekundy noční zákaz v Sydney a musel do Brisbane",
+          "summary": "Letoun Airbus A320 australské nízkonákladové aerolinky Jetstar na vánoční večer nestihl o pouhých několik sekund noční zákaz přistání (curfew) na letišti v Sydney. Podle AIRLIVE proto musel stroj divergovat až na letiště v Brisbane.",
+          "source": {
+            "name": "@airlivenet (AIRLIVE)",
+            "url": "https://x.com/airlivenet/status/2136649008806236274"
+          },
+          "published_at": "2026-12-26T03:23:15+01:00"
+        },
+        {
+          "title": "Australský startup Cherrie Aviation převzal v Brisbane svůj první proudový letoun",
+          "summary": "Nová letecká společnost Cherrie Aviation přivítala v Brisbane své první proudové letadlo. Podle Airways Magazine se startup připravuje na získání regulačních povolení, aby mohl v roce 2027 spustit vnitrostátní lety.",
+          "source": {
+            "name": "@airwaysmagazine (Airways Magazine)",
+            "url": "https://x.com/airwaysmagazine/status/2136364503239708919"
+          },
+          "published_at": "2026-12-25T08:32:43+01:00"
+        },
+        {
+          "title": "Kanadská aerolinka Air North vypravila charter na nejsevernější letiště světa",
+          "summary": "Letecký portál AirlineGeeks upozornil na mimořádný charterový let kanadské společnosti Air North na nejsevernější letiště na světě, jímž není norský Longyearbyen.",
+          "source": {
+            "name": "@AirlineGeeks (AirlineGeeks)",
+            "url": "https://x.com/AirlineGeeks/status/2136436245760757852"
+          },
+          "published_at": "2026-12-25T13:17:48+01:00"
+        }
+      ]
+    }
+  ]
+}
