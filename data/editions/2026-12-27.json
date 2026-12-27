@@ -1,0 +1,727 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T05:44:00+01:00",
+ "headline": {
+  "topic": "ua",
+  "title": "Rusko po vánočním příměří znovu udeřilo na Kyjev, Zelenskyj mluví o severokorejských raketách",
+  "summary": "Podle prezidenta Zelenského použilo Rusko proti kyjevské elektrárně balistické rakety ze Severní Koreje; podle starosty Kyjeva zahynul po útoku těsně po skončení svátečního příměří nejméně jeden člověk a 13 bylo zraněno. Ukrajina žádá víc protibalistických střel.",
+  "sources": [
+   {
+    "name": "@ZelenskyyUa (Volodymyr Zelenskyy / Володимир Зеленський)",
+    "url": "https://x.com/ZelenskyyUa/status/2136866522475659602"
+   },
+   {
+    "name": "@POLITICOEurope (POLITICOEurope)",
+    "url": "https://x.com/POLITICOEurope/status/2136768897382527200"
+   }
+  ]
+ },
+ "brief": [
+  {
+   "topic": "macro",
+   "text": "Barron's píše, že nejtvrdší jestřábi Fedu v roce 2027 ztrácejí hlas, a S&P 500 se vrátil nad 50denní průměr."
+  },
+  {
+   "topic": "reg",
+   "text": "EU od 1. ledna 2027 zakazuje dovoz ruského LNG, připomněl ministr Bessent."
+  },
+  {
+   "topic": "aicorp",
+   "text": "SK hynix zahájil sériovou výrobu paměti HBM4E pro AI čipy."
+  },
+  {
+   "topic": "aiprax",
+   "text": "Britský Humanoid otestuje roboty v německých továrnách Schaeffler a OpenAI denně resetuje limity Codexu."
+  },
+  {
+   "topic": "ua",
+   "text": "Rusko po skončení vánočního příměří znovu zaútočilo na Kyjev, Ukrajina podle zpráv udeřila na Brjansk a Perm."
+  },
+  {
+   "topic": "world",
+   "text": "Čína vybere rekordní daně z příjmu a slibuje vyšší výdaje v roce 2027."
+  },
+  {
+   "topic": "sci",
+   "text": "Copernicus hlásí rekordně silný El Niño a rok 2027 má podle New Scientist lámat teplotní rekordy."
+  }
+ ],
+ "topics": [
+  {
+   "id": "macro",
+   "items": [
+    {
+     "title": "Barron's: nejtvrdší jestřábi Fedu ztrácejí hlasovací právo, v roce 2027 může přijít méně zvyšování sazeb",
+     "summary": "Podle Barron's se v roce 2027 mění složení hlasujících členů měnového výboru Fedu tak, že nejjestřábovější členové přijdou o hlas. To by podle listu mohlo znamenat méně zvyšování úrokových sazeb v příštím roce.",
+     "source": {
+      "name": "@barronsonline (Barron's)",
+      "url": "https://x.com/barronsonline/status/2136802221568274521"
+     },
+     "published_at": "2026-12-26T13:32:04+01:00"
+    },
+    {
+     "title": "Timiraos (WSJ): inflační riziko pro Fed v roce 2027 nepřichází z trhu práce, ale z cenotvorby firem",
+     "summary": "Novinář Nick Timiraos píše, že tlak na inflaci tentokrát netvoří mzdy, ale změna v tom, jak firmy nastavují ceny. Firmy se podle něj už tolik nebojí ztráty zákazníků při zdražování, což je pro Fed v roce 2027 hlavní riziko. Jde o analytický komentář.",
+     "source": {
+      "name": "@NickTimiraos (Nick Timiraos)",
+      "url": "https://x.com/NickTimiraos/status/2136825735897612674"
+     },
+     "published_at": "2026-12-26T15:05:30+01:00"
+    },
+    {
+     "title": "Guvernér Bank of Canada Macklem: centrální banka musí být připravena rychle reagovat na inflaci",
+     "summary": "Podle Bloombergu guvernér Tiff Macklem v rozhovoru pro Globe and Mail řekl, že tvůrci politiky musí být ve volatilním ekonomickém prostředí připraveni rychle reagovat, aby udrželi inflaci pod kontrolou.",
+     "source": {
+      "name": "@business (Bloomberg)",
+      "url": "https://x.com/business/status/2136859097433587984"
+     },
+     "published_at": "2026-12-26T17:18:04+01:00"
+    },
+    {
+     "title": "S&P 500 se vrátil nad 50denní průměr po extrémním listopadovém propadu",
+     "summary": "Podle stratéga Ryana Detricka uzavřel S&P 500 20. listopadu 4,1 směrodatné odchylky (9,4 %) pod 50denním klouzavým průměrem, což se od roku 1950 stalo jen čtyřikrát (1987, 1990, 2011, 2015). Ve čtvrtek se index vrátil nad tento průměr; v historických případech byl trh o 6 a 12 měsíců později vždy výš, po roce v průměru téměř o 16 %. Historická statistika není prognóza.",
+     "source": {
+      "name": "@RyanDetrick (Ryan Detrick, CMT)",
+      "url": "https://x.com/RyanDetrick/status/2136832150393516479"
+     },
+     "published_at": "2026-12-26T15:30:59+01:00"
+    },
+    {
+     "title": "Detrick: trhu se blíží signál Zweig Breadth Thrust",
+     "summary": "Ryan Detrick upozorňuje, že signál šíře trhu Zweig Breadth Thrust by se mohl spustit na začátku příštího týdne. Od roku 1950 nastal 17krát a S&P 500 nebyl po 6 ani 12 měsících nikdy níž. Jde o technickou analýzu, ne potvrzený vývoj.",
+     "source": {
+      "name": "@RyanDetrick (Ryan Detrick, CMT)",
+      "url": "https://x.com/RyanDetrick/status/2136827463619453158"
+     },
+     "published_at": "2026-12-26T15:12:22+01:00"
+    },
+    {
+     "title": "Wall Street snižuje cíle pro akcie na rok 2027 ještě před jeho začátkem",
+     "summary": "Ryan Detrick upozorňuje, že banky a stratégové snižují cíle pro akciové indexy na rok 2027 ještě předtím, než rok začal. On sám to považuje za kontrariánsky býčí signál, jako tomu bylo v minulosti; jde o jeho názor.",
+     "source": {
+      "name": "@RyanDetrick (Ryan Detrick, CMT)",
+      "url": "https://x.com/RyanDetrick/status/2136949117377007652"
+     },
+     "published_at": "2026-12-26T23:15:46+01:00"
+    },
+    {
+     "title": "Goldman Sachs: akcie, které jsou pro rok 2027 příliš atraktivní na ignorování",
+     "summary": "CNBC informuje o výběru akcií, které Goldman Sachs považuje pro rok 2027 za příliš atraktivní, než aby je investoři přehlíželi. Konkrétní tituly příspěvek neuvádí.",
+     "source": {
+      "name": "@CNBC (CNBC)",
+      "url": "https://x.com/CNBC/status/2136824941009920031"
+     },
+     "published_at": "2026-12-26T15:02:20+01:00"
+    },
+    {
+     "title": "Barron's: akcie SpaceX rostou díky milníku Starship, dohodám o energii pro AI a vývoji kolem Ukrajiny",
+     "summary": "Barron's píše o růstu akcií SpaceX, který přičítá milníku programu Starship, dohodám o dodávkách energie pro AI a vyjasnění situace kolem Ukrajiny. Podrobnosti jsou v článku Barron's.",
+     "source": {
+      "name": "@barronsonline (Barron's)",
+      "url": "https://x.com/barronsonline/status/2136856642377470112"
+     },
+     "published_at": "2026-12-26T17:08:19+01:00"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "items": [
+    {
+     "title": "FT: Čína letos vybere rekordní daně z příjmu fyzických osob, odhadem 2 bilionů jüanů",
+     "summary": "Michael Pettis cituje FT, podle něhož Čína vybere rekordních zhruba 2 biliony jüanů daní z příjmu poté, co úřady zesílily vymáhání dlužných daní od bohatých. Pettis dodává, že jde asi o 1,4 % HDP, meziroční nárůst je však mnohem menší.",
+     "source": {
+      "name": "@michaelxpettis (Michael Pettis)",
+      "url": "https://x.com/michaelxpettis/status/2136712125481406744"
+     },
+     "published_at": "2026-12-26T07:34:03+01:00"
+    },
+    {
+     "title": "Caixin: Čína v roce 2027 zvýší fiskální výdaje na podporu domácí poptávky",
+     "summary": "Podle Caixinu chce Čína v roce 2027 zvýšit fiskální výdaje a důraz klade na stimulaci domácí poptávky koordinací fiskální a finanční politiky. Ekonom Michael Pettis upozorňuje, že podobné sliby zaznívají každý rok, a přesto domácí spotřeba dál slábne.",
+     "source": {
+      "name": "@michaelxpettis (Michael Pettis)",
+      "url": "https://x.com/michaelxpettis/status/2136707857454383170"
+     },
+     "published_at": "2026-12-26T07:17:05+01:00"
+    },
+    {
+     "title": "Yicai: v Číně letos zaniklo skoro tolik venkovských bank jako za předchozí čtyři roky dohromady",
+     "summary": "Podle Yicai počet uzavřených venkovských a obecních bank v Číně letos téměř dosáhl součtu za předchozí čtyři roky. Michael Pettis to hodnotí spíš jako konsolidaci bankovního systému než jako klasické čištění, protože špatná aktiva se často jen přesouvají do větších bank.",
+     "source": {
+      "name": "@michaelxpettis (Michael Pettis)",
+      "url": "https://x.com/michaelxpettis/status/2136704024917475634"
+     },
+     "published_at": "2026-12-26T07:01:52+01:00"
+    },
+    {
+     "title": "Economist: tisíce Rusů opustily zemi ze strachu před novou mobilizací po volbách",
+     "summary": "Podle The Economist odešly z Ruska tisíce lidí, protože se obávají, že parlamentní volby, které list označuje za zfalšované, mohou otevřít cestu nové vlně vojenské mobilizace.",
+     "source": {
+      "name": "@TheEconomist (The Economist)",
+      "url": "https://x.com/TheEconomist/status/2136688512011231658"
+     },
+     "published_at": "2026-12-26T06:00:13+01:00"
+    },
+    {
+     "title": "Brooks: Německo vstupuje do roku 2027 se dvěma velkými problémy",
+     "summary": "Ekonom Robin Brooks uvádí rostoucí nespokojenost s rychlým růstem migrantské populace a euro, které se podle něj proměnilo v nástroj fiskální podpory zadlužených zemí. Velká koalice je podle něj v obou otázkách paralyzovaná; jde o názorový komentář.",
+     "source": {
+      "name": "@robin_j_brooks (Robin Brooks)",
+      "url": "https://x.com/robin_j_brooks/status/2136732805929562575"
+     },
+     "published_at": "2026-12-26T08:56:14+01:00"
+    },
+    {
+     "title": "Kanada za 10 měsíců deportovala téměř 5 000 Indů, dalších 10 883 čeká na vyhoštění",
+     "summary": "Podle Economic Times Kanada během deseti měsíců deportovala téměř 5 000 indických státních příslušníků a dalších 10 883 osob čeká na vyhoštění.",
+     "source": {
+      "name": "@EconomicTimes (Economic Times)",
+      "url": "https://x.com/EconomicTimes/status/2136733821131190420"
+     },
+     "published_at": "2026-12-26T09:00:16+01:00"
+    }
+   ]
+  },
+  {
+   "id": "reg",
+   "items": [
+    {
+     "title": "Bessent: EU od 1. ledna 2027 zavede úplný zákaz ruského LNG",
+     "summary": "Americký ministr financí Scott Bessent připomněl, že EU 1. ledna 2027 zavede úplný zákaz dovozu ruského zkapalněného plynu a nahradí ho dodávkami z USA. Podle něj Trump před závislostí na ruské energii varoval evropské lídry už v roce 2018.",
+     "source": {
+      "name": "@SecScottBessent (Treasury Secretary Scott Bessent)",
+      "url": "https://x.com/SecScottBessent/status/2136880357995593995"
+     },
+     "published_at": "2026-12-26T18:42:33+01:00"
+    },
+    {
+     "title": "Rada EU: Albánie, Moldavsko, Černá Hora a Ukrajina v roce 2026 pokročily k členství",
+     "summary": "Rada EU uvádí, že čtyři kandidátské země letos pokročily v přístupových jednáních. Otevření kapitol zahajuje proces v dané oblasti politiky, předběžné uzavření znamená splnění podmínek.",
+     "source": {
+      "name": "@EUCouncil (EU Council)",
+      "url": "https://x.com/EUCouncil/status/2136748855140270566"
+     },
+     "published_at": "2026-12-26T10:00:00+01:00"
+    },
+    {
+     "title": "Senátorka Warrenová chce zákonem omezit private equity ve veterinární péči",
+     "summary": "Elizabeth Warrenová tvrdí, že fondy private equity skupují veterinární praxe a účty za veterinu prudce vzrostly. Ohlásila návrh zákona, který tomu má zabránit.",
+     "source": {
+      "name": "@SenWarren (Elizabeth Warren)",
+      "url": "https://x.com/SenWarren/status/2136879698936521043"
+     },
+     "published_at": "2026-12-26T18:39:56+01:00"
+    },
+    {
+     "title": "OECD: AI zatím není hlavní příčinou ztráty pracovních míst",
+     "summary": "Podle průzkumu OECD umělá inteligence zatím výrazně nepřispívá k propouštění. Ve firmách, kde AI ke snižování počtu zaměstnanců přispěla, jsou však více zasaženi začínající pracovníci než zkušení.",
+     "source": {
+      "name": "@OECD (OECD ➡️ Better Policies for Better Lives)",
+      "url": "https://x.com/OECD/status/2136779190959555046"
+     },
+     "published_at": "2026-12-26T12:00:33+01:00"
+    },
+    {
+     "title": "Politico Europe: varování před kybernetickými riziky AI připomínají obavy z roku 2000",
+     "summary": "Politico Europe srovnává obavy z „Millennium Bugu“ v roce 1999 s dnešními varováními, že AI násobí kybernetická rizika a mohla by ohrozit základní služby. Článek rozebírá, jak se na to připravují vlády.",
+     "source": {
+      "name": "@POLITICOEurope (POLITICOEurope)",
+      "url": "https://x.com/POLITICOEurope/status/2136794160447316164"
+     },
+     "published_at": "2026-12-26T13:00:02+01:00"
+    },
+    {
+     "title": "Kongresman French Hill: neschválení zákona o obranném rozpočtu NDAA je „selhání Kongresu“",
+     "summary": "Předseda výboru Sněmovny pro finanční služby French Hill vyzval Kongres k návratu do Washingtonu a schválení zákona o obranném rozpočtu NDAA. Jeho neschválení označil za zanedbání povinností vůči vojákům a jejich rodinám.",
+     "source": {
+      "name": "@RepFrenchHill (French Hill)",
+      "url": "https://x.com/RepFrenchHill/status/2136895933908709774"
+     },
+     "published_at": "2026-12-26T19:44:26+01:00"
+    }
+   ]
+  },
+  {
+   "id": "ua",
+   "items": [
+    {
+     "title": "Zelenskyj: Rusko zaútočilo na elektrárnu v Kyjevě severokorejskými balistickými raketami",
+     "summary": "Podle prezidenta Zelenského použili Rusové proti kyjevské elektrárně balistické rakety ze Severní Koreje. Upozornil, že Rusko nemá problém rakety získávat, zatímco Ukrajina má dál potíže s dodávkami protibalistických střel. Tvrzení o původu raket pochází od ukrajinské strany.",
+     "source": {
+      "name": "@ZelenskyyUa (Volodymyr Zelenskyy / Володимир Зеленський)",
+      "url": "https://x.com/ZelenskyyUa/status/2136866522475659602"
+     },
+     "published_at": "2026-12-26T17:47:34+01:00"
+    },
+    {
+     "title": "Ruský raketový útok na Kyjev hned po skončení vánočního příměří",
+     "summary": "Podle Politico Europe s odvoláním na starostu Kyjeva zahynul nejméně jeden člověk a 13 lidí bylo zraněno, když Rusko zaútočilo raketami krátce po skončení svátečního příměří.",
+     "source": {
+      "name": "@POLITICOEurope (POLITICOEurope)",
+      "url": "https://x.com/POLITICOEurope/status/2136768897382527200"
+     },
+     "published_at": "2026-12-26T11:19:39+01:00"
+    },
+    {
+     "title": "Applebaumová: před Vánoci Rusko vypálilo na Kyjev 36 balistických raket a přes 200 dronů",
+     "summary": "Publicistka Anne Applebaumová uvádí, že Rusko krátce před Vánoci vypálilo na Kyjev 36 balistických raket a přes 200 dronů a znovu udeřilo minuty po půlnoci. Krátká příměří označuje za cynickou hru Putina; jde o názorový komentář.",
+     "source": {
+      "name": "@anneapplebaum (Anne Applebaum)",
+      "url": "https://x.com/anneapplebaum/status/2136728998839242860"
+     },
+     "published_at": "2026-12-26T08:41:06+01:00"
+    },
+    {
+     "title": "Ukrajina podle zpráv zaútočila na závod Elektrodetal v Brjanské oblasti raketami Flamingo a Neptun",
+     "summary": "Podle OSINT účtu Osinttechnical zasáhla Ukrajina v noci závod Elektrodetal v Brjanské oblasti řízenými střelami Flamingo a Neptun. Údajně šlo i o první použití ukrajinské balistické rakety FP-7 proti ruskému průmyslovému cíli. Nepotvrzená zpráva.",
+     "source": {
+      "name": "@Osinttechnical (OSINTtechnical)",
+      "url": "https://x.com/Osinttechnical/status/2136978985196142975"
+     },
+     "published_at": "2026-12-27T01:14:27+01:00"
+    },
+    {
+     "title": "Ministerstvo obrany: ukrajinská raketa FP-7 zasáhla ruské velitelské stanoviště v Chersonské oblasti",
+     "summary": "Ukrajinské ministerstvo obrany uvádí, že 22. prosince zasáhla ukrajinská balistická raketa FP-7 ruské velitelské stanoviště v okupované části Chersonské oblasti. Zdůrazňuje, že šlo o vojenský cíl, zatímco Rusko míří na města.",
+     "source": {
+      "name": "@DefenceU (Defense of Ukraine)",
+      "url": "https://x.com/DefenceU/status/2136788739842056363"
+     },
+     "published_at": "2026-12-26T12:38:29+01:00"
+    },
+    {
+     "title": "Ukrajinské drony podle zpráv útočily na ruskou Perm",
+     "summary": "Podle účtu NOELreports s odvoláním na místní zprávy byly v Permu slyšet výbuchy po útoku ukrajinských dronů. Cílem mohl být znovu permský závod na střelný prach; jde o předběžné, nepotvrzené informace.",
+     "source": {
+      "name": "@NOELreports (NOELREPORTS 🇪🇺 🇺🇦)",
+      "url": "https://x.com/NOELreports/status/2136765641998680219"
+     },
+     "published_at": "2026-12-26T11:06:42+01:00"
+    },
+    {
+     "title": "Ruský proudový dron narušil polský vzdušný prostor a byl sestřelen",
+     "summary": "Podle monitorovacích kanálů, na které odkazuje WarTranslated, ruský proudový dron (předběžně Geran-5) narušil polský vzdušný prostor a sestřelila ho pozemní protivzdušná obrana. Letiště Rzeszów podle AirLive kvůli dronu, který spadl ve východním Polsku, v noci přerušilo provoz. Oficiální potvrzení z příspěvků nevyplývá.",
+     "source": {
+      "name": "@wartranslated (WarTranslated)",
+      "url": "https://x.com/wartranslated/status/2136897837791371672"
+     },
+     "published_at": "2026-12-26T19:52:00+01:00"
+    },
+    {
+     "title": "Srbská armáda podle médií sestřelila neznámý dron u muniční továrny",
+     "summary": "Podle místních médií, na která odkazuje Sentdefender, srbská armáda sestřelila neidentifikovaný dron v zakázané zóně kolem továrny na výbušniny Prva Iskra Namenska v Bariči jihozápadně od Bělehradu. Úřady pátrají po troskách; jde o nepotvrzené zprávy.",
+     "source": {
+      "name": "@sentdefender (OSINTdefender)",
+      "url": "https://x.com/sentdefender/status/2136895735496855871"
+     },
+     "published_at": "2026-12-26T19:43:39+01:00"
+    }
+   ]
+  },
+  {
+   "id": "aicorp",
+   "items": [
+    {
+     "title": "SK hynix zahájil předčasnou sériovou výrobu 32GB paměti HBM4E",
+     "summary": "SK hynix spustil masovou výrobu osmivrstvé 32GB paměti HBM4E s rychlostí přes 16 Gb/s na pin a o více než 20 % lepší energetickou účinností než HBM4. Paměti míří do AI akcelerátorů.",
+     "source": {
+      "name": "@SKhynix (SK hynix)",
+      "url": "https://x.com/SKhynix/status/2136967941795221931"
+     },
+     "published_at": "2026-12-27T00:30:34+01:00"
+    },
+    {
+     "title": "Suleyman (Microsoft AI): laboratoře už mají modely s desetinásobkem výpočtů dnešní špičky",
+     "summary": "Podle citace, kterou sdílí Rohan Paul, šéf Microsoft AI Mustafa Suleyman řekl, že laboratoře už drží modely trénované s 10× větším výpočetním výkonem než nejlepší současné modely a modely se 100× výkonem mají přijít příští léto.",
+     "source": {
+      "name": "@rohanpaul_ai (Rohan Paul)",
+      "url": "https://x.com/rohanpaul_ai/status/2136748860366000232"
+     },
+     "published_at": "2026-12-26T10:00:01+01:00"
+    },
+    {
+     "title": "Suleyman: AI se na zdraví ptá přes 300 milionů lidí týdně",
+     "summary": "Šéf Microsoft AI Mustafa Suleyman uvádí, že přes 300 milionů lidí se každý týden ptá AI na zdraví a přes 90 % z nich neplatí. Přesné a personalizované medicínské znalosti se podle něj stávají zdarma dostupnými.",
+     "source": {
+      "name": "@mustafasuleyman (Mustafa Suleyman)",
+      "url": "https://x.com/mustafasuleyman/status/2136825168248889544"
+     },
+     "published_at": "2026-12-26T15:03:15+01:00"
+    },
+    {
+     "title": "Perplexity: nový produkt pro Mac a CLI překonal bilion tokenů za týden",
+     "summary": "Šéf Perplexity Aravind Srinivas uvádí, že aplikace pro Mac a rozhraní příkazové řádky zpracovaly za týden od spuštění přes 1 bilion tokenů. Slibuje další novinky.",
+     "source": {
+      "name": "@AravSrinivas (Aravind Srinivas)",
+      "url": "https://x.com/AravSrinivas/status/2136698840682226117"
+     },
+     "published_at": "2026-12-26T06:41:16+01:00"
+    },
+    {
+     "title": "GitHub: rekordní rok bug bounty, přes 4 100 hlášení a 967 280 dolarů odměn",
+     "summary": "Program GitHub Security Bug Bounty slaví 12 let. V roce 2026 dostal přes 4 100 hlášení, víc než dvojnásobek roku 2025, částečně díky výzkumu s pomocí AI, a vyplatil 967 280 dolarů.",
+     "source": {
+      "name": "@github (GitHub)",
+      "url": "https://x.com/github/status/2136927535631900793"
+     },
+     "published_at": "2026-12-26T21:50:01+01:00"
+    },
+    {
+     "title": "WIRED: sociální sítě musejí poprvé plošně měnit platformy kvůli ochraně dětí",
+     "summary": "Pět let po odhalení whistleblowerky Frances Haugenové o Metě jsou podle WIRED sociální sítě poprvé nuceny k zásadním změnám na ochranu dětí.",
+     "source": {
+      "name": "@WIRED (WIRED)",
+      "url": "https://x.com/WIRED/status/2136779625690722463"
+     },
+     "published_at": "2026-12-26T12:02:16+01:00"
+    }
+   ]
+  },
+  {
+   "id": "aiprax",
+   "items": [
+    {
+     "title": "OpenAI několik dní denně resetuje limity Codexu",
+     "summary": "Podle TestingCatalog po vánočním resetu a dalším naplánovaném na 16:00 PST bude OpenAI (podle Tiba Sottiauxe) resetovat limity Codexu každý den po několik dní.",
+     "source": {
+      "name": "@testingcatalog (🚨 AI News | TestingCatalog)",
+      "url": "https://x.com/testingcatalog/status/2136737736908587030"
+     },
+     "published_at": "2026-12-26T09:15:49+01:00"
+    },
+    {
+     "title": "Google Antigravity umožní nasazovat aplikace přímo ze vzdálených agentů na Google Cloud",
+     "summary": "Podle TestingCatalog mohou všichni uživatelé Antigravity nově nasazovat aplikace přímo ze vzdálených agentů hostovaných na Google Cloud. Autoři povedených aplikací sdílených pod oznámením mohou dostat sváteční dárky.",
+     "source": {
+      "name": "@testingcatalog (🚨 AI News | TestingCatalog)",
+      "url": "https://x.com/testingcatalog/status/2136945614802071742"
+     },
+     "published_at": "2026-12-26T23:01:51+01:00"
+    },
+    {
+     "title": "Britský Humanoid otestuje roboty ve dvou továrnách Schaeffler v Německu",
+     "summary": "Od ledna bude britský startup Humanoid testovat své roboty s AI 16 hodin denně ve dvou německých závodech firmy Schaeffler po dobu tří až šesti měsíců. Pilot má ukázat, zda jsou nasaditelné v průmyslu.",
+     "source": {
+      "name": "@kimmonismus (Chubby♨️)",
+      "url": "https://x.com/kimmonismus/status/2136786603410374656"
+     },
+     "published_at": "2026-12-26T12:30:00+01:00"
+    },
+    {
+     "title": "Epoch AI: hlavní vědkyně posunula odhad plné automatizace kognitivní práce na rok 2029",
+     "summary": "Hlavní vědkyně Epoch AI Yafah Edelman zkrátila odhad plné automatizace kognitivní práce z roku 2035 na 2029 za předpokladu maximálního technického pokroku. Se zohledněním regulace a bezpečnosti je její medián 2032.",
+     "source": {
+      "name": "@kimmonismus (Chubby♨️)",
+      "url": "https://x.com/kimmonismus/status/2136761631514259626"
+     },
+     "published_at": "2026-12-26T10:50:46+01:00"
+    },
+    {
+     "title": "Debata o open-source AI: Anthropic vs. Nous Research",
+     "summary": "Podle kimmonismus probíhá na X důležitá debata: zástupce Anthropicu tvrdí, že open-source laboratoře podceňují nebezpečí volně dostupné superinteligence, Teknium z Nous Research oponuje, že větší hrozbou je koncentrace AI v rukou několika firem.",
+     "source": {
+      "name": "@kimmonismus (Chubby♨️)",
+      "url": "https://x.com/kimmonismus/status/2136842518025154693"
+     },
+     "published_at": "2026-12-26T16:12:11+01:00"
+    },
+    {
+     "title": "Ekonom Josh Gans o psaní odborných článků s AI",
+     "summary": "Ethan Mollick sdílí úvahy ekonoma Joshe Ganse o psaní mnoha studií s pomocí AI a o nesouladu mezi tím, jak AI zapisuje výsledky, a tím, co chtějí recenzenti, např. „Frankenpaper“, který se snaží řešit každou možnou námitku.",
+     "source": {
+      "name": "@emollick (Ethan Mollick)",
+      "url": "https://x.com/emollick/status/2136702976282567041"
+     },
+     "published_at": "2026-12-26T06:57:42+01:00"
+    },
+    {
+     "title": "The Atlantic: hnutí „Coevolution“ v Silicon Valley a neinvazivní mozková rozhraní",
+     "summary": "Podle shrnutí kimmonismus píše The Atlantic o hnutí „Coevolution“; firmy jako Sabi vyvíjejí neinvazivní rozhraní mozek-počítač, které by jednou mohlo umožnit ovládat AI myšlenkami.",
+     "source": {
+      "name": "@kimmonismus (Chubby♨️)",
+      "url": "https://x.com/kimmonismus/status/2136895150207226246"
+     },
+     "published_at": "2026-12-26T19:41:20+01:00"
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "items": [
+    {
+     "title": "Copernicus: v Pacifiku sílí výjimečně silný El Niño s rekordní anomálií",
+     "summary": "Podle Copernicu dosáhly v listopadu 2026 teploty mořské hladiny v oblasti Niño 3.4 o 3,34 °C nad průměrem, čímž překonaly rekord z roku 2015.",
+     "source": {
+      "name": "@CopernicusEU (Copernicus EU)",
+      "url": "https://x.com/CopernicusEU/status/2136748875620732967"
+     },
+     "published_at": "2026-12-26T10:00:05+01:00"
+    },
+    {
+     "title": "New Scientist: rok 2027 má překonat teplotní rekordy",
+     "summary": "Zrychlující se oteplování spolu s mimořádně silným El Niño podle New Scientist znamená, že rok 2027 by měl překonat teplotní rekordy.",
+     "source": {
+      "name": "@newscientist (New Scientist)",
+      "url": "https://x.com/newscientist/status/2136762778119508108"
+     },
+     "published_at": "2026-12-26T10:55:20+01:00"
+    },
+    {
+     "title": "Science: paměťové B buňky infikované EBV mohou být spojnicí s roztroušenou sklerózou",
+     "summary": "Většina lidí se virem Epstein-Barrové nakazí do dospělosti, roztroušenou sklerózu ale spouští jen u některých. Nový výzkum podle Science identifikuje infikované paměťové B buňky jako místo, kde se obě věci mohou propojovat.",
+     "source": {
+      "name": "@ScienceMagazine (Science Magazine)",
+      "url": "https://x.com/ScienceMagazine/status/2136947165238796778"
+     },
+     "published_at": "2026-12-26T23:08:01+01:00"
+    },
+    {
+     "title": "Spánek u mušek: nedostatek spánku narušuje přestavbu synapsí",
+     "summary": "Vědci studiem spících octomilek zjistili, jak nedostatek spánku narušuje přestavbu synapsí, což pomáhá vysvětlit, proč mláďata různých druhů potřebují víc spánku, informuje Science.",
+     "source": {
+      "name": "@ScienceMagazine (Science Magazine)",
+      "url": "https://x.com/ScienceMagazine/status/2136673372092195286"
+     },
+     "published_at": "2026-12-26T05:00:04+01:00"
+    },
+    {
+     "title": "Nature: neurony pálí mnohem nepravidelněji, než se myslelo",
+     "summary": "Nature popisuje zjištění, že neurony vysílají signály mnohem chaotičtěji, než vědci předpokládali, a rozebírá, co to znamená pro fungování mozku.",
+     "source": {
+      "name": "@Nature (nature)",
+      "url": "https://x.com/Nature/status/2136752128324440553"
+     },
+     "published_at": "2026-12-26T10:13:00+01:00"
+    },
+    {
+     "title": "Nature: krátké „pohybové svačiny“ výrazně snižují riziko srdečních chorob a úmrtí",
+     "summary": "Podle Nature mohou krátké dávky pohybu a běžná každodenní aktivita výrazně snížit riziko srdečních onemocnění a úmrtí.",
+     "source": {
+      "name": "@Nature (nature)",
+      "url": "https://x.com/Nature/status/2136823599440789980"
+     },
+     "published_at": "2026-12-26T14:57:01+01:00"
+    },
+    {
+     "title": "Editorial Nature kritizuje AI laboratoře za netransparentnost",
+     "summary": "Eric Topol upozorňuje na editorial časopisu Nature, podle něhož přední AI laboratoře nedodržují vědecké standardy transparentnosti a reprodukovatelnosti.",
+     "source": {
+      "name": "@EricTopol (Eric Topol)",
+      "url": "https://x.com/EricTopol/status/2136888851776082199"
+     },
+     "published_at": "2026-12-26T19:16:18+01:00"
+    },
+    {
+     "title": "Wales: rekordně teplá noc na Štěpána",
+     "summary": "Podle Met Office padl rekord nejvyšší minimální teploty na Štěpána ve Walesu: 12,4 °C v Hawardenu, předchozí rekord 11,6 °C z roku 2011. Rekord překonaly i tři další stanice.",
+     "source": {
+      "name": "@metoffice (Met Office)",
+      "url": "https://x.com/metoffice/status/2136769179365569005"
+     },
+     "published_at": "2026-12-26T11:20:46+01:00"
+    }
+   ]
+  },
+  {
+   "id": "space",
+   "items": [
+    {
+     "title": "Falcon 9 vynesl z Vandenbergu 27 satelitů Starlink",
+     "summary": "SpaceX 26. 12. ve 22:28 UTC vypustila z Vandenberg Space Force Base raketu Falcon 9 s 27 satelity Starlink (mise Starlink 15-21). Podle Spaceflight Now jde o první várku Starlinků na Falconu 9 od konce října.",
+     "source": {
+      "name": "@SpaceflightNow (Spaceflight Now)",
+      "url": "https://x.com/SpaceflightNow/status/2136952315194339417"
+     },
+     "published_at": "2026-12-26T23:28:29+01:00"
+    },
+    {
+     "title": "NASA schválila druhý výstup do volného prostoru na ISS na 27. prosince",
+     "summary": "Vedení NASA dalo zelenou druhému výstupu kvůli údržbě termálního systému, začátek je v neděli 27. 12. v 7:30 EST. Podle CSA vystoupí kanadský astronaut Joshua Kutryk s Anilem Menonem a budou pokračovat ve výměně vadného čerpadlového modulu.",
+     "source": {
+      "name": "@Space_Station (International Space Station)",
+      "url": "https://x.com/Space_Station/status/2136971335666724943"
+     },
+     "published_at": "2026-12-27T00:44:04+01:00"
+    },
+    {
+     "title": "SpaceX u Starbase vylovila mřížková kormidla Boosteru 22",
+     "summary": "Podle NASASpaceflight SpaceX během svátků vylovila z moře u Starbase tři mřížková kormidla a příčnou výztuhu Boosteru 22.",
+     "source": {
+      "name": "@NASASpaceflight (NSF - NASASpaceflight.com)",
+      "url": "https://x.com/NASASpaceflight/status/2136955113612669232"
+     },
+     "published_at": "2026-12-26T23:39:36+01:00"
+    },
+    {
+     "title": "Rusko vypustilo družici včasné výstrahy Kosmos-2626 (EKS/Kupol)",
+     "summary": "Podle astronoma Jonathana McDowella byla katalogizována družice Kosmos-2626 na dráze typu Molnija 1620 × 35 846 km se sklonem 63,8°. Vypustil ji Sojuz-2-1B/Fregat z Plesecku, start odhaduje kolem 3:30 UTC 26. 12.; jde pravděpodobně o družici včasné výstrahy před raketami EKS/Kupol.",
+     "source": {
+      "name": "@planet4589 (Jonathan McDowell)",
+      "url": "https://x.com/planet4589/status/2136929890049916989"
+     },
+     "published_at": "2026-12-26T21:59:22+01:00"
+    },
+    {
+     "title": "Čína vypustila další šestici špionážních družic Yaogan-56",
+     "summary": "Podle Jonathana McDowella odstartovala 26. 12. v 11:40 UTC z Ťiou-čchüanu raketa CZ-4B s dalšími šesti družicemi Yaogan-56 pro elektronické zpravodajství.",
+     "source": {
+      "name": "@planet4589 (Jonathan McDowell)",
+      "url": "https://x.com/planet4589/status/2136870192714273009"
+     },
+     "published_at": "2026-12-26T18:02:09+01:00"
+    }
+   ]
+  },
+  {
+   "id": "aviation",
+   "items": [
+    {
+     "title": "Švédsko a Německo se dohodly na společném vývoji střely Taurus NEO",
+     "summary": "Podle The Aviationist podepsaly Švédsko a Německo memorandum o společném vývoji a nákupu střely Taurus NEO přes OCCAR. Německo a Španělsko zvlášť schválily významné financování.",
+     "source": {
+      "name": "@TheAviationist (The Aviationist)",
+      "url": "https://x.com/TheAviationist/status/2136860560780034452"
+     },
+     "published_at": "2026-12-26T17:23:53+01:00"
+    },
+    {
+     "title": "Druhý prototyp tureckého stíhače Kaan absolvoval první let",
+     "summary": "Prototyp Kaan P1, první postavený blíže sériové konfiguraci, vzlétl poprvé 24. prosince, informuje The Aviationist.",
+     "source": {
+      "name": "@TheAviationist (The Aviationist)",
+      "url": "https://x.com/TheAviationist/status/2136860222199157080"
+     },
+     "published_at": "2026-12-26T17:22:32+01:00"
+    },
+    {
+     "title": "USAF reaktivovalo 394. bombardovací peruť kvůli výcviku na B-21",
+     "summary": "Jednotka na základně Ellsworth pomůže vytvořit výcvikovou jednotku pro bombardéry B-21 Raider, zatímco letectvo připravuje základnu na první operační stroje.",
+     "source": {
+      "name": "@TheAviationist (The Aviationist)",
+      "url": "https://x.com/TheAviationist/status/2136963800293110045"
+     },
+     "published_at": "2026-12-27T00:14:07+01:00"
+    },
+    {
+     "title": "Airbus podle nezávislého počtu dodal 797 letadel, na cíl 870 zbývá 73",
+     "summary": "Podle nezávislého sčítání, které uvádí Airways Magazine, dodal Airbus do 25. prosince 797 letadel; do cíle 870 mu za šest dní zbývá 73.",
+     "source": {
+      "name": "@airwaysmagazine (Airways Magazine)",
+      "url": "https://x.com/airwaysmagazine/status/2136882408611778849"
+     },
+     "published_at": "2026-12-26T18:50:42+01:00"
+    },
+    {
+     "title": "Miami: řídící zrušili vzletové povolení Boeingu 777 Air France, posádka nereagovala na deset výzev",
+     "summary": "Podle AirLive řídící věž v Miami zrušila Boeingu 777 Air France povolení ke vzletu poté, co posádka nereagovala na deset volání.",
+     "source": {
+      "name": "@airlivenet (AIRLIVE)",
+      "url": "https://x.com/airlivenet/status/2136806373207801951"
+     },
+     "published_at": "2026-12-26T13:48:33+01:00"
+    },
+    {
+     "title": "Finsko vyslalo F/A-18 kvůli podezření na narušení vzdušného prostoru ruským letounem",
+     "summary": "Podle AirLive se nad Porvoo podezřelý ruský vojenský letoun dopustil narušení finského vzdušného prostoru, Finsko vyslalo stíhačky F/A-18.",
+     "source": {
+      "name": "@airlivenet (AIRLIVE)",
+      "url": "https://x.com/airlivenet/status/2136761034895450456"
+     },
+     "published_at": "2026-12-26T10:48:24+01:00"
+    },
+    {
+     "title": "Letiště Rzeszów přerušilo provoz po pádu ruského dronu ve východním Polsku",
+     "summary": "Podle AirLive pozastavilo letiště Rzeszów v noci provoz poté, co ve východním Polsku spadl ruský dron, který narušil vzdušný prostor.",
+     "source": {
+      "name": "@airlivenet (AIRLIVE)",
+      "url": "https://x.com/airlivenet/status/2136932146849697900"
+     },
+     "published_at": "2026-12-26T22:08:20+01:00"
+    },
+    {
+     "title": "Pilot Delty vešel v Bostonu do špatného kokpitu, let se zpozdil o téměř tři hodiny",
+     "summary": "Podle AirLive zmatek s pilotem Delta Air Lines, který na Štědrý den v Bostonu vstoupil do jiného letadla, způsobil zpoždění téměř tři hodiny.",
+     "source": {
+      "name": "@airlivenet (AIRLIVE)",
+      "url": "https://x.com/airlivenet/status/2136885658757079297"
+     },
+     "published_at": "2026-12-26T19:03:37+01:00"
+    },
+    {
+     "title": "A380 Singapore Airlines se vrátil do Changi kvůli závadě dvířek podvozku",
+     "summary": "Podle AirLive se A380 Singapore Airlines vrátil na letiště Changi kvůli závadě dvířek podvozku a náhradní letoun pak poškodil cateringový vozík.",
+     "source": {
+      "name": "@airlivenet (AIRLIVE)",
+      "url": "https://x.com/airlivenet/status/2136708225726562444"
+     },
+     "published_at": "2026-12-26T07:18:33+01:00"
+    },
+    {
+     "title": "Norské posádky nových vrtulníků Merlin budou cvičit s Royal Navy",
+     "summary": "Norský personál pro nově objednané protiponorkové vrtulníky Merlin bude cvičit s britskými posádkami na základně RNAS Culdrose, píše The Aviationist.",
+     "source": {
+      "name": "@TheAviationist (The Aviationist)",
+      "url": "https://x.com/TheAviationist/status/2136751724735979990"
+     },
+     "published_at": "2026-12-26T10:11:24+01:00"
+    }
+   ]
+  },
+  {
+   "id": "barca",
+   "items": [
+    {
+     "title": "Laporta se má v Dubaji sejít s Mendesem kvůli budoucnosti Baldeho (spekulace)",
+     "summary": "Podle Fabrizia Romana se prezident Barcelony Joan Laporta sejde s agentem Jorgem Mendesem kvůli budoucnosti Alejandra Baldeho; hráč by preferoval Premier League, zájem mají i italské kluby. Mundo Deportivo naopak tvrdí, že Flick v lednu odchod Baldeho blokuje. Jde o přestupové spekulace, klub nic nepotvrdil.",
+     "source": {
+      "name": "@FabrizioRomano (Fabrizio Romano)",
+      "url": "https://x.com/FabrizioRomano/status/2136820709947011373"
+     },
+     "published_at": "2026-12-26T14:45:32+01:00"
+    },
+    {
+     "title": "Marotta: Barcelona se zajímala o Lautara, Inter ho ale neprodá",
+     "summary": "Prezident Interu Giuseppe Marotta pro Sky podle Fabrizia Romana řekl, že Barcelona kontaktovala Lautara Martíneze i klub, Inter ale dal jasně najevo, že hráč není na prodej.",
+     "source": {
+      "name": "@FabrizioRomano (Fabrizio Romano)",
+      "url": "https://x.com/FabrizioRomano/status/2136800726777213063"
+     },
+     "published_at": "2026-12-26T13:26:07+01:00"
+    }
+   ]
+  },
+  {
+   "id": "spurs",
+   "items": [
+    {
+     "title": "Tottenham porazil na Boxing Day Bournemouth 1:0",
+     "summary": "Spurs vyhráli sváteční zápas Premier League proti Bournemouthu 1:0, potvrdil klub.",
+     "source": {
+      "name": "@SpursOfficial (Tottenham Hotspur)",
+      "url": "https://x.com/SpursOfficial/status/2136868108526649524"
+     },
+     "published_at": "2026-12-26T17:53:52+01:00"
+    },
+    {
+     "title": "De Zerbi: šest domácích zápasů bez porážky musí být pro Tottenham normou",
+     "summary": "Trenér Roberto De Zerbi podle Alasdaira Golda řekl, že domácí série je nejlepší za posledních šest sedm let, ale pro klub jako Tottenham to musí být normální. Chce změnit náladu a posunout tým na jinou úroveň.",
+     "source": {
+      "name": "@AlasdairGold (Alasdair Gold)",
+      "url": "https://x.com/AlasdairGold/status/2136880566658101333"
+     },
+     "published_at": "2026-12-26T18:43:23+01:00"
+    },
+    {
+     "title": "De Zerbi o Marmoushovi: na úroveň Tottenhamu to zatím nestačí",
+     "summary": "Podle Fabrizia Romana De Zerbi řekl, že Marmoush je dobrý kluk a špičkový hráč, ale to, co zatím předvádí, na úroveň Tottenhamu nestačí.",
+     "source": {
+      "name": "@FabrizioRomano (Fabrizio Romano)",
+      "url": "https://x.com/FabrizioRomano/status/2136918502779023588"
+     },
+     "published_at": "2026-12-26T21:14:07+01:00"
+    }
+   ]
+  }
+ ]
+}
