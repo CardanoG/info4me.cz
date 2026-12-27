@@ -3,6 +3,7 @@
 
 import { emptyHiddenSections } from './hidden-pages.mjs';
 import { AI_PAGE } from './ai.mjs';
+import { HISTORIE_PAGE } from './historie.mjs';
 import { longDate, shortDate, dayMonthLong, monthLabel, weekdayLong, itemTimeLabel, pragueParts, weekRangeLong, weekRangeShort } from './format.mjs';
 
 const SITE_URL = 'https://info4me.cz';
@@ -433,6 +434,169 @@ export function renderAiArchivePage({ ctx, weeks }) {
     body,
     noindex: true,
     author: 'Claude',
+    archiveLink: false,
+  });
+}
+
+/** Previous/next day among published articles (newest first). `home` is the prefix to /historie/. */
+function historieDayNav({ articles, article, home }) {
+  const i = articles.findIndex((a) => a.date === article.date);
+  const newer = i > 0 ? articles[i - 1] : null;
+  const older = i >= 0 && i < articles.length - 1 ? articles[i + 1] : null;
+  const link = (a, label) =>
+    a
+      ? `<a href="${home}${a.date}/">${label} <span class="mono">${esc(shortDate(a.date))}</span></a>`
+      : `<span class="muted">${label}</span>`;
+  return `<nav class="day-nav" aria-label="Předchozí a další den">
+    ${link(older, '← Předchozí den')}
+    <a href="${home}archiv/">Archiv</a>
+    ${link(newer, 'Další den →')}
+  </nav>`;
+}
+
+function historieSource(s) {
+  if (s.url) return `<li>${sourceLink(s)}</li>`;
+  return `<li>${esc(s.name)}</li>`;
+}
+
+function historieArticleBody(article) {
+  const facts = article.keyFacts.length
+    ? `<aside class="panel key-facts" aria-labelledby="fakta-h">
+    <h2 id="fakta-h" class="brief-title">Klíčová fakta</h2>
+    <dl class="facts">
+      ${article.keyFacts.map((f) => `<div><dt>${esc(f.label)}</dt><dd>${esc(f.text)}</dd></div>`).join('\n      ')}
+    </dl>
+  </aside>`
+    : '';
+  const sections = article.sections
+    .map((s, i) => {
+      const hid = `s-${i + 1}`;
+      const heading = s.heading ? `<h2 id="${hid}" class="article-h">${esc(s.heading)}</h2>\n    ` : '';
+      const paras = s.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('\n    ');
+      return `<section class="article-section"${s.heading ? ` aria-labelledby="${hid}"` : ''}>
+    ${heading}${paras}
+  </section>`;
+    })
+    .join('\n  ');
+  const sources = article.sources.length
+    ? `<section class="sources" aria-labelledby="zdroje-h">
+    <h2 id="zdroje-h" class="article-h">Zdroje</h2>
+    <ul class="source-list">
+      ${article.sources.map(historieSource).join('\n      ')}
+    </ul>
+  </section>`
+    : '';
+  return `${facts}
+  <article class="article">
+  ${sections}
+  </article>
+  ${sources}`;
+}
+
+/**
+ * Day page of the unlisted /historie/ section: one long-form article. Nothing on the site links here.
+ * @param {object[]} p.articles  valid articles, newest first
+ * @param {object|null} p.article  article to show; null = none published yet
+ * @param {boolean} p.root  true for /historie/ (newest day), false for /historie/YYYY-MM-DD/
+ */
+export function renderHistoriePage({ ctx, articles, article, root }) {
+  const base = root ? '../' : '../../';
+  const home = root ? '' : '../';
+  let heading = '';
+  let body;
+  if (!article) {
+    body = `  ${intro({ eyebrow: esc(HISTORIE_PAGE.eyebrow), title: esc(HISTORIE_PAGE.title), lead: esc(HISTORIE_PAGE.lead) })}
+  <p class="small">Zatím tu nic není.</p>
+  <p><a href="${home}archiv/">Celý archiv</a></p>`;
+  } else {
+    heading = longDate(article.date);
+    const isLatest = article.date === articles[0].date;
+    const dayHeading = heading.toLowerCase();
+    const notice = isLatest
+      ? `<p class="panel s small" role="status" data-fresh-date="${article.date}" data-fresh-when="stale"${article.date < ctx.today ? '' : ' hidden'}>Dnešní článek tu zatím není. Zobrazuji poslední dostupný: ${esc(dayHeading)}.</p>`
+      : `<p class="panel s small" role="status">Archivní článek: ${esc(dayHeading)}. <a href="${home || './'}">Přejít na nejnovější článek</a></p>`;
+    const generated = article.generatedAt ? pragueParts(article.generatedAt).time : '';
+    const reading = article.readingTimeMin ? ` · ${article.readingTimeMin} min čtení` : '';
+    const meta = `<div class="meta">
+    <p class="mono small muted">${esc(article.period)} · ${esc(article.region)} · ${esc(dayMonthLong(article.date))} · <a href="${home}${article.date}/">trvalý odkaz</a></p>
+    <p class="mono small muted">${esc(heading)}${reading}${generated ? ` · vygenerováno ${generated}` : ''}</p>
+  </div>`;
+    body = `  <header class="page-intro article-intro">
+    <div class="stack">
+      <p class="eyebrow">${esc(`${HISTORIE_PAGE.eyebrow} · ${article.period}`)}</p>
+      <h1 class="page-title article-title">${esc(article.title)}</h1>
+    </div>
+    <p class="lead">${esc(article.perex)}</p>
+  </header>
+  ${notice}
+  ${meta}
+  ${historieDayNav({ articles, article, home })}
+  ${historieArticleBody(article)}
+  ${historieDayNav({ articles, article, home })}
+  <p class="small"><a href="${home}archiv/">Celý archiv článků</a></p>`;
+  }
+  const desc = article ? article.perex : HISTORIE_PAGE.lead;
+  return layout({
+    base,
+    title: `${article ? article.title : HISTORIE_PAGE.title}${heading ? ` – ${heading}` : ''} – info4me.cz`,
+    description: desc.length > 200 ? desc.slice(0, 199).trimEnd() + '…' : desc,
+    canonical: '',
+    active: '',
+    ctx,
+    body,
+    noindex: true,
+    author: 'rutina',
+    archiveLink: false,
+  });
+}
+
+/** /historie/archiv/: all published articles, newest first, grouped by month. */
+export function renderHistorieArchivePage({ ctx, articles }) {
+  const groups = [];
+  for (const a of articles) {
+    const label = monthLabel(a.date);
+    let g = groups[groups.length - 1];
+    if (!g || g.label !== label) groups.push((g = { id: `m-${a.date.slice(0, 7)}`, label, rows: [] }));
+    g.rows.push(a);
+  }
+  const count = plural(articles.length, 'článek', 'články', 'článků');
+  const list = groups
+    .map(
+      (g) => `<section class="month" aria-labelledby="${esc(g.id)}">
+    <h2 id="${esc(g.id)}" class="topic-title">${esc(g.label)}</h2>
+    <ul class="alist historie-alist">
+      ${g.rows
+        .map(
+          (a) => `<li><a href="../${a.date}/">
+          <span class="ad mono">${esc(shortDate(a.date))}</span>
+          <span class="hp mono">${esc(a.period)}</span>
+          <span class="aw">${esc(a.title)}</span>
+          <span class="ap muted">${esc(a.perex)}</span>
+        </a></li>`,
+        )
+        .join('\n      ')}
+    </ul>
+  </section>`,
+    )
+    .join('\n  ');
+  const body = `  ${intro({
+    eyebrow: esc(`${HISTORIE_PAGE.eyebrow} · ${count}`),
+    title: esc(`Archiv: ${HISTORIE_PAGE.title}`),
+    lead: articles.length
+      ? 'Každý denní článek zůstává uložený. Vyberte den nebo se vraťte na <a href="../">nejnovější článek</a>.'
+      : 'Zatím tu nic není. Vraťte se na <a href="../">stránku</a>.',
+  })}
+  ${list}`;
+  return layout({
+    base: '../../',
+    title: `Archiv – ${HISTORIE_PAGE.title} – info4me.cz`,
+    description: 'Archiv denních historických článků.',
+    canonical: '',
+    active: '',
+    ctx,
+    body,
+    noindex: true,
+    author: 'rutina',
     archiveLink: false,
   });
 }

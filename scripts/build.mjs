@@ -9,7 +9,8 @@ import { ROOT, loadAllEditions, publicEdition, report } from './lib/editions.mjs
 import { HIDDEN_PAGES, checkHiddenPages, collectHiddenDays } from './lib/hidden-pages.mjs';
 import { todayPrague } from './lib/format.mjs';
 import { loadAllAi, collectAiWeeks, reportAi } from './lib/ai.mjs';
-import { renderEditionPage, renderArchivePage, renderHiddenPage, renderAiWeekPage, renderAiArchivePage, render404 } from './lib/render.mjs';
+import { loadAllHistorie, reportHistorie } from './lib/historie.mjs';
+import { renderEditionPage, renderArchivePage, renderHiddenPage, renderAiWeekPage, renderAiArchivePage, renderHistoriePage, renderHistorieArchivePage, render404 } from './lib/render.mjs';
 
 const args = new Set(process.argv.slice(2));
 const unknown = [...args].filter((a) => a !== '--validate');
@@ -86,10 +87,26 @@ try {
 } catch (e) {
   console.warn(`VAROVÁNÍ AI: stránky /ai/ se nepodařilo sestavit (${e.message}), hlavní web je hotový bez nich.`);
 }
+// Unlisted /historie/ (own data source data/historie, see lib/historie.mjs): newest article, one page per day, archive.
+// Same isolation as /ai/: invalid files are skipped with a warning, pages are rendered before any is written, any
+// exception only drops /historie/. An empty directory is a valid empty section.
+let historieLabel = 'stránka /historie/ nevznikla';
+try {
+  const historie = loadAllHistorie();
+  reportHistorie(historie, { strict: false, log: console.warn });
+  const articles = historie.articles;
+  const pages = new Map([['historie/index.html', renderHistoriePage({ ctx, articles, article: articles[0] ?? null, root: true })]]);
+  for (const article of articles) pages.set(`historie/${article.date}/index.html`, renderHistoriePage({ ctx, articles, article, root: false }));
+  pages.set('historie/archiv/index.html', renderHistorieArchivePage({ ctx, articles }));
+  for (const [rel, html] of pages) write(rel, html);
+  historieLabel = `Historie: článků ${articles.length}`;
+} catch (e) {
+  console.warn(`VAROVÁNÍ Historie: stránky /historie/ se nepodařilo sestavit (${e.message}), hlavní web je hotový bez nich.`);
+}
 write('404.html', render404({ ctx }));
 write('CNAME', 'info4me.cz\n');
 // latest.json is regenerated from the validated data, never copied from the untrusted input file
 write('latest.json', JSON.stringify(publicEdition(editions[0]), null, 2) + '\n');
 
 const label = editions[0].date < today ? `poslední dostupné vydání ${editions[0].date}, dnes je ${today}` : `vydání ${editions[0].date}`;
-console.log(`Hotovo: ${editions.length} vydání, na titulní straně ${label}; ${aiLabel}. Výstup: dist/`);
+console.log(`Hotovo: ${editions.length} vydání, na titulní straně ${label}; ${aiLabel}; ${historieLabel}. Výstup: dist/`);
