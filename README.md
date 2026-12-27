@@ -39,6 +39,18 @@ Dokud nemá žádný den zprávu, je `/ai/` prázdná stránka („Zatím tu nic
 
 Chyba v `data/ai` **nikdy nezablokuje hlavní web**: neplatný soubor (nejde parsovat, špatné `date`, chybí `items`, příliš velký) se při buildu přeskočí s výrazným varováním, vadná položka se vynechá a hlavní stránky vzniknou vždy. `node scripts/validate.mjs --ai` kontroluje jen `data/ai` a každou chybu i varování hlásí kódem 1 (rutina Claude ho spouští před commitem). Obyčejné `node scripts/validate.mjs` (CI) hlásí problémy v `data/ai` jen výpisem a jeho kód závisí jen na `data/editions`.
 
+## Stránka /historie/ (historické články)
+
+Čtvrtá neodkazovaná stránka (`noindex, nofollow`, bez canonical, mimo sitemapu, odnikud na ni nevede odkaz) s jedním dlouhým českým článkem denně o dějinách střední Evropy, především českých zemí, v letech 1200–1750. Má **vlastní zdroj dat** `data/historie/YYYY-MM-DD.json` (jeden článek na den), formát v `schema/historie.schema.json`, návod v `docs/HISTORIE_ROUTINE.md`. Archiv je po **dnech**:
+
+- `/historie/`: nejnovější článek, odkazy na předchozí a další den a na archiv
+- `/historie/YYYY-MM-DD/`: trvalý odkaz jednoho dne
+- `/historie/archiv/`: všechny články od nejnovějšího (datum, období, titulek, perex)
+
+Dokud žádný článek není, je `/historie/` prázdná stránka („Zatím tu nic není.“) s odkazem na archiv a prázdným `/historie/archiv/`; v hlavičce stránek `/historie/` není tlačítko „Archiv“. Obsah z `data/historie` není nikde mimo `dist/historie/`. Logika je v `scripts/lib/historie.mjs` (načtení, validace) a v `renderHistorie*` v `scripts/lib/render.mjs`.
+
+Chyba v `data/historie` **nikdy nezablokuje hlavní web**: neplatný soubor se při buildu přeskočí s varováním, prázdný adresář je v pořádku. `node scripts/validate.mjs --historie` kontroluje jen `data/historie` a každou chybu i varování hlásí kódem 1. Obyčejné `node scripts/validate.mjs` (CI) hlásí problémy v `data/historie` jen výpisem.
+
 ## Stránka /cryptodeck/ (Crypto Deck)
 
 Samostatná neodkazovaná webová aplikace (`noindex`): stolní displej s cenami kryptoměn a widgety. Build jen zkopíruje `static/` do `dist/`. Zdroj je repozitář `CardanoG/crypto-deck`; tady ji neupravovat, jen sem zkopírovat `index.html`, `sw.js`, `manifest.json` a `icon.svg`.
@@ -48,20 +60,24 @@ Samostatná neodkazovaná webová aplikace (`noindex`): stolní displej s cenami
 ```
 data/editions/YYYY-MM-DD.json   vstup: ranní vydání (zapisuje Grokbot), jeden soubor na den
 data/ai/YYYY-MM-DD.json         vstup: AI novinky pro /ai/ (zapisuje rutina Claude), jeden soubor na den
+data/historie/YYYY-MM-DD.json   vstup: denní historický článek pro /historie/, jeden soubor na den
 config/topics.json              seznam a pořadí témat, i skrytých (jediný zdroj pravdy)
 schema/edition.schema.json      kontrakt vstupních dat (vydání)
 schema/ai.schema.json           kontrakt dat pro /ai/
+schema/historie.schema.json     kontrakt dat pro /historie/
 scripts/build.mjs               generátor: data -> dist/
-scripts/validate.mjs            jen validace dat (--ai = jen data/ai, přísně)
+scripts/validate.mjs            jen validace dat (--ai = jen data/ai, --historie = jen data/historie, přísně)
 scripts/serve.mjs               lokální náhled dist/ (jen 127.0.0.1)
 scripts/lib/editions.mjs        načtení, validace a normalizace dat, limity
 scripts/lib/render.mjs          HTML šablony (escapování, CSP)
 scripts/lib/format.mjs          české datum a čas (Europe/Prague)
 scripts/lib/hidden-pages.mjs    neodkazované stránky (/kluby/, /kosmo/): definice a výběr dnů a zpráv ze skrytých témat
 scripts/lib/ai.mjs              stránka /ai/: načtení a validace data/ai, deduplikace URL, ISO týdny
+scripts/lib/historie.mjs        stránka /historie/: načtení a validace data/historie
 templates/assets/               style.css, filter.js (filtr témat), favicon.svg -> dist/assets/
 docs/GROK_ROUTINE.md            návod a prompt pro Grokbota
 docs/AI_ROUTINE.md              návod pro cloudovou rutinu Claude (/ai/)
+docs/HISTORIE_ROUTINE.md        návod pro denní články (/historie/)
 design/canvas/                  původní návrh titulní strany (Claude Design), jen historický podklad
 .github/workflows/deploy.yml    build a nasazení na GitHub Pages
 ```
@@ -79,17 +95,18 @@ design/canvas/                  původní návrh titulní strany (Claude Design)
 Potřebuješ jen Node 20+, žádné npm závislosti.
 
 ```
-node scripts/validate.mjs        # validace data/editions (data/ai jen vypíše)
-node scripts/validate.mjs --ai   # jen data/ai, každý problém = kód 1
-node scripts/build.mjs           # validace + build do dist/ (--validate = jen validace)
+node scripts/validate.mjs              # validace data/editions (data/ai a data/historie jen vypíše)
+node scripts/validate.mjs --ai         # jen data/ai, každý problém = kód 1
+node scripts/validate.mjs --historie   # jen data/historie, každý problém = kód 1
+node scripts/build.mjs                 # validace + build do dist/ (--validate = jen validace)
 node scripts/serve.mjs [port]    # náhled na http://localhost:8080/ (nejdřív build)
 ```
 
-- Nevalidní vydání přeruší build dřív, než se změní `dist/`. Nevalidní soubor v `data/ai` build nepřeruší (viz /ai/ výše).
+- Nevalidní vydání přeruší build dřív, než se změní `dist/`. Nevalidní soubor v `data/ai` ani v `data/historie` build nepřeruší (viz /ai/ a /historie/ výše).
 - Web je čistě textový, bez obrázků a bez síťových kroků při buildu. Neznámá pole v datech (např. `image`) se ignorují.
 - Vzhled: `templates/assets/style.css` (paleta a typografie v `:root`; písma Inter Tight, Manrope a IBM Plex Mono z Google Fonts), HTML v `scripts/lib/render.mjs`. Filtr témat je volitelné vylepšení, bez JS fungují záložky jako kotvy.
 - Po pushi na `main` nasadí `deploy.yml` web na GitHub Pages (v nastavení repozitáře musí být Pages source = „GitHub Actions“). Akce jsou připnuté na commit SHA, aktualizace hlídá Dependabot.
 
 ## Bezpečnost
 
-Data od Groka (a od rutiny Claude v `data/ai`) jsou nedůvěryhodný vstup. Generátor je čte přísně: texty se escapují a čistí od řídicích a neviditelných znaků, odkazy smí být jen absolutní http(s), soubor smí mít nejvýše 1 MB a počty zpráv jsou omezené (viz `scripts/lib/editions.mjs`). Stránky mají Content-Security-Policy v `<meta>` (jen vlastní soubory a Google Fonts, žádné inline skripty). `dist/latest.json` se generuje z ověřených dat, ne kopií vstupu. Build běží s `contents: read`, nasazení má samostatný job s `pages: write` a `id-token: write`. Oprávnění bota viz `docs/GROK_ROUTINE.md`.
+Data od Groka (a data v `data/ai` i `data/historie`) jsou nedůvěryhodný vstup. Generátor je čte přísně: texty se escapují a čistí od řídicích a neviditelných znaků, odkazy smí být jen absolutní http(s), soubor smí mít nejvýše 1 MB a počty zpráv jsou omezené (viz `scripts/lib/editions.mjs`). Stránky mají Content-Security-Policy v `<meta>` (jen vlastní soubory a Google Fonts, žádné inline skripty). `dist/latest.json` se generuje z ověřených dat, ne kopií vstupu. Build běží s `contents: read`, nasazení má samostatný job s `pages: write` a `id-token: write`. Oprávnění bota viz `docs/GROK_ROUTINE.md`.

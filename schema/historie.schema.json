@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://info4me.cz/schema/historie.schema.json",
+  "title": "info4me.cz – denní historický článek (neodkazovaná stránka /historie/)",
+  "description": "Soubor data/historie/YYYY-MM-DD.json, jeden na den, UTF-8 bez BOM, max 1 MB. Jeden dlouhý článek česky o dějinách střední Evropy (především českých zemí) v letech 1200–1750. Pole date MUSÍ odpovídat názvu souboru. Kontrola: node scripts/validate.mjs --historie (každá chyba i varování = kód 1). Build (scripts/build.mjs) je tolerantní a NIKDY kvůli těmto datům neselže: soubor je neplatný a přeskočí se (s varováním), když: název nemá tvar YYYY-MM-DD.json, soubor není běžný soubor nebo je větší než 1 MB, JSON nejde parsovat, chybí/je špatné date, date nesedí s názvem souboru, chybí title/perex/period/region, sections není neprázdné pole, po validaci nezůstane žádný platný oddíl, nebo sources není pole. Vadný oddíl, odstavec, klíčový fakt nebo zdroj se vynechá, delší texty se zkrátí, neplatné generated_at a reading_time_min se ignorují. Texty jsou čistý text (HTML se escapuje, řídicí a neviditelné znaky se odstraní, bílé znaky včetně odřádkování se sloučí do jednoho odstavce). URL zdroje smí být jen absolutní https (max 2048 znaků, bez mezer a řídicích znaků, bez přihlašovacích údajů); neplatná URL se zahodí a zůstane jen název. Neznámá pole se ignorují.",
+  "type": "object",
+  "required": ["date", "generated_at", "title", "perex", "period", "region", "sections", "sources"],
+  "additionalProperties": true,
+  "properties": {
+    "date": {
+      "description": "Kalendářní datum (Europe/Prague), shodné s názvem souboru.",
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "examples": ["2026-12-27"]
+    },
+    "generated_at": {
+      "description": "Okamžik vygenerování souboru, ISO 8601 včetně časové zóny.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "title": {
+      "description": "Český titulek článku.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "perex": {
+      "description": "Úvodní odstavec česky, 1 až 3 věty.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 600
+    },
+    "period": {
+      "description": "Období nebo rok, např. 1348 nebo 1419–1434.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "region": {
+      "description": "Oblast, např. České země nebo Střední Evropa.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "reading_time_min": {
+      "description": "Odhad doby čtení v minutách. Volitelné.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 90
+    },
+    "sections": {
+      "description": "Oddíly článku v pořadí zobrazení. Nejvýše 20. Každý oddíl má neprázdné pole paragraphs a volitelný heading.",
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": { "$ref": "#/$defs/section" }
+    },
+    "key_facts": {
+      "description": "Klíčová fakta nebo body časové osy. Volitelné, nejvýše 12.",
+      "type": "array",
+      "maxItems": 12,
+      "items": { "$ref": "#/$defs/keyFact" }
+    },
+    "sources": {
+      "description": "Zdroje článku. Nejvýše 20. url je volitelné; pokud je uvedeno, musí začínat https://.",
+      "type": "array",
+      "maxItems": 20,
+      "items": { "$ref": "#/$defs/source" }
+    }
+  },
+  "$defs": {
+    "section": {
+      "type": "object",
+      "required": ["paragraphs"],
+      "properties": {
+        "heading": { "description": "Nadpis oddílu. Volitelný.", "type": "string", "minLength": 1, "maxLength": 120 },
+        "paragraphs": {
+          "description": "Odstavce oddílu, každý jako samostatný řetězec. Nejvýše 30, každý max. 2500 znaků.",
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 30,
+          "items": { "type": "string", "minLength": 1, "maxLength": 2500 }
+        }
+      }
+    },
+    "keyFact": {
+      "type": "object",
+      "required": ["label", "text"],
+      "properties": {
+        "label": { "description": "Krátký popisek, např. rok nebo pojem.", "type": "string", "minLength": 1, "maxLength": 60 },
+        "text": { "description": "Jedna až dvě věty.", "type": "string", "minLength": 1, "maxLength": 400 }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "description": "Název zdroje (kniha, edice, instituce).", "type": "string", "minLength": 1, "maxLength": 120 },
+        "url": { "description": "Absolutní https URL. Volitelné.", "type": "string", "format": "uri", "pattern": "^https://", "maxLength": 2048 }
+      }
+    }
+  }
+}
