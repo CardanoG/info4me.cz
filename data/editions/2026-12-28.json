@@ -1,0 +1,902 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T05:35:33+01:00",
+ "headline": {
+  "topic": "reg",
+  "title": "Trump nechá zákon o kontrole vývozu AI čipů do Číny vstoupit v platnost bez podpisu",
+  "summary": "Prezident Trump podle Reuters a FT oznámil, že Export Controls Modernization Act of 2026, který omezuje přístup Číny k AI čipům, nepodepíše, ale nechá ho stát se zákonem bez podpisu. Zákon označil za zbytečný a škodlivý pro vztahy s Čínou; Bílý dům předtím podle Axios varoval, že omezení mohou učinit čínský útok na Tchaj-wan „nevyhnutelným“. Asijské akcie a americké futures na zprávu oslabily.",
+  "sources": [
+   {
+    "name": "@DeItaone (*Walter Bloomberg)",
+    "url": "https://x.com/DeItaone/status/2137313884809687509"
+   },
+   {
+    "name": "@Reuters (Reuters)",
+    "url": "https://x.com/Reuters/status/2137375511726706992"
+   },
+   {
+    "name": "@FT (Financial Times)",
+    "url": "https://x.com/FT/status/2137315632357998995"
+   }
+  ]
+ },
+ "brief": [
+  {
+   "topic": "macro",
+   "text": "Trhy oslabily kvůli zákonu o vývozu čipů do Číny, ropa i zlato zlevnily a Trump označil Fed za největšího nepřítele USA."
+  },
+  {
+   "topic": "reg",
+   "text": "Trump nechá zákon o kontrole vývozu AI čipů do Číny vstoupit v platnost bez podpisu, i když Bílý dům varoval před dopady na Tchaj-wan."
+  },
+  {
+   "topic": "aicorp",
+   "text": "Google omezuje Gemini kvůli riziku prolamování šifrování, Mistral přiznal listopadový bezpečnostní incident a OpenAI tvrdí důkaz slavné matematické domněnky."
+  },
+  {
+   "topic": "aiprax",
+   "text": "V roce 2026 vyšlo 102 otevřených LLM, Microsoft radí hodnotit AI agenty podle celého nastavení a mladí matematici se kvůli AI bojí o kariéru."
+  },
+  {
+   "topic": "ua",
+   "text": "Ukrajina podle zpráv zasáhla letecký závod ve Smolensku, Finsko potvrdilo sestřelení ruské střely Ch-101 a Fico podle zpráv odletěl do Moskvy."
+  },
+  {
+   "topic": "world",
+   "text": "Japonská SMFG míří k převzetí indické Yes Bank, Čína dokončila vyšetřování amerických obchodních bariér a Srbsko má nového prezidenta."
+  },
+  {
+   "topic": "sci",
+   "text": "WHO varuje před další pandemií, WMO hlásí rozšíření systémů včasného varování a vědci popsali bizarního velblouda starého 13 milionů let."
+  }
+ ],
+ "topics": [
+  {
+   "id": "macro",
+   "items": [
+    {
+     "title": "Asijské akcie a americké futures klesly kvůli zákonu o vývozu čipů do Číny",
+     "summary": "Podle FirstSquawk asijské akcie i futures na americké indexy oslabily poté, co Trump dal najevo, že nechá projít zákon zpřísňující vývoz čipů do Číny. Korejský KOSPI ztratil 1,2 %, futures na S&P 500 0,3 % a na Nasdaq 100 0,5 %.",
+     "source": {
+      "name": "@FirstSquawk (First Squawk)",
+      "url": "https://x.com/FirstSquawk/status/2137346375453196704"
+     },
+     "published_at": "2026-12-28T01:34:20+01:00"
+    },
+    {
+     "title": "Ropa zlevnila: Brent kolem 89,89 USD navzdory napětí kolem Hormuzu",
+     "summary": "Podle FirstSquawk Brent klesl o 1 % na 89,89 USD za barel a WTI o 0,9 % na 80,24 USD. Obchodníci podle zprávy zůstávají opatrní i přes pokračující útoky na tankery a rostoucí napětí kolem Hormuzského průlivu.",
+     "source": {
+      "name": "@FirstSquawk (First Squawk)",
+      "url": "https://x.com/FirstSquawk/status/2137338751135404217"
+     },
+     "published_at": "2026-12-28T01:04:02+01:00"
+    },
+    {
+     "title": "Spotové zlato kleslo téměř o 1 % na 3 604 USD za unci",
+     "summary": "FirstSquawk hlásí pokles spotové ceny zlata téměř o 1 % na 3 604,13 USD za trojskou unci na začátku zkráceného svátečního týdne. Bloomberg pokles spojuje s obnovenými geopolitickými střety, které investoři sledují.",
+     "source": {
+      "name": "@FirstSquawk (First Squawk)",
+      "url": "https://x.com/FirstSquawk/status/2137376462797975759"
+     },
+     "published_at": "2026-12-28T03:33:53+01:00"
+    },
+    {
+     "title": "Japonská centrální banka v prosinci řešila inflační dopad slabého jenu",
+     "summary": "Podle Reuters ze souhrnu názorů z prosincového zasedání Bank of Japan vyplývá, že členové rady debatovali o tom, jak slabý jen přispívá k inflaci.",
+     "source": {
+      "name": "@Reuters (Reuters)",
+      "url": "https://x.com/Reuters/status/2137350347731447891"
+     },
+     "published_at": "2026-12-28T01:50:07+01:00"
+    },
+    {
+     "title": "Japonská průmyslová výroba v listopadu vzrostla jen o 0,2 %",
+     "summary": "Podle FirstSquawk vzrostla japonská průmyslová výroba v listopadu meziměsíčně o 0,2 %, zatímco trh čekal 1,4 %. Výrobci očekávají v prosinci růst o 2,4 %; maloobchodní tržby podle stejného zdroje stouply meziročně o 2,2 % (odhad 2,5 %).",
+     "source": {
+      "name": "@FirstSquawk (First Squawk)",
+      "url": "https://x.com/FirstSquawk/status/2137337045836239235"
+     },
+     "published_at": "2026-12-28T00:57:16+01:00"
+    },
+    {
+     "title": "FT: hodnotové akcie na Wall Street porazily růstové nejvíc za desítky let",
+     "summary": "Financial Times uvádí, že hodnotové akcie letos na Wall Street překonaly růstové tituly s největším náskokem za několik desetiletí. Jde o výrazný obrat proti dlouhému období dominance růstových technologických firem.",
+     "source": {
+      "name": "@FT (Financial Times)",
+      "url": "https://x.com/FT/status/2137059153927373310"
+     },
+     "published_at": "2026-12-27T06:33:01+01:00"
+    },
+    {
+     "title": "FT: pojištění dluhu AI firem proti nesplácení je rekordně drahé",
+     "summary": "Podle Financial Times vystoupala cena pojištění dluhu spojeného s AI na rekordní úroveň. Signalizuje to rostoucí obavy investorů z masivního zadlužování kvůli výstavbě AI infrastruktury.",
+     "source": {
+      "name": "@FT (Financial Times)",
+      "url": "https://x.com/FT/status/2137237830099251225"
+     },
+     "published_at": "2026-12-27T18:23:01+01:00"
+    },
+    {
+     "title": "Trump: Fed je největší a nejnebezpečnější nepřítel země",
+     "summary": "Novinář WSJ Nick Timiraos cituje prezidenta Trumpa, podle něhož je „Federální rezervní systém, ne Čína, Rusko ani nikdo jiný“, největším a nejnebezpečnějším nepřítelem USA. Výrok dál vyostřuje Trumpovy útoky na nezávislost centrální banky.",
+     "source": {
+      "name": "@NickTimiraos (Nick Timiraos)",
+      "url": "https://x.com/NickTimiraos/status/2137309178624397707"
+     },
+     "published_at": "2026-12-27T23:06:32+01:00"
+    },
+    {
+     "title": "FT: nové vedení ECB čeká „křtu ohněm“ kvůli dluhu a inflaci",
+     "summary": "FirstSquawk sdílí článek, podle něhož nový prezident Evropské centrální banky čelí hned na začátku těžké zkoušce kvůli vysokému veřejnému zadlužení a inflaci. Podrobnosti článek v příspěvku neuvádí.",
+     "source": {
+      "name": "@FirstSquawk (First Squawk)",
+      "url": "https://x.com/FirstSquawk/status/2137080484782023090"
+     },
+     "published_at": "2026-12-27T07:57:47+01:00"
+    },
+    {
+     "title": "Bloomberg: trh s treasuries se v posledních dnech roku zaměří na zápis z Fedu",
+     "summary": "Podle Bloombergu se americký dluhopisový trh v krátkém svátečním týdnu soustředí na zápis z posledního zasedání Fedu. Obchodování by mělo být před koncem roku slabé.",
+     "source": {
+      "name": "@business (Bloomberg)",
+      "url": "https://x.com/business/status/2137300760941498368"
+     },
+     "published_at": "2026-12-27T22:33:05+01:00"
+    }
+   ]
+  },
+  {
+   "id": "reg",
+   "items": [
+    {
+     "title": "Trump nechá zákon o kontrole vývozu čipů do Číny vstoupit v platnost bez podpisu",
+     "summary": "Podle Reuters (cituje DeItaone) prezident Trump uvedl, že Export Controls Modernization Act of 2026, který omezuje přístup Číny k AI čipům, nepodepíše, ale nechá ho stát se zákonem bez svého podpisu. Zákon označil za zbytečný a varoval, že poškodí vztahy USA s Čínou; trhy reagovaly poklesem.",
+     "source": {
+      "name": "@DeItaone (*Walter Bloomberg)",
+      "url": "https://x.com/DeItaone/status/2137313884809687509"
+     },
+     "published_at": "2026-12-27T23:25:14+01:00"
+    },
+    {
+     "title": "Axios: Bílý dům varoval republikány, že čipový zákon může vyvolat čínský útok na Tchaj-wan",
+     "summary": "Podle Axios (cituje DeItaone) Bílý dům varoval republikánské zákonodárce, že nová omezení vývozu polovodičů by učinila čínský útok na Tchaj-wan „nevyhnutelným“. Varování předcházelo Trumpovu rozhodnutí nechat zákon projít bez podpisu.",
+     "source": {
+      "name": "@DeItaone (*Walter Bloomberg)",
+      "url": "https://x.com/DeItaone/status/2137259400884847077"
+     },
+     "published_at": "2026-12-27T19:48:44+01:00"
+    },
+    {
+     "title": "Evropská komise připomíná právo na odpojení i mimo pracovní dobu",
+     "summary": "Evropská komise ve svátečním příspěvku zdůraznila, že hájí právo zaměstnanců v celé EU na odpojení od pracovní komunikace. Digitální flexibilita podle ní nesmí znamenat neplacené přesčasy ani neustálou dostupnost.",
+     "source": {
+      "name": "@EU_Commission (European Commission)",
+      "url": "https://x.com/EU_Commission/status/2137099705343771122"
+     },
+     "published_at": "2026-12-27T09:14:09+01:00"
+    },
+    {
+     "title": "Von der Leyenová: rok 2026 byl pro obchod EU historický",
+     "summary": "Předsedkyně Komise Ursula von der Leyenová uvedla, že EU v roce 2026 uzavřela velké obchodní dohody po celém světě a čím víc jich podepíše, tím je nezávislejší. Komise chce nyní ukázat, co dohody přinesou průmyslu a lidem.",
+     "source": {
+      "name": "@vonderleyen (Ursula von der Leyen)",
+      "url": "https://x.com/vonderleyen/status/2137118844556849386"
+     },
+     "published_at": "2026-12-27T10:30:12+01:00"
+    },
+    {
+     "title": "Senátorka Warrenová kritizuje ministerstvo spravedlnosti kvůli RealPage",
+     "summary": "Elizabeth Warrenová připomněla, že v roce 2022 zahájila vyšetřování firmy RealPage, obviňované z toho, že pomáhala pronajímatelům zvedat nájmy pomocí AI. Podle ní nechalo Trumpovo ministerstvo spravedlnosti firmu odejít bez finanční sankce.",
+     "source": {
+      "name": "@SenWarren (Elizabeth Warren)",
+      "url": "https://x.com/SenWarren/status/2137255790654140629"
+     },
+     "published_at": "2026-12-27T19:34:23+01:00"
+    },
+    {
+     "title": "Politico: demokraté chtějí jako první krok zvrátit škrty v Medicaidu",
+     "summary": "Šéf demokratů ve Sněmovně Hakeem Jeffries podle Politico uvedl, že zvrácení škrtů v programu Medicaid bude pro demokraty prvním úkolem.",
+     "source": {
+      "name": "@politico (POLITICO)",
+      "url": "https://x.com/politico/status/2137279776758919488"
+     },
+     "published_at": "2026-12-27T21:09:42+01:00"
+    },
+    {
+     "title": "Politico: demokraté míří na pojišťovny kvůli odmítání péče",
+     "summary": "Podle Politico demokraté zesilují tlak na zdravotní pojišťovny kvůli zamítání úhrad péče.",
+     "source": {
+      "name": "@politico (POLITICO)",
+      "url": "https://x.com/politico/status/2137232800130478189"
+     },
+     "published_at": "2026-12-27T18:03:02+01:00"
+    },
+    {
+     "title": "Politico: obranné startupy ze Silicon Valley se bojí, že sázka na Trumpa nevyjde",
+     "summary": "Politico píše, že obranné technologické startupy ze Silicon Valley, které vsadily na Trumpovu administrativu, mají obavy, že se jim tato sázka nemusí vyplatit. Detaily jsou v článku Politico.",
+     "source": {
+      "name": "@politico (POLITICO)",
+      "url": "https://x.com/politico/status/2137156749538812361"
+     },
+     "published_at": "2026-12-27T13:00:50+01:00"
+    }
+   ]
+  },
+  {
+   "id": "aicorp",
+   "items": [
+    {
+     "title": "Google omezí Gemini kvůli riziku prolamování šifrování",
+     "summary": "Podle Reuters (cituje DeItaone) Google DeepMind zavádí u modelů Gemini Carbon a Neon nové pojistky, které mají zabránit jejich použití k prolamování široce používaných šifrovacích systémů. Podle TestingCatalog jde ruku v ruce s aktualizací zásad zakázaného použití.",
+     "source": {
+      "name": "@DeItaone (*Walter Bloomberg)",
+      "url": "https://x.com/DeItaone/status/2137301633490936271"
+     },
+     "published_at": "2026-12-27T22:36:33+01:00"
+    },
+    {
+     "title": "AFP: francouzská Mistral AI v listopadu čelila bezpečnostnímu incidentu",
+     "summary": "Podle Bloombergu, který cituje AFP, utrpěl francouzský AI startup Mistral AI v listopadu „bezpečnostní incident“, který zasáhl některé jeho takzvané sandboxy. Rozsah dopadu příspěvek neuvádí.",
+     "source": {
+      "name": "@business (Bloomberg)",
+      "url": "https://x.com/business/status/2137301511994565099"
+     },
+     "published_at": "2026-12-27T22:36:04+01:00"
+    },
+    {
+     "title": "Greg Brockman (OpenAI) sdílel tvrzený důkaz Birchovy a Swinnerton-Dyerovy domněnky",
+     "summary": "Prezident OpenAI Greg Brockman sdílel „důkaz úplné Birchovy a Swinnerton-Dyerovy domněnky“ včetně související teorie. Podle @kimmonismus jde o práci, kterou OpenAI tiše zveřejnila na GitHubu o Vánocích; jde o jeden ze sedmi Problémů tisíciletí, takže tvrzení zatím čeká na nezávislé ověření matematiky.",
+     "source": {
+      "name": "@gdb (Greg Brockman)",
+      "url": "https://x.com/gdb/status/2137109245749575957"
+     },
+     "published_at": "2026-12-27T09:52:04+01:00"
+    },
+    {
+     "title": "Neoficiálně: interní benchmarky Groku 4.8 řadí model 1,8T na 6. místo",
+     "summary": "Podle TestingCatalog (neověřený únik) dosáhl kandidát Grok 4.8 s 1,8 bilionu parametrů v Artificial Analysis v5.1.1 skóre 56,8 (6. místo), o 22,4 bodu víc než Grok 4.7, a předstihl Gemini 4 Carbon (55,3). Jde o neoficiální údaje.",
+     "source": {
+      "name": "@testingcatalog (🚨 AI News | TestingCatalog)",
+      "url": "https://x.com/testingcatalog/status/2137096617652019669"
+     },
+     "published_at": "2026-12-27T09:01:53+01:00"
+    },
+    {
+     "title": "Anthropic dal organizaci METR zaměstnanecký přístup a kredity za 100 mil. USD",
+     "summary": "Joe Weisenthal (Bloomberg) upozorňuje, že Anthropic poskytl hodnotitelské organizaci METR přístup na úrovni zaměstnance a výpočetní kredity v tržní hodnotě 100 milionů dolarů. Výsledná zpráva podle něj vedla jeden účet k výzvě, aby zasáhli státní regulátoři.",
+     "source": {
+      "name": "@TheStalwart (Joe Weisenthal)",
+      "url": "https://x.com/TheStalwart/status/2137355039224082766"
+     },
+     "published_at": "2026-12-28T02:08:46+01:00"
+    },
+    {
+     "title": "Perplexity zpřístupnila DeepSeek V4.1 Flash a Amazon Ergo 1.0 zdarma do konce ledna",
+     "summary": "Perplexity nabízí programování s modely DeepSeek V4.1 Flash a Amazon Ergo 1.0 zdarma v aplikacích pro Mac a Windows a v Perplexity CLI do 31. ledna. Platící předplatitelé Pro, Max a Enterprise si je mohou zvolit v režimu aplikace.",
+     "source": {
+      "name": "@perplexity_ai (Perplexity)",
+      "url": "https://x.com/perplexity_ai/status/2137306673471742213"
+     },
+     "published_at": "2026-12-27T22:56:34+01:00"
+    },
+    {
+     "title": "Šéf AWS: vlastní Excel v Amazon Quick postavilo 4–5 vývojářů a stovky AI agentů",
+     "summary": "Podle záznamu, který sdílel Rohan Paul, šéf AWS Matt Garman popsal, že Amazon postavil vlastní tabulkový procesor uvnitř Amazon Quick se 4–5 vývojáři a stovkami AI agentů. Za zhruba měsíc byl hotový z 90 %.",
+     "source": {
+      "name": "@rohanpaul_ai (Rohan Paul)",
+      "url": "https://x.com/rohanpaul_ai/status/2137141446381838839"
+     },
+     "published_at": "2026-12-27T12:00:01+01:00"
+    },
+    {
+     "title": "Caixin: hackerský útok s pomocí AI zasáhl přes 50 čínských platebních firem",
+     "summary": "Reuters s odkazem na čínský Caixin informuje, že útok využívající umělou inteligenci zasáhl více než 50 platebních společností v Číně. Další detaily příspěvek neuvádí.",
+     "source": {
+      "name": "@Reuters (Reuters)",
+      "url": "https://x.com/Reuters/status/2137131390407684457"
+     },
+     "published_at": "2026-12-27T11:20:04+01:00"
+    },
+    {
+     "title": "Bloomberg: AI firmy najímají tisíce lidí s kamerami na hlavě k trénování robotů",
+     "summary": "Bloomberg (archivní článek) popisuje, jak AI firmy najímají tisíce pracovníků, kteří nosí kamery na hlavě a rukavice se snímáním pohybu, aby nahrávali práci svých rukou. Data slouží k trénování robotů, kteří je mohou nahradit.",
+     "source": {
+      "name": "@business (Bloomberg)",
+      "url": "https://x.com/business/status/2137357382397079673"
+     },
+     "published_at": "2026-12-28T02:18:04+01:00"
+    }
+   ]
+  },
+  {
+   "id": "aiprax",
+   "items": [
+    {
+     "title": "Sebastian Raschka: v roce 2026 vyšlo 102 LLM s otevřenými váhami",
+     "summary": "Výzkumník Sebastian Raschka spočítal, že v roce 2026 vyšlo 102 velkých jazykových modelů s otevřenými váhami. Slíbil k tomu podrobnější rozbor.",
+     "source": {
+      "name": "@rasbt (Sebastian Raschka)",
+      "url": "https://x.com/rasbt/status/2137203059608416596"
+     },
+     "published_at": "2026-12-27T16:04:51+01:00"
+    },
+    {
+     "title": "Deedy Das nechal roj AI agentů 24 hodin procházet desítky let satelitních snímků",
+     "summary": "Investor Deedy Das popsal experiment, při kterém roj AI agentů přes 24 hodin analyzoval desítky let satelitních snímků. Agenti podle něj našli vznik a zánik měst, o nichž existuje jen málo dokumentace; jde o jeho vlastní popis, ne o recenzovanou studii.",
+     "source": {
+      "name": "@deedydas (Deedy)",
+      "url": "https://x.com/deedydas/status/2137077449053676030"
+     },
+     "published_at": "2026-12-27T07:45:43+01:00"
+    },
+    {
+     "title": "Terence Tao: kvůli AI můžeme být „kognitivně obézní“",
+     "summary": "Matematik Terence Tao podle sdíleného záznamu řekl, že AI je revolucí v poznávání: dříve jsme žili v éře kognitivního nedostatku, teď hrozí, že se budeme přejídat okamžitými odpověďmi AI. Upozorňuje tak na riziko pasivního používání nástrojů.",
+     "source": {
+      "name": "@rohanpaul_ai (Rohan Paul)",
+      "url": "https://x.com/rohanpaul_ai/status/2137152766439240124"
+     },
+     "published_at": "2026-12-27T12:45:00+01:00"
+    },
+    {
+     "title": "Studie Microsoftu: AI agenta posuzujte podle celého nastavení, ne jen modelu",
+     "summary": "Podle shrnutí Rohana Paula nový článek Microsoftu tvrdí, že bezpečnost firemního AI agenta nezávisí jen na silném modelu, ale na celé konfiguraci. Oprávnění agenta by se měla řídit mimo samotného agenta.",
+     "source": {
+      "name": "@rohanpaul_ai (Rohan Paul)",
+      "url": "https://x.com/rohanpaul_ai/status/2137103693874917424"
+     },
+     "published_at": "2026-12-27T09:30:00+01:00"
+    },
+    {
+     "title": "MIT: téměř 70 % mladých matematiků vidí kvůli AI horší vyhlídky v akademii",
+     "summary": "Podle studie MIT, kterou shrnuje Rohan Paul, téměř 70 % z 268 dotázaných matematiků na začátku kariéry uvedlo, že jejich šance zůstat v akademické matematice kvůli rychlému pokroku AI klesly. Debatu o AI v matematice dosud vedli hlavně držitelé Fieldsovy medaile.",
+     "source": {
+      "name": "@rohanpaul_ai (Rohan Paul)",
+      "url": "https://x.com/rohanpaul_ai/status/2137066397259923545"
+     },
+     "published_at": "2026-12-27T07:01:48+01:00"
+    },
+    {
+     "title": "Bloomberg: i správci majetku se kvůli AI bojí o práci",
+     "summary": "Bloomberg (archivní článek) píše, že pracovníci ve správě majetku, jedné z nejpohodlnějších kancelářských profesí, se s pokroky AI cítí nahraditelnější než kdy dřív.",
+     "source": {
+      "name": "@business (Bloomberg)",
+      "url": "https://x.com/business/status/2137292504324079764"
+     },
+     "published_at": "2026-12-27T22:00:16+01:00"
+    },
+    {
+     "title": "Bloomberg: co víme o uhlíkové stopě jednotlivých chatbotů",
+     "summary": "Bloomberg upozorňuje, že AI průmysl většinu údajů o svých emisích nezveřejňuje, a shrnuje, co je známo o klimatickém dopadu chatbotů od Claude po DeepSeek. Článek je z listopadu, Bloomberg ho připomněl znovu.",
+     "source": {
+      "name": "@business (Bloomberg)",
+      "url": "https://x.com/business/status/2137201942761750849"
+     },
+     "published_at": "2026-12-27T16:00:25+01:00"
+    },
+    {
+     "title": "WSJ: novinářka po letech nejasných potíží našla odpověď díky AI",
+     "summary": "Reportérka WSJ Katherine Bindley po letech záhadných symptomů použila AI a podle svého článku konečně získala vysvětlení složitého onemocnění, které lékaři přehlédli. Jde o osobní zkušenost, ne klinickou studii.",
+     "source": {
+      "name": "@WSJ (The Wall Street Journal)",
+      "url": "https://x.com/WSJ/status/2137316852304847353"
+     },
+     "published_at": "2026-12-27T23:37:01+01:00"
+    },
+    {
+     "title": "WIRED: Claude vytváří personalizované widgety na telefon",
+     "summary": "Autor WIRED popisuje, jak si pomocí Claude od Anthropicu vytvořil několik vlastních widgetů. Telefon mu prý připadá méně jako sbírka aplikací a více jako vlastní prostor.",
+     "source": {
+      "name": "@WIRED (WIRED)",
+      "url": "https://x.com/WIRED/status/2137135492172742903"
+     },
+     "published_at": "2026-12-27T11:36:22+01:00"
+    }
+   ]
+  },
+  {
+   "id": "ua",
+   "items": [
+    {
+     "title": "Zelenskyj: při úderu na závod Elektrodetal byla použita i raketa Sapsan",
+     "summary": "Podle Zelenského (cituje OSINTtechnical) Ukrajina při nočním úderu na závod Elektrodetal v Brjanské oblasti použila kromě rakety FP-7 i druhou domácí taktickou balistickou raketu Sapsan. Jde o nový detail k úderu, o kterém jsme psali včera.",
+     "source": {
+      "name": "@Osinttechnical (OSINTtechnical)",
+      "url": "https://x.com/Osinttechnical/status/2137174917447635078"
+     },
+     "published_at": "2026-12-27T14:13:01+01:00"
+    },
+    {
+     "title": "Ukrajinské rakety podle zpráv zasáhly letecký závod ve Smolensku",
+     "summary": "Podle Kyiv Independent ukrajinské síly v noci zaútočily na letecký závod ve Smolensku, který vyrábí řízené střely. Místní hlásili výbuchy; rozsah škod zatím nebyl nezávisle ověřen.",
+     "source": {
+      "name": "@KyivIndependent (The Kyiv Independent)",
+      "url": "https://x.com/KyivIndependent/status/2137340227241099416"
+     },
+     "published_at": "2026-12-28T01:09:54+01:00"
+    },
+    {
+     "title": "Neověřeno: spoluzakladatel Fire Point tvrdí, že v Novorossijsku byla zasažena ruská fregata",
+     "summary": "Denys Štilerman, spoluzakladatel ukrajinského výrobce zbraní Fire Point, tvrdí, že v přístavu Novorossijsk byla zasažena ruská fregata. Rusové ráno hlásili činnost protivzdušné obrany; o jakou loď jde, není známo a zásah zatím nebyl potvrzen.",
+     "source": {
+      "name": "@wartranslated (WarTranslated)",
+      "url": "https://x.com/wartranslated/status/2137118345954500816"
+     },
+     "published_at": "2026-12-27T10:28:14+01:00"
+    },
+    {
+     "title": "Ukrajinské síly podle monitorovacích kanálů zasáhly vojenské stanoviště v Soči",
+     "summary": "Kyiv Independent s odkazem na monitorovací kanály píše, že ukrajinské síly 28. prosince zasáhly vojenské stanoviště v Soči. Jde o nepotvrzené zprávy.",
+     "source": {
+      "name": "@KyivIndependent (The Kyiv Independent)",
+      "url": "https://x.com/KyivIndependent/status/2137385392366326254"
+     },
+     "published_at": "2026-12-28T04:09:22+01:00"
+    },
+    {
+     "title": "Finsko potvrdilo: sestřelilo ruskou střelu Ch-101",
+     "summary": "Podle Kyiv Independent finská policie potvrdila, že neznámý objekt, který finské stíhačky sestřelily 23. prosince, byla ruská řízená střela Ch-101. ISW uvádí, že dostupné důkazy činí neúmyslné narušení finského vzdušného prostoru nepravděpodobným.",
+     "source": {
+      "name": "@KyivIndependent (The Kyiv Independent)",
+      "url": "https://x.com/KyivIndependent/status/2137302043480011030"
+     },
+     "published_at": "2026-12-27T22:38:10+01:00"
+    },
+    {
+     "title": "Slovenský vládní letoun přistál v Moskvě, spekuluje se o schůzce Fico–Putin",
+     "summary": "Podle Kyiv Independent přistál slovenský vládní letoun v Moskvě uprostřed zpráv o neohlášené schůzce premiéra Roberta Fica s Putinem. Lídr opozice Michal Šimečka to označil za ostudu; oficiální potvrzení obsahu cesty příspěvek neuvádí.",
+     "source": {
+      "name": "@KyivIndependent (The Kyiv Independent)",
+      "url": "https://x.com/KyivIndependent/status/2137267151023280167"
+     },
+     "published_at": "2026-12-27T20:19:31+01:00"
+    },
+    {
+     "title": "Putin: Trumpovi důvěřuji, chci rychlý mír na Ukrajině",
+     "summary": "Podle DeItaone Vladimir Putin řekl, že prezidentu Trumpovi důvěřuje a jejich vztah má „určitou chemii“, a vyjádřil naději na rychlý mír. Jde o ruská prohlášení; Ukrajina podle RALee85 už od roku 2025 prosazuje bezpodmínečné příměří na současné frontě, které Rusko odmítá.",
+     "source": {
+      "name": "@DeItaone (*Walter Bloomberg)",
+      "url": "https://x.com/DeItaone/status/2137149633302331430"
+     },
+     "published_at": "2026-12-27T12:32:33+01:00"
+    },
+    {
+     "title": "Zelenskyj: Rusko za týden vypustilo přes 1 750 dronů a 87 raket",
+     "summary": "Podle prezidenta Zelenského Rusko za uplynulý týden navzdory 48 hodinám klidu vypustilo na Ukrajinu přes 1 750 útočných dronů, téměř 1 000 řízených leteckých bomb a 87 raket různých typů, z nichž zhruba polovina byla balistická.",
+     "source": {
+      "name": "@ZelenskyyUa (Volodymyr Zelenskyy / Володимир Зеленський)",
+      "url": "https://x.com/ZelenskyyUa/status/2137111701988216934"
+     },
+     "published_at": "2026-12-27T10:01:50+01:00"
+    },
+    {
+     "title": "Mediazona a BBC identifikovaly přes 300 000 padlých ruských vojáků",
+     "summary": "Podle Kyiv Independent nezávislý ruský web Mediazona ve spolupráci s ruskou službou BBC ověřil jména více než 300 000 ruských vojáků padlých na Ukrajině. Jde o jmenovitě ověřené oběti.",
+     "source": {
+      "name": "@KyivIndependent (The Kyiv Independent)",
+      "url": "https://x.com/KyivIndependent/status/2137117305360327110"
+     },
+     "published_at": "2026-12-27T10:24:05+01:00"
+    },
+    {
+     "title": "Británie zvažuje druhou půjčku Ukrajině krytou výnosy ze zmrazených ruských aktiv",
+     "summary": "Podle FirstSquawk britský premiér Andy Burnham uvedl, že Spojené království zvažuje druhou půjčku Ukrajině krytou výnosy ze zmrazeného ruského státního majetku. Podle Politico Europe Burnham vyzval Evropu k „kreativním řešením“, jak miliardy ze sankcionovaných aktiv uvolnit.",
+     "source": {
+      "name": "@FirstSquawk (First Squawk)",
+      "url": "https://x.com/FirstSquawk/status/2137103520301998434"
+     },
+     "published_at": "2026-12-27T09:29:19+01:00"
+    },
+    {
+     "title": "Belgie chce kupovat motory z vyřazených amerických stíhaček pro ukrajinské F-16",
+     "summary": "Belgický ministr obrany Theo Francken podle NEXTA navrhuje nakupovat motory z vyřazených amerických stíhaček, aby se urychlily opravy ukrajinských F-16. Ukrajinské letouny podle něj trpí nedostatkem náhradních dílů.",
+     "source": {
+      "name": "@nexta_tv (NEXTA)",
+      "url": "https://x.com/nexta_tv/status/2137262239660818625"
+     },
+     "published_at": "2026-12-27T20:00:01+01:00"
+    },
+    {
+     "title": "Ruské útoky za den zabily na Ukrajině 10 lidí, šest regionů bez proudu",
+     "summary": "Podle Kyiv Independent ruské útoky za uplynulý den zabily 10 a zranily 36 lidí po celé Ukrajině. Rusko dál útočilo na energetickou infrastrukturu a šest regionů zůstalo částečně bez elektřiny.",
+     "source": {
+      "name": "@KyivIndependent (The Kyiv Independent)",
+      "url": "https://x.com/KyivIndependent/status/2137126063738122427"
+     },
+     "published_at": "2026-12-27T10:58:54+01:00"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "items": [
+    {
+     "title": "Japonská SMFG má převzít indickou Yes Bank za 74 000 crore rupií",
+     "summary": "Podle The Economic Times se japonská skupina Sumitomo Mitsui Financial Group chystá získat kontrolní podíl v indické soukromé Yes Bank v transakci za zhruba 74 000 crore rupií.",
+     "source": {
+      "name": "@EconomicTimes (Economic Times)",
+      "url": "https://x.com/EconomicTimes/status/2137158788583133530"
+     },
+     "published_at": "2026-12-27T13:08:56+01:00"
+    },
+    {
+     "title": "Čína dokončila vyšetřování amerických obchodních bariér, výsledky drží zpátky",
+     "summary": "Podle DeItaone čínské ministerstvo obchodu dokončilo dvě vyšetřování amerických praktik, které podle Pekingu narušují globální dodavatelské řetězce. Reuters a CNBC uvádějí, že zjištění Čína zatím nezveřejnila, což jí ponechává páku vůči USA.",
+     "source": {
+      "name": "@DeItaone (*Walter Bloomberg)",
+      "url": "https://x.com/DeItaone/status/2137128213033730453"
+     },
+     "published_at": "2026-12-27T11:07:26+01:00"
+    },
+    {
+     "title": "Maybank Singapore zasáhl kyberútok, neoprávněné převody za 227 000 dolarů",
+     "summary": "Podle The Straits Times se singapurská pobočka Maybank stala terčem kybernetického útoku a neoprávněné převody dosáhly celkem 227 000 dolarů.",
+     "source": {
+      "name": "@straits_times (The Straits Times)",
+      "url": "https://x.com/straits_times/status/2137206273607074146"
+     },
+     "published_at": "2026-12-27T16:17:37+01:00"
+    },
+    {
+     "title": "Bloomberg: Čína chce příští rok regulovat kapacity v solárech a bateriích",
+     "summary": "Ekonom Michael Pettis cituje Bloomberg, podle něhož Čína plánuje v příštím roce regulovat výrobní kapacity v solárním a lithium-bateriovém průmyslu, aby omezila „neuspořádanou a iracionální konkurenci“. Pettis vyčkává, zda to něco změní.",
+     "source": {
+      "name": "@michaelxpettis (Michael Pettis)",
+      "url": "https://x.com/michaelxpettis/status/2137070674283995235"
+     },
+     "published_at": "2026-12-27T07:18:48+01:00"
+    },
+    {
+     "title": "Robin Brooks: Francie čelí riziku dluhové krize",
+     "summary": "Ekonom Robin Brooks (názor) píše, že trhy dlouho braly Francii jako náhradu Německa, což je nyní problém, protože zahraniční vlastnictví francouzského dluhu je mnohem vyšší než u jiných zemí. Podle něj výprodej globálních dluhopisů z roku 2026 ještě neskončil.",
+     "source": {
+      "name": "@robin_j_brooks (Robin Brooks)",
+      "url": "https://x.com/robin_j_brooks/status/2137146228005875934"
+     },
+     "published_at": "2026-12-27T12:19:01+01:00"
+    },
+    {
+     "title": "Nikkei: nedostatek pamětí oslabuje čínské výrobce telefonů v Indii",
+     "summary": "Podle Nikkei Asia krize v dodávkách paměťových čipů oslabuje pozici čínských značek smartphonů v Indii. Menší a novější indické značky jako Lava získávají náskok u levných telefonů.",
+     "source": {
+      "name": "@NikkeiAsia (Nikkei Asia)",
+      "url": "https://x.com/NikkeiAsia/status/2137134499615908062"
+     },
+     "published_at": "2026-12-27T11:32:25+01:00"
+    },
+    {
+     "title": "OECD: Řecko poroste v roce 2027 o 2 %, dluh klesl na 141 % HDP",
+     "summary": "Podle hospodářského přehledu OECD má řecké reálné HDP v roce 2027 vzrůst o 2,0 % a veřejný dluh výrazně klesl na 141 % HDP ve 2. čtvrtletí 2026. OECD radí, jak tyto výsledky udržet a posílit odolnost ekonomiky.",
+     "source": {
+      "name": "@OECD (OECD ➡️ Better Policies for Better Lives)",
+      "url": "https://x.com/OECD/status/2137096485502103731"
+     },
+     "published_at": "2026-12-27T09:01:22+01:00"
+    },
+    {
+     "title": "CNBC: rok 2026 poznamenaly katastrofy i geopolitika, pojištěné škody byly mírné",
+     "summary": "CNBC shrnuje, že rok 2026 poznamenalo zemětřesení v Japonsku v červenci, záplavy v Číně a Thajsku i konflikt na Blízkém východě. Pojištěné škody z přírodních katastrof byly podle CNBC relativně mírné.",
+     "source": {
+      "name": "@CNBC (CNBC)",
+      "url": "https://x.com/CNBC/status/2137035764164665776"
+     },
+     "published_at": "2026-12-27T05:00:05+01:00"
+    },
+    {
+     "title": "Srbsko zvolilo prezidentem Radomira Saičiće, von der Leyenová gratuluje",
+     "summary": "Předsedkyně Komise Ursula von der Leyenová pogratulovala Radomiru Saičićovi ke zvolení srbským prezidentem a uvedla, že Srbové potvrdili silný mandát Studentské listiny. Vyzvala k silným demokratickým institucím a svobodným médiím.",
+     "source": {
+      "name": "@vonderleyen (Ursula von der Leyen)",
+      "url": "https://x.com/vonderleyen/status/2137296138340384817"
+     },
+     "published_at": "2026-12-27T22:14:43+01:00"
+    },
+    {
+     "title": "Napětí na Blízkém východě: Izrael zabil vojenského velitele Hizballáhu",
+     "summary": "Podle FirstSquawk napětí v regionu eskalovalo poté, co Izrael v Libanonu zabil vojenského šéfa Hizballáhu; zároveň byly hlášeny útoky Húsíů v Saúdské Arábii, hrozby vůči americké ambasádě v Bagdádu a útoky na dva ropné tankery.",
+     "source": {
+      "name": "@FirstSquawk (First Squawk)",
+      "url": "https://x.com/FirstSquawk/status/2137308618458624054"
+     },
+     "published_at": "2026-12-27T23:04:18+01:00"
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "items": [
+    {
+     "title": "WHO: další pandemie je otázkou kdy, ne zda",
+     "summary": "Světová zdravotnická organizace v novém díle pořadu „Off the Record“ s epidemioložkou Marií Van Kerkhoveovou rozebírá, co musí svět udělat pro připravenost. Odkazuje na COVID-19 i probíhající epidemii eboly v Kongu.",
+     "source": {
+      "name": "@WHO (World Health Organization (WHO))",
+      "url": "https://x.com/WHO/status/2137088603419205650"
+     },
+     "published_at": "2026-12-27T08:30:02+01:00"
+    },
+    {
+     "title": "Eric Topol přezkoumal důkazy o testu Galleri a celotělové MRI",
+     "summary": "Kardiolog Eric Topol upozorňuje, že test Galleri, nedávno schválený FDA, a celotělová MRI jsou populární pro hledání rakoviny u zdravých lidí, kteří si je mohou dovolit. Ve své analýze přezkoumal, co pro jejich používání říkají důkazy.",
+     "source": {
+      "name": "@EricTopol (Eric Topol)",
+      "url": "https://x.com/EricTopol/status/2137274678561636380"
+     },
+     "published_at": "2026-12-27T20:49:26+01:00"
+    },
+    {
+     "title": "Science: objeven bizarní prehistorický velbloud starý 13 milionů let",
+     "summary": "Časopis Science informuje o objevu podivného tvora, který žil před 13 miliony let a podle výzkumníků vypadal děsivě. Jde o vyhynulý druh příbuzný velbloudům.",
+     "source": {
+      "name": "@ScienceMagazine (Science Magazine)",
+      "url": "https://x.com/ScienceMagazine/status/2137224997286318428"
+     },
+     "published_at": "2026-12-27T17:32:01+01:00"
+    },
+    {
+     "title": "New Scientist: kapacita bateriových úložišť má za deset let vzrůst desetkrát",
+     "summary": "Podle New Scientist bateriová úložiště už ve velkém pomáhají vyrovnávat elektrické sítě a ukládat přebytky obnovitelné energie. Globální kapacita má v příštím desetiletí vzrůst desetinásobně.",
+     "source": {
+      "name": "@newscientist (New Scientist)",
+      "url": "https://x.com/newscientist/status/2137177982523322370"
+     },
+     "published_at": "2026-12-27T14:25:12+01:00"
+    },
+    {
+     "title": "Modelování: erupce sopky mohla před 12 900 lety rozpadnout ledový štít",
+     "summary": "Podle New Scientist nové modelování podporuje hypotézu, že sopečná erupce mohla způsobit kolaps ledového štítu a tím velké narušení globálního klimatu zhruba před 12 900 lety.",
+     "source": {
+      "name": "@newscientist (New Scientist)",
+      "url": "https://x.com/newscientist/status/2137116238031593769"
+     },
+     "published_at": "2026-12-27T10:19:51+01:00"
+    },
+    {
+     "title": "eLife: regulační prvky receptoru oxytocinu ovlivňují mozek a sociální chování",
+     "summary": "Studie v eLife, hodnocená jako zásadní, ukazuje, že regulační prvky genu pro receptor oxytocinu řídí jeho expresi specificky v mozku a ovlivňují sociální chování. Recenzenti důkazy označili za přesvědčivé.",
+     "source": {
+      "name": "@eLife (eLife - the journal)",
+      "url": "https://x.com/eLife/status/2137115096966893908"
+     },
+     "published_at": "2026-12-27T10:15:19+01:00"
+    },
+    {
+     "title": "WMO: systémy včasného varování má už 7 z 10 zemí",
+     "summary": "Podle zprávy Světové meteorologické organizace má systémy včasného varování před více hrozbami už 7 z 10 zemí světa, o 143 % víc než před deseti lety. Velké mezery ale podle WMO přetrvávají.",
+     "source": {
+      "name": "@WMO (World Meteorological Organization)",
+      "url": "https://x.com/WMO/status/2137229781347238241"
+     },
+     "published_at": "2026-12-27T17:51:02+01:00"
+    },
+    {
+     "title": "NEJM: individualizovaná vakcína proti melanomu ve studii fáze 3",
+     "summary": "NEJM připomíná, že adjuvantní pembrolizumab riziko návratu melanomu snižuje jen částečně, a představuje výsledky studie fáze 3 s individualizovanou vakcínou podávanou navíc. Konkrétní čísla příspěvek neuvádí.",
+     "source": {
+      "name": "@NEJM (NEJM)",
+      "url": "https://x.com/NEJM/status/2137186786853917137"
+     },
+     "published_at": "2026-12-27T15:00:11+01:00"
+    },
+    {
+     "title": "QJE: výzkum vysvětluje, proč státy zakazují mobily ve školách",
+     "summary": "Ekonom Justin Wolfers sdílí studii Allcott a kol. (2026) publikovanou v Quarterly Journal of Economics o dopadech mobilních telefonů ve školách. Wolfers ji uvádí jako vysvětlení, proč tolik amerických států telefony ve školách zakazuje.",
+     "source": {
+      "name": "@JustinWolfers (Justin Wolfers)",
+      "url": "https://x.com/JustinWolfers/status/2137217465004310921"
+     },
+     "published_at": "2026-12-27T17:02:05+01:00"
+    }
+   ]
+  },
+  {
+   "id": "barca",
+   "items": [
+    {
+     "title": "Barça převezme tři ceny LaLigy na Globe Soccer Awards",
+     "summary": "Podle fanouškovského účtu Tocapilotes převezme FC Barcelona 28. prosince na Globe Soccer Awards tři ceny LaLigy za sezónu 2025/26: Lamine Yamal pro nejlepšího hráče, Hansi Flick pro nejlepšího trenéra a Joan García za nejlepší zákrok sezóny. Klub to v našem okně sám nepotvrdil.",
+     "source": {
+      "name": "@Tocapilotes (TOCAPILOTES)",
+      "url": "https://x.com/Tocapilotes/status/2137199257790648343"
+     },
+     "published_at": "2026-12-27T15:49:44+01:00"
+    },
+    {
+     "title": "Lamine Yamal pracuje na návratu do plné formy",
+     "summary": "Mundo Deportivo uvádí, že Lamine Yamal dál pracuje na tom, aby byl znovu stoprocentně fit. Podle neověřené zprávy fanouškovského účtu El_Basill by se mohl vrátit do tréninku 29. prosince na tréninku otevřeném pro veřejnost.",
+     "source": {
+      "name": "@mundodeportivo (Mundo Deportivo)",
+      "url": "https://x.com/mundodeportivo/status/2137171697174208720"
+     },
+     "published_at": "2026-12-27T14:00:13+01:00"
+    },
+    {
+     "title": "Spekulace: Flick prý zablokoval zimní odchod Baldeho",
+     "summary": "Podle nepotvrzené zprávy (Vipsgnews) Hansi Flick s podporou Joana Laporty zablokoval možný zimní odchod levého obránce Alejandra Baldeho, o kterého se mluvilo v souvislosti s PSG. Jde o přestupovou spekulaci, klub nic nepotvrdil.",
+     "source": {
+      "name": "@Vipsgnews (VipsgNews)",
+      "url": "https://x.com/Vipsgnews/status/2137097627434918365"
+     },
+     "published_at": "2026-12-27T09:05:54+01:00"
+    },
+    {
+     "title": "Josué Caicedo sní o trvalém angažmá v Barceloně",
+     "summary": "Levý obránce Josué Caicedo, hostující v Barça Atlètic, podle 90MinBreaking řekl: „Sním o tom, že v Barceloně zůstanu, a vím, že to dokážu.“ Jeho cílem pro nový rok je zůstat v klubu natrvalo.",
+     "source": {
+      "name": "@90MinBreaking (90MinBreaking_BARCA)",
+      "url": "https://x.com/90MinBreaking/status/2137257875865034964"
+     },
+     "published_at": "2026-12-27T19:42:40+01:00"
+    }
+   ]
+  },
+  {
+   "id": "spurs",
+   "items": [
+    {
+     "title": "Fanoušci zvolili Maddisona hráčem zápasu na Boxing Day",
+     "summary": "Tottenham oznámil, že fanoušci se 42 % hlasů zvolili Jamese Maddisona hráčem zápasu proti Bournemouthu na Boxing Day. Klub zároveň sdílel záběry vítězného momentu.",
+     "source": {
+      "name": "@SpursOfficial (Tottenham Hotspur)",
+      "url": "https://x.com/SpursOfficial/status/2137179201069355087"
+     },
+     "published_at": "2026-12-27T14:30:03+01:00"
+    },
+    {
+     "title": "Alasdair Gold: brankářská situace, Kulusevski a závislost na Maddisonovi",
+     "summary": "Reportér Alasdair Gold rozebírá po zápase na Boxing Day zvláštní situaci s náhradním brankářem, co dělal Kulusevski mimo hřiště, čísla ukazující závislost Spurs na Maddisonovi a neobvyklou bilanci klubu na Boxing Day. Jde o komentář a analýzu.",
+     "source": {
+      "name": "@AlasdairGold (Alasdair Gold)",
+      "url": "https://x.com/AlasdairGold/status/2137103671175287001"
+     },
+     "published_at": "2026-12-27T09:29:55+01:00"
+    },
+    {
+     "title": "Spekulace: Tottenham zvažuje v lednu Codyho Gakpa",
+     "summary": "Podle 433, které cituje účet @Santi_J_FM, se Tottenham zajímá o lednový příchod křídelníka Liverpoolu Codyho Gakpa, aby posílil možnosti trenéra De Zerbiho na křídlech. Gakpo má letos 5 gólů a 6 asistencí v 16 zápasech; jde o nepotvrzenou přestupovou zprávu.",
+     "source": {
+      "name": "@433 (433)",
+      "url": "https://x.com/433/status/2137147201600249894"
+     },
+     "published_at": "2026-12-27T12:22:53+01:00"
+    },
+    {
+     "title": "Spekulace: Kulusevski prý požádal o odchod, zájem mají Atalanta a Řím",
+     "summary": "Italský novinář Luca Cerchione tvrdí, že Dejan Kulusevski požádal Tottenham o uvolnění a zájem mají Atalanta a AS Řím. Spurs by ho podle něj chtěli prodat natrvalo, zatímco italské kluby by ho nyní vzaly jen na hostování; klub nic nepotvrdil.",
+     "source": {
+      "name": "@lucacerchione (Luca Cerchione)",
+      "url": "https://x.com/lucacerchione/status/2137335104716345554"
+     },
+     "published_at": "2026-12-28T00:49:33+01:00"
+    }
+   ]
+  },
+  {
+   "id": "space",
+   "items": [
+    {
+     "title": "Druhý výstup do vesmíru u ISS: vadný čerpací modul odstraněn, náhradní nainstalován",
+     "summary": "NASA potvrdila, že astronauti Anil Menon a Joshua Kutryk (CSA) odpojili vadný čerpací modul z příhradové konstrukce ISS a přesunuli ho do úložné části stanice. Podle Spaceflight Now byl náhradní modul přišroubován v nosníku P1 a byla zapojena první elektrická propojení, což má obnovit funkci chladicího systému.",
+     "source": {
+      "name": "@NASA (NASA)",
+      "url": "https://x.com/NASA/status/2137224373400691034"
+     },
+     "published_at": "2026-12-27T17:29:32+01:00"
+    },
+    {
+     "title": "Rocket Lab uzavřel rok 105. startem Electronu pro tajného zákazníka",
+     "summary": "Rocket Lab ohlásil úspěch mise „The Fast And The Curious“: Electron odstartoval ve 2:56 místního času 28. prosince (13:56 UTC 27. prosince) z Mahie na Novém Zélandu a vynesl jednu družici pro snímkování Země pro důvěrného zákazníka na oběžnou dráhu ve výšce 470 km. Šlo o 105. start Electronu a poslední misi firmy v roce 2026.",
+     "source": {
+      "name": "@RocketLab (Rocket Lab)",
+      "url": "https://x.com/RocketLab/status/2137203489872994586"
+     },
+     "published_at": "2026-12-27T16:06:33+01:00"
+    },
+    {
+     "title": "Bezos: Chci, aby svět měl aspoň dvě firmy jako SpaceX",
+     "summary": "Zakladatel Blue Origin Jeff Bezos podle záznamu sdíleného účtem iam_smx řekl, že obdivuje, co SpaceX dokázala, a chce, aby svět měl „aspoň dvě SpaceX, možná i víc“, protože velká odvětví tvoří mnoho firem. Výrok podle jiného sdíleného příspěvku zazněl při prohlídce továrny s Andrewem Rossem Sorkinem z CNBC.",
+     "source": {
+      "name": "@iam_smx (SMX 🇺🇸)",
+      "url": "https://x.com/iam_smx/status/2137312303330557953"
+     },
+     "published_at": "2026-12-27T23:18:57+01:00"
+    }
+   ]
+  },
+  {
+   "id": "aviation",
+   "items": [
+    {
+     "title": "Boeing 777 Air Canada vypouštěl palivo a odklonil se do St. John’s kvůli zdravotní nouzi",
+     "summary": "Podle AirLive musel Boeing 777 společnosti Air Canada nad Atlantikem vypustit palivo a odklonit se do St. John’s kvůli vážné zdravotní nouzi na palubě.",
+     "source": {
+      "name": "@airlivenet (AIRLIVE)",
+      "url": "https://x.com/airlivenet/status/2137331078356496426"
+     },
+     "published_at": "2026-12-28T00:33:33+01:00"
+    },
+    {
+     "title": "A321 British Airways na Tenerife evakuován na Gatwicku",
+     "summary": "Podle AirLive byl Airbus A321 British Airways mířící na Tenerife evakuován na letišti Gatwick a cestující museli nechat všechny věci na palubě. Příčinu příspěvek neuvádí.",
+     "source": {
+      "name": "@airlivenet (AIRLIVE)",
+      "url": "https://x.com/airlivenet/status/2137207719006269520"
+     },
+     "published_at": "2026-12-27T16:23:22+01:00"
+    },
+    {
+     "title": "Dvěma letadlům easyJet na Štědrý den vypadl interkom a signalizace pásů",
+     "summary": "AirLive píše, že dvě letadla easyJet o Štědrém dnu ztratila palubní interkom a signalizaci zapnutí pásů; posádky podle titulku musely volit mezi restartem systému a „překřikováním kabiny“.",
+     "source": {
+      "name": "@airlivenet (AIRLIVE)",
+      "url": "https://x.com/airlivenet/status/2137081888128790811"
+     },
+     "published_at": "2026-12-27T08:03:21+01:00"
+    },
+    {
+     "title": "Kouř v kokpitu vrátil Boeing 737-900 Delty zpět do Los Angeles",
+     "summary": "Podle AirLive se Boeing 737-900 Delta Air Lines vrátil do Los Angeles několik minut po vzletu kvůli kouři v kokpitu.",
+     "source": {
+      "name": "@airlivenet (AIRLIVE)",
+      "url": "https://x.com/airlivenet/status/2137300890553901513"
+     },
+     "published_at": "2026-12-27T22:33:36+01:00"
+    },
+    {
+     "title": "Posádka Delty hlásí ověřenou téměř srážku A220 nad Kansasem",
+     "summary": "AirLive informuje, že posádka Airbusu A220 Delta Air Lines nahlásila „ověřenou“ téměř srážku s jiným letadlem nad Kansasem. Podrobnosti jsou v článku.",
+     "source": {
+      "name": "@airlivenet (AIRLIVE)",
+      "url": "https://x.com/airlivenet/status/2137323499404333368"
+     },
+     "published_at": "2026-12-28T00:03:26+01:00"
+    },
+    {
+     "title": "Posádce tankeru USAF nad Floridou řekli, ať vypne ADS-B",
+     "summary": "Podle AirLive bylo posádce tankovacího letounu amerického letectva nad Floridou řečeno, aby vypnula transpondér ADS-B, protože je vidět na FlightAware.",
+     "source": {
+      "name": "@airlivenet (AIRLIVE)",
+      "url": "https://x.com/airlivenet/status/2137349902149526010"
+     },
+     "published_at": "2026-12-28T01:48:21+01:00"
+    },
+    {
+     "title": "Výpadek systémů v Německu může zdržet lety z Prahy",
+     "summary": "Letiště Václava Havla Praha upozornilo, že kvůli částečnému výpadku provozních a informačních systémů v Německu může docházet ke zpoždění některých letů. Pražské letiště samo funguje standardně; cestující mají informace ověřit u dopravce.",
+     "source": {
+      "name": "@PragueAirport (Prague Airport)",
+      "url": "https://x.com/PragueAirport/status/2137258199887528421"
+     },
+     "published_at": "2026-12-27T19:43:57+01:00"
+    },
+    {
+     "title": "Middle East Airlines zrušily 36 nedělních letů",
+     "summary": "Podle Airways Magazine zrušila libanonská Middle East Airlines v neděli 36 letů, ale odpoledne provedla spoj z Bejrútu do Dubaje.",
+     "source": {
+      "name": "@airwaysmagazine (Airways Magazine)",
+      "url": "https://x.com/airwaysmagazine/status/2137240060667854939"
+     },
+     "published_at": "2026-12-27T18:31:53+01:00"
+    },
+    {
+     "title": "Portugalsko nařídilo minimální službu: 43 zpátečních letů",
+     "summary": "Podle Airways Magazine portugalský příkaz k zajištění minimálních služeb pokrývá 43 zpátečních letů, z toho devět mezi pevninou a Madeirou.",
+     "source": {
+      "name": "@airwaysmagazine (Airways Magazine)",
+      "url": "https://x.com/airwaysmagazine/status/2137240803286098301"
+     },
+     "published_at": "2026-12-27T18:34:50+01:00"
+    },
+    {
+     "title": "Nikkei: Pákistán naznačuje nákup čínských stíhaček J-35",
+     "summary": "Podle Nikkei Asia Pákistán dává najevo zájem o nákup čínského stealth stíhacího letounu J-35. Dohoda by mohla vyvolat soupeření stealth stíhaček v regionu a rozšířit čínský vývoz zbraní.",
+     "source": {
+      "name": "@NikkeiAsia (Nikkei Asia)",
+      "url": "https://x.com/NikkeiAsia/status/2137157746860409086"
+     },
+     "published_at": "2026-12-27T13:04:47+01:00"
+    }
+   ]
+  }
+ ]
+}
