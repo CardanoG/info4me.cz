@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T06:35:13+01:00",
+  "items": [
+    {
+      "publisher": "Google DeepMind",
+      "title": "Google přidává do Gemini ochranná opatření proti kryptoanalýze",
+      "summary": "Google zavádí do svých nejnovějších modelů Gemini (aktuálně Carbon a Neon) ochranná opatření, která mají zabránit jejich použití k prolamování široce využívaných kryptografických schémat. Společnost také upraví zásady zakázaného použití generativní AI tak, aby výslovně zakazovaly snižování bezpečnosti rozšířené kryptografie. Povolené zůstává například portování kódu na postkvantovou kryptografii, defenzivní bezpečnostní práce, výuka kryptografie a ověřování matematických důkazů. Google přiznává, že ochrany pro dvojí použití mohou způsobit zbytečná odmítnutí, a pracuje na snížení falešných poplachů.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published_at": "2026-12-27T14:50:31Z"
+    }
+  ]
+}
