@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T06:35:15+01:00",
+  "items": [
+    {
+      "publisher": "Amazon",
+      "title": "Amazon Bedrock Managed Agents for OpenAI (preview): spravovaná smyčka agenta Codex na Bedrocku",
+      "summary": "AWS představilo ve verzi preview službu Amazon Bedrock Managed Agents for OpenAI (BMA), která provozuje agentní smyčku Codex od OpenAI jako spravovanou funkci na Amazon Bedrock. Inference a stav relací zůstávají na Bedrocku, zatímco nástroje a příkazy se spouštějí v prostředí, které si zákazník řídí sám, a platí jeho existující identita a oprávnění. Služba spravuje smyčku agenta, trvalé relace (agent může navázat i po několika dnech), zhušťování kontextu, paralelní subagenty, skills a možnost agenta za běhu usměrnit či zrušit. Požadavky se autorizují přes IAM a podepisují SigV4 místo API klíče a lze je zaznamenávat v CloudTrail; API vychází z OpenAI Agents API. Vzdálené MCP nástroje lze volat přes AgentCore gateway.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "published_at": "2026-12-28T17:08:11Z"
+    },
+    {
+      "publisher": "Amazon",
+      "title": "Jak se připravit na konec životnosti foundation modelů na Amazon Bedrock",
+      "summary": "Blog AWS popisuje, jak řešit životní cyklus modelů na Bedrocku (Active, Legacy, End-of-Life), který se liší podle regionu. U modelů uvedených od 7. září 2026 je výpovědní lhůta před koncem životnosti buď 6 měsíců, nebo jen 45 dnů; starší modely mají minimálně 12 měsíců dostupnosti a 6 měsíců v Legacy. Po vyhlášení Legacy je omezen přístup novým zákazníkům a existující zátěže mohou po 15 dnech nečinnosti ztratit přístup. Autoři doporučují mít přehled model × region, držet ID modelu v konfiguraci, mít trvalou evaluační sadu a předem ověřený záložní model.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "published_at": "2026-12-28T16:30:45Z"
+    },
+    {
+      "publisher": "Amazon",
+      "title": "WEX postavil sdílenou MCP bránu s ověřenou identitou na Amazon Bedrock AgentCore",
+      "summary": "AWS Professional Services a firma WEX popisují MCP Gateway postavenou na AgentCore gateway a AgentCore identity. Brána dává zhruba 6 500 zaměstnancům a rostoucímu počtu AI agentů řízený přístup k systémům jako Jira, GitHub a Splunk s ověřením přes Okta, takže každou akci lze přiřadit konkrétní identitě. Volání jménem uživatele běží s jeho vlastními oprávněními a politiky Cedar se vyhodnocují mimo kód agenta. Článek rozebírá architekturu, jedno řízené volání nástroje, onboarding nových služeb a poznatky z produkce.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "published_at": "2026-12-28T18:05:17Z"
+    }
+  ]
+}
