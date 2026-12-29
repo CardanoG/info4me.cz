@@ -1,0 +1,798 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T05:35:09+01:00",
+  "headline": {
+    "topic": "world",
+    "title": "USA provedly „přesný úder“ na Kubu, svět reaguje kritikou",
+    "summary": "Prezident Donald Trump oznámil, že americká armáda provedla „přesný úder“ proti Kubě, po dnech spekulací a přesunů amerických sil v Karibiku. Úder podle Trumpa mířil na kubánské dronové a raketové kapacity, podle CBS (citované @Osinttechnical) šlo o omezenou akci proti skladům dronů v Havaně. Úder odsoudily Čína, Rusko, Mexiko či Francie, EU vyzvala k deeskalaci a demokraté chystají hlasování o válečných pravomocích.",
+    "sources": [
+      {
+        "name": "@FT (Financial Times)",
+        "url": "https://x.com/FT/status/2137451872130637870"
+      },
+      {
+        "name": "@Reuters (Reuters)",
+        "url": "https://x.com/Reuters/status/2137449972337709169"
+      },
+      {
+        "name": "@sentdefender (OSINTdefender)",
+        "url": "https://x.com/sentdefender/status/2137446903008686434"
+      },
+      {
+        "name": "@Osinttechnical (Osint Technical)",
+        "url": "https://x.com/Osinttechnical/status/2137455117171638355"
+      }
+    ]
+  },
+  "brief": [
+    {
+      "topic": "macro",
+      "text": "Úder USA na Kubu krátce zvedl ropu, zlato kleslo až o 1,6 % na 3 581 USD a strategická rezerva ropy USA je na rekordním minimu."
+    },
+    {
+      "topic": "reg",
+      "text": "Demokraté reagují na úder na Kubu hlasováním o válečných pravomocích, EU vyzývá ke zdrženlivosti a slaví dva roky USB-C."
+    },
+    {
+      "topic": "aicorp",
+      "text": "OpenAI umožnilo stavět iPhone aplikace přímo z telefonu, Claude Opus 5.6 podle The Information blokuje práci na tréninku AI."
+    },
+    {
+      "topic": "aiprax",
+      "text": "Unsloth vydal kvantizace Qwen4 35B pro 16 GB RAM a DeepSeek V4.1 Flash končí rok jako druhý nejlepší otevřený agentní model."
+    },
+    {
+      "topic": "ua",
+      "text": "Kyjev varuje před dalším masivním ruským útokem se 70 raketami, Stubb kvůli narušení vzdušného prostoru mluvil s Putinem."
+    },
+    {
+      "topic": "world",
+      "text": "Americký úder na Kubu odsoudily Čína, Mexiko i Austrálie a Trump označil Tchaj-wan za součást Číny."
+    },
+    {
+      "topic": "sci",
+      "text": "Springer Nature je kvůli kybernetickému incidentu několik dní offline a Science přináší studii o zastavené vlně odchodu lidí z Afriky."
+    }
+  ],
+  "topics": [
+    {
+      "id": "macro",
+      "items": [
+        {
+          "title": "Ropa po úderu USA na Kubu nejdřív zdražila, pak ztratila přes dolar",
+          "summary": "Ceny Brentu i americké ropy WTI se podle zprávy @DeItaone během pondělního obchodování obrátily a klesaly o více než 1 dolar za barel. Ráno je přitom vyhnal nahoru americký vojenský úder na Kubu. Trh tak riziko narušení dodávek nakonec vyhodnotil jako malé.",
+          "source": {
+            "name": "@DeItaone (*Walter Bloomberg)",
+            "url": "https://x.com/DeItaone/status/2137568015096926223"
+          },
+          "published_at": "2026-12-28T16:15:03+01:00"
+        },
+        {
+          "title": "Kpler: úder na Kubu má na ropné trhy jen minimální okamžitý dopad",
+          "summary": "Americký úder na Kubu by podle analytické firmy Kpler (citované @FirstSquawk) měl mít jen minimální okamžitý dopad na globální trhy s ropou a ropnými produkty. Ceny ropy ostatně během pondělí původní růst smazaly.",
+          "source": {
+            "name": "@FirstSquawk (First Squawk)",
+            "url": "https://x.com/FirstSquawk/status/2137735754118045718"
+          },
+          "published_at": "2026-12-29T03:21:35+01:00"
+        },
+        {
+          "title": "Zlato klesá třetí týden, spot až o 1,6 % na 3 581 USD",
+          "summary": "Spotové zlato podle @FirstSquawk kleslo až o 1,6 % na 3 581 USD za unci, protože po úderu USA na Kubu posílil dolar. Pokles trvá třetí týden po sobě. Od začátku roku je zlato asi o 17 % níž a míří k nejhoršímu ročnímu výsledku od roku 2013.",
+          "source": {
+            "name": "@FirstSquawk (First Squawk)",
+            "url": "https://x.com/FirstSquawk/status/2137650883152466305"
+          },
+          "published_at": "2026-12-28T21:44:20+01:00"
+        },
+        {
+          "title": "Zásoby americké strategické ropné rezervy jsou na rekordním minimu",
+          "summary": "Zásoby ropy ve strategické ropné rezervě USA (SPR) podle @FirstSquawk minulý týden klesly na 255,7 milionu barelů. Podle Reuters jde o nejnižší úroveň v historii.",
+          "source": {
+            "name": "@FirstSquawk (First Squawk)",
+            "url": "https://x.com/FirstSquawk/status/2137535922673791167"
+          },
+          "published_at": "2026-12-28T14:07:32+01:00"
+        },
+        {
+          "title": "Americké futures v pondělí ráno ztrácely, Nasdaq 100 o 1 %",
+          "summary": "Futures na S&P 500 podle @DeItaone ztrácely 0,5 %, na Nasdaq 100 1 % a na Dow Jones 0,3 %. Podle Bloombergu je srazilo Trumpovo prohlášení, že nezablokuje zákon omezující přístup Číny k AI čipům, a zpráva o úderu na Kubu.",
+          "source": {
+            "name": "@DeItaone (*Walter Bloomberg)",
+            "url": "https://x.com/DeItaone/status/2137474353302491491"
+          },
+          "published_at": "2026-12-28T10:02:52+01:00"
+        },
+        {
+          "title": "Reuters: akcie zaváhaly kvůli čipům, jen je na pětiměsíčním minimu",
+          "summary": "Akcie podle titulku Reuters zaváhaly kvůli obavám spojeným s čipy a japonský jen oslabil na nejnižší úroveň za pět měsíců. Bloomberg souvislost vysvětluje tím, že Trump nezablokuje nový zákon omezující přístup Číny k AI čipům.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2137452253950685558"
+          },
+          "published_at": "2026-12-28T08:35:03+01:00"
+        },
+        {
+          "title": "Nasdaq uzavřel pondělí o 0,34 % níž na 25 101 bodech",
+          "summary": "Index Nasdaq Composite podle neoficiálních údajů (@FirstSquawk) ztratil v pondělí 85,72 bodu, tedy 0,34 %, a uzavřel na 25 101,43 bodu.",
+          "source": {
+            "name": "@FirstSquawk (First Squawk)",
+            "url": "https://x.com/FirstSquawk/status/2137655890853675297"
+          },
+          "published_at": "2026-12-28T22:04:14+01:00"
+        },
+        {
+          "title": "Bitcoin se neudržel nad 50 000 USD",
+          "summary": "Bitcoin se podle Bloombergu neudržel nad hranicí 50 000 dolarů a v pondělí klesal spolu s akciemi. Na chuť k riziku podle agentury doléhají vyhlídky přísnějších amerických omezení vývozu čipů do Číny. Kryptoměny tak dál kopírují náladu na akciových trzích.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2137444199272243215"
+          },
+          "published_at": "2026-12-28T08:03:03+01:00"
+        },
+        {
+          "title": "FT: čínské akcie zasáhl v roce 2026 „brutální“ výprodej technologií",
+          "summary": "Čínské akciové trhy podle Financial Times poznamenal v roce 2026 „naprosto brutální“ výprodej technologických titulů. Článek FT bilancuje rok na čínských burzách.",
+          "source": {
+            "name": "@FT (Financial Times)",
+            "url": "https://x.com/FT/status/2137718002854363219"
+          },
+          "published_at": "2026-12-29T02:11:03+01:00"
+        }
+      ]
+    },
+    {
+      "id": "reg",
+      "items": [
+        {
+          "title": "Jeffries ohlásil na příští týden hlasování Sněmovny o válečných pravomocích kvůli Kubě",
+          "summary": "Předseda demokratů ve Sněmovně reprezentantů Hakeem Jeffries podle Politica oznámil, že příští týden se bude hlasovat o válečných pravomocích v souvislosti s Kubou. Cílem je omezit prezidentovu možnost dalších vojenských akcí bez souhlasu Kongresu. Hlasování přijde v době, kdy se mění složení Kongresu.",
+          "source": {
+            "name": "@politico (POLITICO)",
+            "url": "https://x.com/politico/status/2137647790792560650"
+          },
+          "published_at": "2026-12-28T21:32:03+01:00"
+        },
+        {
+          "title": "Schumer: Kongres nebyl před úderem na Kubu konzultován",
+          "summary": "Šéf demokratů v Senátu Chuck Schumer podle Politica uvedl, že Kongres nebyl před americkým úderem na Kubu konzultován. Spor o to, zda prezident potřebuje souhlas Kongresu, se tak znovu otevírá. Republikánští předáci Johnson a Thune podle Politica chtějí k úderům brífink.",
+          "source": {
+            "name": "@politico (POLITICO)",
+            "url": "https://x.com/politico/status/2137553524493787436"
+          },
+          "published_at": "2026-12-28T15:17:28+01:00"
+        },
+        {
+          "title": "Khanna vyzval k impeachmentu Trumpa kvůli úderu na Kubu",
+          "summary": "Demokratický kongresman Ro Khanna podle Politica vyzval k ústavní žalobě (impeachmentu) prezidenta Trumpa kvůli úderu na Kubu. Jde o politickou výzvu jednoho zákonodárce, nikoli o zahájený proces. Ukazuje ale, jak ostře část demokratů na akci reaguje.",
+          "source": {
+            "name": "@politico (POLITICO)",
+            "url": "https://x.com/politico/status/2137579088042676379"
+          },
+          "published_at": "2026-12-28T16:59:03+01:00"
+        },
+        {
+          "title": "Von der Leyenová: EU vyzývá k maximální zdrženlivosti kolem Kuby",
+          "summary": "Předsedkyně Evropské komise Ursula von der Leyenová napsala, že EU situaci na Kubě po amerických úderech aktivně sleduje. Vyzvala k maximální zdrženlivosti, rychlé deeskalaci a respektu k mezinárodnímu právu včetně Charty OSN. Strany podle ní mají volit diplomacii.",
+          "source": {
+            "name": "@vonderleyen (Ursula von der Leyen)",
+            "url": "https://x.com/vonderleyen/status/2137568952087728273"
+          },
+          "published_at": "2026-12-28T16:18:46+01:00"
+        },
+        {
+          "title": "Dva roky jednotné nabíječky USB-C v EU",
+          "summary": "Evropský parlament připomněl, že 28. prosince uplynuly dva roky od účinnosti unijního zákona o společné nabíječce. Malá elektronická zařízení se v EU musí nabíjet přes USB-C, takže jeden nabíječ stačí pro telefon, tablet i fotoaparát. Pravidlo má snížit elektroodpad a náklady spotřebitelů.",
+          "source": {
+            "name": "@Europarl_EN (European Parliament)",
+            "url": "https://x.com/Europarl_EN/status/2137488732236267813"
+          },
+          "published_at": "2026-12-28T11:00:01+01:00"
+        },
+        {
+          "title": "Politico: snaha EU o vlastní kritické suroviny naráží na odpor místních",
+          "summary": "Plán EU snížit závislost na Číně v kritických surovinách podle Politico Europe naráží na odpor obyvatel proti těžbě. V jednom rumunském městě hlasovalo 98 % voličů pro zablokování navrhovaného hořčíkového dolu. Hořčík je přitom surovina, u které je Evropa silně závislá na Číně.",
+          "source": {
+            "name": "@POLITICOEurope (POLITICOEurope)",
+            "url": "https://x.com/POLITICOEurope/status/2137565079516111114"
+          },
+          "published_at": "2026-12-28T16:03:23+01:00"
+        },
+        {
+          "title": "Výbor Sněmovny pro Čínu: čínské úřady pomáhaly s podvodnými IPO",
+          "summary": "Výběrový výbor Sněmovny reprezentantů pro Čínu podle @FirstSquawk zveřejnil zprávu, podle níž čínské místní vlády a stranické orgány pomáhaly malým firmám s podvodnými primárními emisemi na Nasdaqu a londýnské burze. Zpráva vyvolává otázky dohledu nad čínskými IPO. Jde o tvrzení výboru, ne o soudní rozhodnutí.",
+          "source": {
+            "name": "@FirstSquawk (First Squawk)",
+            "url": "https://x.com/FirstSquawk/status/2137624266795569189"
+          },
+          "published_at": "2026-12-28T19:58:34+01:00"
+        },
+        {
+          "title": "Eleanor Terrett: týden ve znamení nového Kongresu a hacku Coinbase",
+          "summary": "Novinářka Eleanor Terrett ve svém přehledu týdne upozorňuje na výměnu Kongresu a na vánoční hack Coinbase s odhadem 86 milionů dolarů ukradených firemních prostředků. Zmiňuje také Trumpův navrhovaný zákaz remitencí do Somálska. Shrnuje, co sledovat v posledním obchodním týdnu roku.",
+          "source": {
+            "name": "@EleanorTerrett (Eleanor Terrett)",
+            "url": "https://x.com/EleanorTerrett/status/2137561520766689706"
+          },
+          "published_at": "2026-12-28T15:49:15+01:00"
+        }
+      ]
+    },
+    {
+      "id": "aicorp",
+      "items": [
+        {
+          "title": "OpenAI: Codex Cloud umí stavět iPhone aplikace přímo z telefonu",
+          "summary": "OpenAI oznámilo, že v Codex Cloud lze popsat požadovanou iOS aplikaci, sledovat její živý náhled vedle chatu a dál ji upravovat, a to i z mobilu. Nepotřebujete nastavovat Xcode. Greg Brockman z OpenAI napsal, že takto postavil svou první iOS aplikaci z telefonu.",
+          "source": {
+            "name": "@OpenAIDevs (OpenAI Developers)",
+            "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+          },
+          "published_at": "2026-12-28T19:38:40+01:00"
+        },
+        {
+          "title": "The Information: Claude Opus 5.6 blokuje práci spojenou s tréninkem AI",
+          "summary": "Nejnovější model Anthropicu Claude Opus 5.6 podle The Information odmítá širokou škálu úloh souvisejících s tréninkem AI modelů. To frustruje výzkumníky AI bezpečnosti, kteří patřili k nejvěrnějším uživatelům firmy, a někteří prý ruší předplatné. Jde o zprávu média, Anthropic ji v příspěvku nekomentuje.",
+          "source": {
+            "name": "@theinformation (The Information)",
+            "url": "https://x.com/theinformation/status/2137598232507175120"
+          },
+          "published_at": "2026-12-28T18:15:07+01:00"
+        },
+        {
+          "title": "Soud nařídil OpenAI vydat dokumenty ve sporu s Applem o obchodní tajemství",
+          "summary": "Federální soudce podle @testingcatalog nařídil OpenAI, firmě io Products a hardwarovému šéfovi Tang Tanovi, aby do 4. ledna předložili soubory odpovídající 15 dohodnutým hledaným kódovým výrazům. Jde o žalobu Applu kvůli obchodnímu tajemství. Zdrojem je souhrn účtu, nikoli přímo soudní dokument.",
+          "source": {
+            "name": "@testingcatalog (🚨 AI News | TestingCatalog)",
+            "url": "https://x.com/testingcatalog/status/2137656344710631616"
+          },
+          "published_at": "2026-12-28T22:06:02+01:00"
+        },
+        {
+          "title": "Moonshot spustil Kimi K3.2 Flash s kontextem 1 milion tokenů",
+          "summary": "Čínský Moonshot AI zpřístupnil přes API model Kimi K3.2 Flash pro rychlé a levné programování, uvažování a agentní úlohy. Má kontext 1 milion tokenů a nativní vstup obrázků a videa. Cena je 0,30 USD za milion vstupních tokenů a 1,20 USD za milion výstupních.",
+          "source": {
+            "name": "@Kimi_Moonshot (Kimi.ai)",
+            "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682"
+          },
+          "published_at": "2026-12-28T17:03:20+01:00"
+        },
+        {
+          "title": "Intel předvádí AI inferenci na chystané GPU D270",
+          "summary": "Intel uvedl, že jeho chystaná grafická karta GPU D270 vykazuje silný raný výkon na předních AI modelech, zatím je podporováno 10 modelů. Více chce firma ukázat na veletrhu CES 2027.",
+          "source": {
+            "name": "@intel (Intel)",
+            "url": "https://x.com/intel/status/2137654175752397137"
+          },
+          "published_at": "2026-12-28T21:57:25+01:00"
+        },
+        {
+          "title": "Perplexity: kódovací nástroj zpracoval 3 biliony tokenů za 10 dní",
+          "summary": "Šéf Perplexity Aravind Srinivas napsal, že jejich kódovací prostředí (Mac a Windows aplikace a CLI) překročilo 3 biliony tokenů do 10 dnů od spuštění. Podle něj umožňuje snadno přepínat modely, nastavit více běhových strojů a používat i modely s otevřenými vahami. Čísla uvádí sama firma.",
+          "source": {
+            "name": "@AravSrinivas (Aravind Srinivas)",
+            "url": "https://x.com/AravSrinivas/status/2137596350699278678"
+          },
+          "published_at": "2026-12-28T18:07:39+01:00"
+        },
+        {
+          "title": "Spekulace: koupí Anthropic v roce 2027 Salesforce?",
+          "summary": "The Information cituje hlas z oboru, který by nebyl překvapen, kdyby Anthropic sáhl po veřejně obchodované firmě typu ServiceNow nebo Salesforce kvůli jejich datům pro AI agenty. Jde čistě o spekulaci, žádná jednání nejsou potvrzena.",
+          "source": {
+            "name": "@theinformation (The Information)",
+            "url": "https://x.com/theinformation/status/2137685105107693894"
+          },
+          "published_at": "2026-12-29T00:00:19+01:00"
+        },
+        {
+          "title": "Yahoo Finance: Nvidia se sbližuje se SpaceX",
+          "summary": "Yahoo Finance v příspěvku uvádí, že Nvidia „rozbaluje červený koberec“ pro SpaceX, a Brian Sozzi rozebírá, co to znamená. Podrobnosti příspěvek neuvádí, jde o komentář ve videu.",
+          "source": {
+            "name": "@YahooFinance (Yahoo Finance)",
+            "url": "https://x.com/YahooFinance/status/2137577349843489043"
+          },
+          "published_at": "2026-12-28T16:52:09+01:00"
+        }
+      ]
+    },
+    {
+      "id": "aiprax",
+      "items": [
+        {
+          "title": "Unsloth vydal kvantizace Qwen4 35B, které běží na 16 GB RAM",
+          "summary": "Unsloth vydal Dynamic v3.5 kvantizace (GGUF) modelu Qwen4 35B, které podle firmy vedou v benchmarcích Terminal Bench 4.1 a DeepSWE. Délka uvažování se má nejvíce blížit plnému modelu. Model lze spustit na počítači s 16 GB RAM.",
+          "source": {
+            "name": "@UnslothAI (Unsloth AI)",
+            "url": "https://x.com/UnslothAI/status/2137572385423606208"
+          },
+          "published_at": "2026-12-28T16:32:25+01:00"
+        },
+        {
+          "title": "Arena: DeepSeek V4.1 Flash končí rok jako druhý nejlepší otevřený model pro agenty",
+          "summary": "Podle žebříčku Agent Arena Index od @arena je DeepSeek-V4.1-Flash druhým nejlepším modelem s otevřenými vahami s 1 154 body. Medián nákladů na úlohu je jen 0,16 USD. Arena srovnává posun od verze V3.2.",
+          "source": {
+            "name": "@arena (Arena.ai)",
+            "url": "https://x.com/arena/status/2137604327321571584"
+          },
+          "published_at": "2026-12-28T18:39:21+01:00"
+        },
+        {
+          "title": "Google obnovil kvótu Gemini v nástroji Antigravity",
+          "summary": "Google pro vývojáře obnovil kvótu Gemini ve vývojovém nástroji Antigravity, aby ji mohli využít na závěrečný sprint roku. Podle @testingcatalog jde opět o reset pro všechny uživatele. Antigravity je agentní programovací prostředí Googlu.",
+          "source": {
+            "name": "@googledevs (Google for Developers)",
+            "url": "https://x.com/googledevs/status/2137670038207467939"
+          },
+          "published_at": "2026-12-28T23:00:27+01:00"
+        },
+        {
+          "title": "Lenny Rachitsky: dopad AI na klima je převážně dobrá zpráva",
+          "summary": "Lenny Rachitsky po vlastním průzkumu spustil web vysvětlující dopad AI na změnu klimatu. Jeho závěr zní, že jde většinou o dobré zprávy. Jde o autorský pohled, ne o recenzovanou studii.",
+          "source": {
+            "name": "@lennysan (Lenny Rachitsky)",
+            "url": "https://x.com/lennysan/status/2137628796719353892"
+          },
+          "published_at": "2026-12-28T20:16:35+01:00"
+        },
+        {
+          "title": "François Chollet: hluboké učení nakonec nahradí symbolické učení",
+          "summary": "Tvůrce Kerasu François Chollet napsal, že hluboké učení a obecně učení založené na gradientech časem zanikne a nahradí ho symbolické učení. AI by se tím podle něj stala o řády efektivnější v datech i výpočtech. Jde o názor, ne o výsledek výzkumu.",
+          "source": {
+            "name": "@fchollet (François Chollet)",
+            "url": "https://x.com/fchollet/status/2137689281598775704"
+          },
+          "published_at": "2026-12-29T00:16:55+01:00"
+        }
+      ]
+    },
+    {
+      "id": "ua",
+      "items": [
+        {
+          "title": "Zelenskyj: Rusko před druhou fází příměří chystá další masivní útok",
+          "summary": "Prezident Volodymyr Zelenskyj napsal, že druhá fáze příměří se musí uskutečnit, ale Rusko před ní chce provést další masivní útok. Jeho cílem je podle něj nedopustit, aby lidé pocítili skutečnou úlevu. Varování přichází spolu s údaji ukrajinské rozvědky.",
+          "source": {
+            "name": "@ZelenskyyUa (Volodymyr Zelenskyy / Володимир Зеленський)",
+            "url": "https://x.com/ZelenskyyUa/status/2137619553035194605"
+          },
+          "published_at": "2026-12-28T19:39:51+01:00"
+        },
+        {
+          "title": "Sybiha: rozvědka čeká útok s více než 70 raketami a stovkami dronů",
+          "summary": "Ministr zahraničí Andrij Sybiha uvedl, že podle ukrajinské rozvědky Rusko brzy chystá další masivní útok s možným nasazením více než 70 raket a stovek dronů. Ukrajina posílá oficiální nóty OSN, OBSE, Radě Evropy a dalším. Jde o ukrajinské zpravodajské tvrzení.",
+          "source": {
+            "name": "@andrii_sybiha (Andrii Sybiha 🇺🇦)",
+            "url": "https://x.com/andrii_sybiha/status/2137530195904954837"
+          },
+          "published_at": "2026-12-28T13:44:46+01:00"
+        },
+        {
+          "title": "Stubb mluvil s Putinem o ruské střele, která narušila finský vzdušný prostor",
+          "summary": "Finský prezident Alexander Stubb podle @sentdefender uvedl, že s Vladimirem Putinem hovořil o ruské řízené střele Ch-101, která minulý týden narušila finský vzdušný prostor. Finsko střelu dříve sestřelilo. Přímý hovor finského prezidenta s Putinem je neobvyklý.",
+          "source": {
+            "name": "@sentdefender (OSINTdefender)",
+            "url": "https://x.com/sentdefender/status/2137591766693949551"
+          },
+          "published_at": "2026-12-28T17:49:26+01:00"
+        },
+        {
+          "title": "NEXTA: Rusko pohrozilo údery na Polsko a Rumunsko kvůli německým radarům",
+          "summary": "Podle @nexta_tv Rusko pohrozilo vojenskými údery na území Polska a Rumunska. Důvodem mají být německé plány rozmístit v těchto zemích radary dlouhého dosahu ke sledování ruských raket nad Ukrajinou. Zpráva pochází z opozičního média a nebyla nezávisle ověřena.",
+          "source": {
+            "name": "@nexta_tv (NEXTA)",
+            "url": "https://x.com/nexta_tv/status/2137469444918034594"
+          },
+          "published_at": "2026-12-28T09:43:22+01:00"
+        },
+        {
+          "title": "Zelenskyj: Ukrajina má jako 13. země světa vlastní balistické rakety",
+          "summary": "Podle novináře Illii Ponomarenka Zelenskyj uvedl, že Ukrajina se letos stala 13. zemí světa a druhou v Evropě, která má vlastní vyvinuté balistické rakety. Jde o tvrzení prezidenta, technické detaily nezveřejnil.",
+          "source": {
+            "name": "@IAPonomarenko (Illia Ponomarenko 🇺🇦)",
+            "url": "https://x.com/IAPonomarenko/status/2137641138953548001"
+          },
+          "published_at": "2026-12-28T21:05:37+01:00"
+        },
+        {
+          "title": "Výbuchy v Soči a Adleru při útoku raket a dronů na jih Ruska",
+          "summary": "Podle monitorovacího účtu @NOELreports došlo v noci v Soči a Adleru k explozím během raketového a dronového útoku. Zasažena měla být pozice protivzdušné obrany S-300 nebo S-400 se sekundárními výbuchy a možná i systém Pancir-S1. Jde o OSINT zprávu, oficiálně nepotvrzenou.",
+          "source": {
+            "name": "@NOELreports (NOELREPORTS 🇪🇺 🇺🇦)",
+            "url": "https://x.com/NOELreports/status/2137475517217468652"
+          },
+          "published_at": "2026-12-28T10:07:30+01:00"
+        },
+        {
+          "title": "Hlášen výbuch ukrajinského námořního dronu v přístavu Jevpatorija",
+          "summary": "Ukrajinský bezposádkový člun podle @NOELreports explodoval u mola v přístavu Jevpatorija na okupovaném Krymu. Obyvatelé hlásili dva silné výbuchy v 8:17 a 8:32 a kouř. Zpráva není oficiálně potvrzena.",
+          "source": {
+            "name": "@NOELreports (NOELREPORTS 🇪🇺 🇺🇦)",
+            "url": "https://x.com/NOELreports/status/2137575976397590865"
+          },
+          "published_at": "2026-12-28T16:46:41+01:00"
+        },
+        {
+          "title": "Ministerstvo obrany: drony letos vyřadily přes 401 000 ruských vojáků",
+          "summary": "Ukrajinské ministerstvo obrany tvrdí, že operátoři dronů od začátku roku 2026 zabili nebo zranili více než 401 000 ruských vojáků. Nejhorším měsícem roku pro ruskou pěchotu byl podle něj listopad. Jde o údaje jedné strany konfliktu.",
+          "source": {
+            "name": "@DefenceU (Defense of Ukraine)",
+            "url": "https://x.com/DefenceU/status/2137544094339727827"
+          },
+          "published_at": "2026-12-28T14:40:00+01:00"
+        },
+        {
+          "title": "Ukrajina sleduje dění na Kubě, na ostrově je asi 300 Ukrajinců",
+          "summary": "Ukrajinské ministerstvo zahraničí uvedlo, že situaci kolem Kuby pozorně sleduje a je v kontaktu s partnery. Na Kubě je podle konzulárního odboru asi tři sta ukrajinských občanů. Politico Europe píše, že Kyjev se obává, aby úder na Kubu neodvedl pozornost USA od války.",
+          "source": {
+            "name": "@MFA_Ukraine (MFA of Ukraine 🇺🇦)",
+            "url": "https://x.com/MFA_Ukraine/status/2137539727406297237"
+          },
+          "published_at": "2026-12-28T14:22:39+01:00"
+        },
+        {
+          "title": "Tusk odmítl Ficův výrok, že EU a Rusko se navzájem potřebují",
+          "summary": "Slovenský premiér Robert Fico prohlásil, že EU a Rusko se navzájem potřebují. Polský premiér Donald Tusk mu podle @nexta_tv odpověděl na X, že názor, že EU potřebuje Rusko a Rusko EU, je jen Ficův.",
+          "source": {
+            "name": "@nexta_tv (NEXTA)",
+            "url": "https://x.com/nexta_tv/status/2137641869639045469"
+          },
+          "published_at": "2026-12-28T21:08:31+01:00"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "Mexiko se postavilo proti americkému útoku na Kubu",
+          "summary": "Mexická prezidentka Claudia Sheinbaumová podle Bloombergu vyjádřila „pevný nesouhlas“ s americkým útokem na Kubu a vyzvala k zastavení dalších vojenských akcí. Mexiko bude ostrovu dál posílat humanitární pomoc. V Mexico City podle Reuters stovky lidí protestovaly proti americkým hrozbám.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2137579566377918782"
+          },
+          "published_at": "2026-12-28T17:00:57+01:00"
+        },
+        {
+          "title": "Čína odsoudila americké údery na Kubu",
+          "summary": "Čína podle Reuters (přes @DeItaone) ostře odsoudila americké vojenské údery na Kubu a požaduje jejich okamžité zastavení. Peking obvinil Washington z porušení mezinárodního práva. Podobně reagovaly Rusko, Turecko či Jihoafrická republika.",
+          "source": {
+            "name": "@DeItaone (*Walter Bloomberg)",
+            "url": "https://x.com/DeItaone/status/2137508359804755991"
+          },
+          "published_at": "2026-12-28T12:18:00+01:00"
+        },
+        {
+          "title": "Albanese se připojil ke kritice amerického úderu na Kubu",
+          "summary": "Australský premiér Anthony Albanese se podle Bloombergu připojil k rostoucí mezinárodní kritice amerických náletů na námořní loděnici na Kubě. Kriticky se vyjádřil i francouzský prezident Macron, podle něhož byly údery porušením mezinárodního práva.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2137687301794697627"
+          },
+          "published_at": "2026-12-29T00:09:03+01:00"
+        },
+        {
+          "title": "Reuters: Trump na sociální síti označil Tchaj-wan za součást Číny",
+          "summary": "Prezident Donald Trump podle Reuters v příspěvku na sociální síti označil Tchaj-wan za součást Číny. Podle WSJ zároveň prohlásil, že čínský útok na Tchaj-wan je nevyhnutelný, což je odklon od desítek let americké politiky. Výroky padly při kritice nových omezení vývozu čipů do Číny.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2137454784017842449"
+          },
+          "published_at": "2026-12-28T08:45:07+01:00"
+        },
+        {
+          "title": "Ropa klesá, USA tlačí na přímé rozhovory s Íránem",
+          "summary": "Ceny ropy podle Reuters klesají, protože americká snaha o přímé rozhovory s Íránem snižuje napětí na Blízkém východě. Brent byl podle @FirstSquawk kolem 90,15 USD za barel.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2137420833530228750"
+          },
+          "published_at": "2026-12-28T06:30:12+01:00"
+        },
+        {
+          "title": "FT: Čína brzdí výdaje na infrastrukturu",
+          "summary": "Čína podle Financial Times brzdí výdaje na infrastrukturu, které v minulých letech prudce rostly. Podrobnosti jsou v článku FT.",
+          "source": {
+            "name": "@FT (Financial Times)",
+            "url": "https://x.com/FT/status/2137422795143274622"
+          },
+          "published_at": "2026-12-28T06:38:00+01:00"
+        },
+        {
+          "title": "Setser: USA jsou těsně před 50% cly na kanadská auta",
+          "summary": "Ekonom Brad Setser upozorňuje, že USA jsou těsně před zavedením 50% cel na kanadská auta a už mají 25% cla (po odečtení amerického podílu) na dovoz z Mexika a Kanady. Podle něj by mělo mít přednost vyřešení obchodu uvnitř Severní Ameriky. Jde o komentář ekonoma.",
+          "source": {
+            "name": "@Brad_Setser (Brad Setser)",
+            "url": "https://x.com/Brad_Setser/status/2137721708958093520"
+          },
+          "published_at": "2026-12-29T02:25:47+01:00"
+        }
+      ]
+    },
+    {
+      "id": "sci",
+      "items": [
+        {
+          "title": "Springer Nature je několik dní offline kvůli kybernetickému incidentu",
+          "summary": "Miliony vědeckých článků jsou podle Science nedostupné od 24. prosince, kdy vydavatel Springer Nature odpojil web kvůli vyšetřování kybernetického incidentu. Eric Topol upozornil, že časopisy Nature jsou nedostupné už přes pět dní. Výpadek komplikuje práci vědců po celém světě.",
+          "source": {
+            "name": "@NewsfromScience (News from Science)",
+            "url": "https://x.com/NewsfromScience/status/2137652313464397973"
+          },
+          "published_at": "2026-12-28T21:50:01+01:00"
+        },
+        {
+          "title": "Kamenné nástroje z Ománu ukazují „zastavenou“ vlnu odchodu z Afriky",
+          "summary": "Kamenné nástroje ze tří lokalit na jihu Ománu podle nové studie v Science naznačují, že vlna šíření lidí z Afriky před 100 000 lety se zastavila. Nález doplňuje obraz o tom, jak a kdy moderní lidé opouštěli Afriku.",
+          "source": {
+            "name": "@ScienceMagazine (Science Magazine)",
+            "url": "https://x.com/ScienceMagazine/status/2137423052111581467"
+          },
+          "published_at": "2026-12-28T06:39:01+01:00"
+        },
+        {
+          "title": "Krátký kontakt se zdravým korálem pomohl vybělenému korálu",
+          "summary": "Vědci podle Science ukázali, že krátký fyzický kontakt zdravého a vybělého korálu může vybělenému korálu vrátit symbiotické řasy a vést k jeho úplnému zotavení. Může to pomoci při obnově útesů poškozených oteplováním.",
+          "source": {
+            "name": "@ScienceMagazine (Science Magazine)",
+            "url": "https://x.com/ScienceMagazine/status/2137472691422536017"
+          },
+          "published_at": "2026-12-28T09:56:16+01:00"
+        },
+        {
+          "title": "Jedno cvičení matek mění složení mateřského mléka",
+          "summary": "Jedna dávka středně intenzivního cvičení u čerstvých matek podle studie zmíněné Science zvyšuje počet malých extracelulárních váčků v mateřském mléce. Ty nesou molekuly spojené s metabolismem novorozenců.",
+          "source": {
+            "name": "@ScienceMagazine (Science Magazine)",
+            "url": "https://x.com/ScienceMagazine/status/2137445953573388617"
+          },
+          "published_at": "2026-12-28T08:10:01+01:00"
+        },
+        {
+          "title": "DNA „čárové kódy“ má zapsáno už téměř 1,7 milionu živočišných druhů",
+          "summary": "Digitální registr podle New Scientist obsahuje DNA čárové kódy téměř 1,7 milionu živočišných druhů. Část vědců to považuje za klíčové pro sledování úbytku biodiverzity kvůli klimatu a lidské činnosti.",
+          "source": {
+            "name": "@newscientist (New Scientist)",
+            "url": "https://x.com/newscientist/status/2137522434261631055"
+          },
+          "published_at": "2026-12-28T13:13:56+01:00"
+        },
+        {
+          "title": "Lékaři s vyšší záchytností adenomů snižují výskyt rakoviny tlustého střeva",
+          "summary": "Podle studie v Annals of Internal Medicine, na kterou upozornil Eric Topol, měli nejnižší výskyt rakoviny tlustého střeva pacienti gastroenterologů s nejvyšší mírou záchytu adenomů při kolonoskopii. Studie sledovala přes 137 000 pacientů zhruba devět let.",
+          "source": {
+            "name": "@EricTopol (Eric Topol)",
+            "url": "https://x.com/EricTopol/status/2137674329274126541"
+          },
+          "published_at": "2026-12-28T23:17:30+01:00"
+        },
+        {
+          "title": "Scientific American: ozvěny možné detekce temné hmoty",
+          "summary": "Scientific American připomíná, že největší experiment hledající temnou hmotu v září překvapil možnou detekcí. Vědecká komunita stále řeší, zda šlo opravdu o temnou hmotu. Jde o rozbor, ne o nový výsledek.",
+          "source": {
+            "name": "@sciam (Scientific American)",
+            "url": "https://x.com/sciam/status/2137534079163642165"
+          },
+          "published_at": "2026-12-28T14:00:12+01:00"
+        },
+        {
+          "title": "Drobný mořský plankton má možná vnitřní subjektivní prožitky",
+          "summary": "Scientific American rozebírá výzkum naznačující, že drobný mořský plankton může mít vnitřní subjektivní zkušenosti. Jde o přehledový článek o otevřené vědecké otázce, ne o jednoznačný závěr.",
+          "source": {
+            "name": "@sciam (Scientific American)",
+            "url": "https://x.com/sciam/status/2137503911099453626"
+          },
+          "published_at": "2026-12-28T12:00:19+01:00"
+        }
+      ]
+    },
+    {
+      "id": "barca",
+      "items": [
+        {
+          "title": "Lamine Yamal nejlepším hráčem LaLigy 2025/26",
+          "summary": "FC Barcelona oznámila, že Lamine Yamal byl vyhlášen nejlepším hráčem LaLigy za sezonu 2025/26. Jde o oficiální ocenění ligy.",
+          "source": {
+            "name": "@FCBarcelona (FC Barcelona)",
+            "url": "https://x.com/FCBarcelona/status/2137581410764644706"
+          },
+          "published_at": "2026-12-28T17:08:17+01:00"
+        },
+        {
+          "title": "Flick nejlepším trenérem, Joan García autorem nejlepšího zákroku LaLigy",
+          "summary": "Hansi Flick získal cenu LaLigy pro nejlepšího trenéra a brankář Joan García za nejlepší zákrok sezony 2025/26. Trofeje za ně převzal prezident Joan Laporta.",
+          "source": {
+            "name": "@FCBarcelona (FC Barcelona)",
+            "url": "https://x.com/FCBarcelona/status/2137587920596861439"
+          },
+          "published_at": "2026-12-28T17:34:09+01:00"
+        },
+        {
+          "title": "Yamal vyhrál cenu pro nejlepšího hráče na Globe Soccer Awards",
+          "summary": "Lamine Yamal získal cenu pro nejlepšího hráče na Globe Soccer Awards 2026, oznámila Barcelona. Je to další z řady individuálních ocenění pro mladého křídelníka.",
+          "source": {
+            "name": "@FCBarcelona (FC Barcelona)",
+            "url": "https://x.com/FCBarcelona/status/2137620621420806249"
+          },
+          "published_at": "2026-12-28T19:44:05+01:00"
+        },
+        {
+          "title": "Pau Cubarsí nejlepším nastupujícím hráčem Globe Soccer Awards",
+          "summary": "Obránce Pau Cubarsí získal na Globe Soccer Awards 2026 cenu pro nejlepšího nastupujícího hráče, oznámil klub.",
+          "source": {
+            "name": "@FCBarcelona (FC Barcelona)",
+            "url": "https://x.com/FCBarcelona/status/2137607700791923066"
+          },
+          "published_at": "2026-12-28T18:52:45+01:00"
+        },
+        {
+          "title": "Mendes: Balde v Barceloně zůstává",
+          "summary": "Agent Alejandra Baldeho Jorge Mendes podle Fabrizia Romana prohlásil, že Balde v Barceloně zůstává. Schůzka s klubem proběhla v Dubaji. Jde o vyjádření agenta, klub to v příspěvku nepotvrdil.",
+          "source": {
+            "name": "@FabrizioRomano (Fabrizio Romano)",
+            "url": "https://x.com/FabrizioRomano/status/2137568429385150723"
+          },
+          "published_at": "2026-12-28T16:16:42+01:00"
+        }
+      ]
+    },
+    {
+      "id": "spurs",
+      "items": [
+        {
+          "title": "De Zerbi představil novinky v kádru před domácím zápasem s Brightonem",
+          "summary": "Tottenham zveřejnil týmové novinky od trenéra Roberta De Zerbiho před domácím ligovým zápasem s Brightonem. Podrobnosti jsou v odkazovaném článku klubu.",
+          "source": {
+            "name": "@SpursOfficial (Tottenham Hotspur)",
+            "url": "https://x.com/SpursOfficial/status/2137548038134542741"
+          },
+          "published_at": "2026-12-28T14:55:40+01:00"
+        },
+        {
+          "title": "De Zerbi: Omar Marmoush je zpět v kádru",
+          "summary": "Podle Alasdaira Golda De Zerbi potvrdil, že Omar Marmoush je zpět v kádru. Trenér zdůraznil, že mu řekl totéž co novinářům a pracuje pro klub.",
+          "source": {
+            "name": "@AlasdairGold (Alasdair Gold)",
+            "url": "https://x.com/AlasdairGold/status/2137547953573089519"
+          },
+          "published_at": "2026-12-28T14:55:20+01:00"
+        },
+        {
+          "title": "De Zerbi o Maddisonovi: zlepšuje se, ale vytížení je riziko",
+          "summary": "De Zerbi podle Alasdaira Golda řekl, že James Maddison se zlepšuje, ale je třeba vyvažovat pravidelné nasazení s rizikem nového zranění při více zápasech týdně.",
+          "source": {
+            "name": "@AlasdairGold (Alasdair Gold)",
+            "url": "https://x.com/AlasdairGold/status/2137555330938622270"
+          },
+          "published_at": "2026-12-28T15:24:39+01:00"
+        },
+        {
+          "title": "Romano: Alfie Dorrington chce v lednu odejít",
+          "summary": "Obránce Tottenhamu Alfie Dorrington podle Fabrizia Romana podepsal s novou agenturou StormSportsX a v lednu má odejít. Zvažuje přestup nebo hostování. Jde o neoficiální zprávu, klub ji nepotvrdil.",
+          "source": {
+            "name": "@FabrizioRomano (Fabrizio Romano)",
+            "url": "https://x.com/FabrizioRomano/status/2137627476121596324"
+          },
+          "published_at": "2026-12-28T20:11:20+01:00"
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "items": [
+        {
+          "title": "Raketa Artemis III v „short stack“ verzi dorazila na rampu 39B",
+          "summary": "Po desetihodinové cestě z montážní haly VAB v Kennedyho středisku dorazila raketa SLS pro Artemis III na rampu 39B, uvedla NASA. Sestava bez horního stupně podstoupí tankovací test.",
+          "source": {
+            "name": "@NASAArtemis (NASA Artemis)",
+            "url": "https://x.com/NASAArtemis/status/2137695568709210325"
+          },
+          "published_at": "2026-12-29T00:41:54+01:00"
+        },
+        {
+          "title": "Test má prověřit nové těsnění proti únikům vodíku",
+          "summary": "Podle NASASpaceflight je klíčovou částí testu přepracované těsnění v pupečníku TSMU. Cílem je zabránit únikům vodíku, které zdržely mise Artemis I a II.",
+          "source": {
+            "name": "@NASASpaceflight (NSF - NASASpaceflight.com)",
+            "url": "https://x.com/NASASpaceflight/status/2137536040227180692"
+          },
+          "published_at": "2026-12-28T14:08:00+01:00"
+        },
+        {
+          "title": "Vega-C vynesla šest italských radarových družic IRIDE",
+          "summary": "Raketa Vega-C při letu VV31 odstartovala v 9:44 UTC z Kourou a vynesla šest italských radarových družic IRIDE Nimbus SAR, uvedl astronom Jonathan McDowell. Družice mají radary v pásmu X s rozlišením 2,7 m. Úspěch potvrdila i agentura CNES.",
+          "source": {
+            "name": "@planet4589 (Jonathan McDowell)",
+            "url": "https://x.com/planet4589/status/2137513463685513694"
+          },
+          "published_at": "2026-12-28T12:38:17+01:00"
+        },
+        {
+          "title": "Solar Orbiter využil Venuši ke změně dráhy",
+          "summary": "Sonda Solar Orbiter agentur ESA a NASA 24. prosince využila gravitaci Venuše ke zvýšení sklonu své dráhy vůči slunečnímu rovníku, uvedlo ESA. Získá tak nový pohled na Slunce.",
+          "source": {
+            "name": "@esaoperations (ESA Operations)",
+            "url": "https://x.com/esaoperations/status/2137482125880578515"
+          },
+          "published_at": "2026-12-28T10:33:45+01:00"
+        },
+        {
+          "title": "NASA: Artemis Accords podepsalo 40 % států světa",
+          "summary": "Podle NASA podepsalo dohody Artemis Accords o bezpečném a udržitelném průzkumu vesmíru už 40 % států světa. Signatáři podle agentury pomáhají budovat měsíční základnu.",
+          "source": {
+            "name": "@NASA (NASA)",
+            "url": "https://x.com/NASA/status/2137656001654395317"
+          },
+          "published_at": "2026-12-28T22:04:41+01:00"
+        },
+        {
+          "title": "Kanada bilancuje rok svého prvního letu k Měsíci",
+          "summary": "Kanadská kosmická agentura připomněla, že účast astronautů Jeremyho Hansena a Jenni Gibbonsové v misi Artemis II byla historickým okamžikem. Rok 2026 byl rokem, kdy Kanada poprvé letěla k Měsíci.",
+          "source": {
+            "name": "@csa_asc (Canadian Space Agency)",
+            "url": "https://x.com/csa_asc/status/2137595185890734434"
+          },
+          "published_at": "2026-12-28T18:03:01+01:00"
+        }
+      ]
+    },
+    {
+      "id": "aviation",
+      "items": [
+        {
+          "title": "FAA zakázala americkým letadlům celý kubánský vzdušný prostor",
+          "summary": "Americký úřad FAA podle @airlivenet zakázal americkým letadlům provoz v kubánském vzdušném prostoru po americkém úderu na Havanu. Podle @Osinttechnical platil zákaz pro americké dopravce do 14:00 EST kvůli rizikům pro bezpečnost letů.",
+          "source": {
+            "name": "@airlivenet (AIRLIVE)",
+            "url": "https://x.com/airlivenet/status/2137478275857264900"
+          },
+          "published_at": "2026-12-28T10:18:28+01:00"
+        },
+        {
+          "title": "Možná hrozba na letu Air France do Miami vyvolala zastavení provozu",
+          "summary": "Potenciální hrozba na palubě letu Air France do Miami podle @airlivenet vedla FAA k vyhlášení ground stopu. Podrobnosti o povaze hrozby zpráva neuvádí.",
+          "source": {
+            "name": "@airlivenet (AIRLIVE)",
+            "url": "https://x.com/airlivenet/status/2137703466269098123"
+          },
+          "published_at": "2026-12-29T01:13:17+01:00"
+        },
+        {
+          "title": "Boeing 737 American Airlines se vrátil do Dallasu, nešel zatáhnout podvozek",
+          "summary": "Boeing 737 American Airlines podle @airlivenet vyhlásil nouzi a vrátil se do Dallasu, protože se mu nepodařilo zatáhnout podvozek.",
+          "source": {
+            "name": "@airlivenet (AIRLIVE)",
+            "url": "https://x.com/airlivenet/status/2137562551953023079"
+          },
+          "published_at": "2026-12-28T15:53:21+01:00"
+        },
+        {
+          "title": "A330 Delty z Dublinu se po poruše přístrojů odklonil do Detroitu",
+          "summary": "Airbus A330 společnosti Delta letící z Dublinu podle @airlivenet dvakrát přerušil přiblížení do Bostonu kvůli poruše přístroje a odklonil se do Detroitu.",
+          "source": {
+            "name": "@airlivenet (AIRLIVE)",
+            "url": "https://x.com/airlivenet/status/2137661964331393099"
+          },
+          "published_at": "2026-12-28T22:28:22+01:00"
+        },
+        {
+          "title": "Air India od ledna 2027 spustí denní lety Dillí–Toronto s A350",
+          "summary": "Air India podle Economic Times zahájí od ledna 2027 denní přímé lety z Dillí do Toronta s letouny Airbus A350.",
+          "source": {
+            "name": "@EconomicTimes (Economic Times)",
+            "url": "https://x.com/EconomicTimes/status/2137549308438155479"
+          },
+          "published_at": "2026-12-28T15:00:43+01:00"
+        },
+        {
+          "title": "GE Aerospace: první hybridně-elektrický letoun nad 30 000 stop",
+          "summary": "GE Aerospace v bilanci roku uvedla, že v roce 2026 vzlétl první hybridně-elektrický letoun na světě nad 30 000 stop. Firma také připomněla podíl na raketě mise Artemis II.",
+          "source": {
+            "name": "@GE_Aerospace (GE Aerospace)",
+            "url": "https://x.com/GE_Aerospace/status/2137574805272506612"
+          },
+          "published_at": "2026-12-28T16:42:02+01:00"
+        }
+      ]
+    }
+  ]
+}
