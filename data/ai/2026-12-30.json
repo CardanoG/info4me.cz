@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T06:35:26+01:00",
+  "items": [
+    {
+      "publisher": "Google",
+      "title": "Google: novinky z oblasti AI v prosinci 2026",
+      "summary": "Google shrnul prosincové novinky kolem AI. Mezi modely zmiňuje Gemini Helium (podle Googlu o více než 40 % méně výstupních tokenů než Gemini Hydrogen, nasazení v Gemini API, AI Studiu a aplikaci Gemini), kybernetický model Gemini Titanium pro schválené partnery, obrazový model Nano Banana 3 a hudební model Lyria 4. Dále uvádí hlasové modely Gemini Live Duplex 1, přepisové modely Gemini Transcribe 1 a Transcribe Live 1, model Gemini Decision 2 a otevřené modely CellGemma a MedGemma 2. V aplikaci Gemini přibývá nový agent pro každodenní úkoly, v Chromu Gemini skills a agent Google Flow pro tvorbu videí je v předběžném přístupu pro předplatitele Ultra. Přehled zmiňuje také zprávu AI & Economy ATLAS, která analyzovala 60 milionů anonymizovaných interakcí ze 151 zemí.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "published_at": "2026-12-29T15:00:00Z"
+    },
+    {
+      "publisher": "Google",
+      "title": "Google: 60 největších oznámení roku 2026",
+      "summary": "Google vydal měsíční přehled 60 největších oznámení roku 2026. Z modelů zmiňuje například Gemini 3.1 Pro v únoru, otevřené modely Gemma 4 v dubnu, na konferenci I/O v květnu Gemini Omni a Gemini 3.5 Flash a v září řadu Gemini 3.8 i začátek série Gemini 4. V říjnu a listopadu přibyly Gemini Carbon, Neon a Hydrogen a v prosinci Nano Banana 3, Gemini Titanium, Gemini Helium a otevřený model CellGemma. Přehled zahrnuje i hardware, například TPU osmé generace (TPU 8t a TPU 8i), a produktové novinky, jako je Gemini v Gmailu a Chromu nebo přejmenování NotebookLM na Gemini Notebook.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "published_at": "2026-12-29T15:00:00Z"
+    }
+  ]
+}
