@@ -1,0 +1,758 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T05:33:37+01:00",
+  "headline": {
+    "topic": "macro",
+    "title": "Jestřábí zápis Fedu a výnos 10letých dluhopisů USA nad 5 % zakončují rok poklesem akcií",
+    "summary": "Fed 30. prosince zveřejnil zápis z prosincového zasedání FOMC, který podle trhů posílil očekávání dalšího zvyšování sazeb. Výnos 10letých amerických dluhopisů podle Bloombergu končí rok nad 5 % poprvé od roku 2001 a americké akcie podle Reuters oslabily také kvůli pochybnostem o AI obchodu.",
+    "sources": [
+      {
+        "name": "@federalreserve (Federal Reserve)",
+        "url": "https://x.com/federalreserve/status/2138349777398256080"
+      },
+      {
+        "name": "@business (Bloomberg)",
+        "url": "https://x.com/business/status/2138435483998798101"
+      },
+      {
+        "name": "@Reuters (Reuters)",
+        "url": "https://x.com/Reuters/status/2138438738711920819"
+      }
+    ]
+  },
+  "brief": [
+    {
+      "topic": "macro",
+      "text": "Jestřábí zápis Fedu, výnos 10letých dluhopisů USA nad 5 % a nejhorší rok zlata od 2013 uzavírají rok na trzích."
+    },
+    {
+      "topic": "reg",
+      "text": "New York dokončil pravidla pro stablecoiny podle zákona GENIUS a americké úřady žádají rychlejší přechod na postkvantovou kryptografii."
+    },
+    {
+      "topic": "aicorp",
+      "text": "Zpráva NYT o tom, že SpaceX trénovala Grok na modelech Anthropicu, otřásla trhem, zatímco Google řeší únik kódu modelů Gemini."
+    },
+    {
+      "topic": "aiprax",
+      "text": "Nové studie MIT a Yale s Googlem ukazují slabiny jazykových modelů v úsudku a sebereflexi."
+    },
+    {
+      "topic": "ua",
+      "text": "Začalo druhé sváteční příměří po telefonátu Trumpa s Putinem, ISW upozorňuje na ruské masivní údery kolem příměří."
+    },
+    {
+      "topic": "world",
+      "text": "Čínský průmysl dál slábne a země zůstává závislá na zahraničních strojích na výrobu čipů, Indie snížila cla na britský alkohol."
+    },
+    {
+      "topic": "sci",
+      "text": "Paleontologové popsali nového dinosaura z Mongolska a fosilie z Argentiny napovídají o předcích dinosaurů."
+    }
+  ],
+  "topics": [
+    {
+      "id": "macro",
+      "items": [
+        {
+          "title": "Fed zveřejnil zápis z prosincového zasedání FOMC",
+          "summary": "Federální rezervní systém 30. prosince zveřejnil zápis z jednání FOMC ze 8.–9. prosince 2026. Podle navazujících zpráv trhů (Reuters, FirstSquawk) zápis vyzněl jestřábím tónem a posílil očekávání dalšího zvyšování sazeb.",
+          "source": {
+            "name": "@federalreserve (Federal Reserve)",
+            "url": "https://x.com/federalreserve/status/2138349777398256080"
+          },
+          "published_at": "2026-12-30T20:01:30+01:00"
+        },
+        {
+          "title": "Výnos 10letých amerických dluhopisů končí rok nad 5 %, poprvé od roku 2001",
+          "summary": "Podle Bloombergu míří referenční výnos amerických státních dluhopisů k zakončení roku nad hranicí 5 %, poprvé od roku 2001. Celoroční růst výnosů táhly obavy z inflace a vyšší úrokové sazby.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2138435483998798101"
+          },
+          "published_at": "2026-12-31T01:42:04+01:00"
+        },
+        {
+          "title": "Americké akcie oslabily kvůli pochybnostem o AI obchodu a zápisu Fedu",
+          "summary": "Podle Reuters americké akcie klesly za rostoucích pochybností o „AI obchodu“ po zprávě o skrytém využívání modelů Anthropic firmou SpaceX. Investoři zároveň vstřebávali zápis z jednání Fedu.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2138438738711920819"
+          },
+          "published_at": "2026-12-31T01:55:00+01:00"
+        },
+        {
+          "title": "Asijské akcie v řídkém obchodování mírně klesly, dolar u třídenního maxima",
+          "summary": "Podle FirstSquawk asijské akcie ztratily 0,1 %, protože jestřábí zápis Fedu posílil očekávání dalšího zvyšování sazeb a tlačil na technologické tituly. Dolar se držel poblíž třídenního maxima a americké akcie klesly třetí seanci v řadě.",
+          "source": {
+            "name": "@FirstSquawk (First Squawk)",
+            "url": "https://x.com/FirstSquawk/status/2138434217059262525"
+          },
+          "published_at": "2026-12-31T01:37:02+01:00"
+        },
+        {
+          "title": "USA zavedou od 1. ledna 2027 15% clo na rafinovanou měď",
+          "summary": "Podle FirstSquawk Trumpova administrativa zavede od 1. ledna 2027 clo 15 % na dovoz rafinované mědi a v lednu 2028 ho zvýší na 30 %. Oznámení podle stejného zdroje vyvolalo výraznou reakci trhu.",
+          "source": {
+            "name": "@FirstSquawk (First Squawk)",
+            "url": "https://x.com/FirstSquawk/status/2138474594294222924"
+          },
+          "published_at": "2026-12-31T04:17:28+01:00"
+        },
+        {
+          "title": "Zlato míří k největší roční ztrátě od roku 2013",
+          "summary": "Podle Bloombergu zlato končí rok nejhorší roční ztrátou od roku 2013. Obrat u drahých kovů podle agentury způsobily válka USA s Íránem, rozpad sázek na AI a posun k přísnější měnové politice.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2138433216591610275"
+          },
+          "published_at": "2026-12-31T01:33:03+01:00"
+        },
+        {
+          "title": "Ropa končí rok největším ročním růstem za pět let",
+          "summary": "Podle Bloombergu uzavírají ceny ropy rok největším ročním nárůstem za pět let. Obchodníci se na rok 2027 připravují na hrozbu převisu nabídky i na turbulence.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2138415099828166716"
+          },
+          "published_at": "2026-12-31T00:21:04+01:00"
+        },
+        {
+          "title": "Nálada investorů na rozvíjejících se trzích na dvouletém minimu",
+          "summary": "Podle průzkumu HSBC, o kterém informuje Reuters, klesla nálada investorů na rozvíjejících se trzích na dvouleté minimum. Důvodem jsou obavy z Fedu a z umělé inteligence.",
+          "source": {
+            "name": "@Reuters (Reuters)",
+            "url": "https://x.com/Reuters/status/2138447592727957971"
+          },
+          "published_at": "2026-12-31T02:30:11+01:00"
+        },
+        {
+          "title": "Inflace v Jižní Koreji se v prosinci zrychlila",
+          "summary": "Podle Bloombergu se jihokorejská inflace v prosinci zrychlila. Ukazuje to, jak obtížné je dostat cenové tlaky pod kontrolu i po třech letošních zvýšeních úrokových sazeb.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2138412834681729342"
+          },
+          "published_at": "2026-12-31T00:12:04+01:00"
+        },
+        {
+          "title": "S&P 500 hrozí čtvrtý ztrátový měsíc v řadě",
+          "summary": "Analytik Ryan Detrick upozornil, že index S&P 500 byl den před koncem prosince v minusu 0,18 %. Pokud měsíc skončí ztrátou, půjde o první čtyřměsíční sérii poklesů za 15 let a poprvé v historii by byly ztrátové poslední čtyři měsíce roku.",
+          "source": {
+            "name": "@RyanDetrick (Ryan Detrick, CMT)",
+            "url": "https://x.com/RyanDetrick/status/2138388650421375480"
+          },
+          "published_at": "2026-12-30T22:35:58+01:00"
+        },
+        {
+          "title": "Čínské akcie končí rok ve špatné náladě",
+          "summary": "Podle Bloombergu vystřídal počáteční optimismus z AI zisků na čínském akciovém trhu tlak pomalé ekonomiky, geopolitických obav a silné konkurence jiných asijských trhů.",
+          "source": {
+            "name": "@business (Bloomberg)",
+            "url": "https://x.com/business/status/2138427933609857244"
+          },
+          "published_at": "2026-12-31T01:12:04+01:00"
+        }
+      ]
+    },
+    {
+      "id": "reg",
+      "items": [
+        {
+          "title": "Newyorský regulátor NYDFS dokončil pravidla pro stablecoiny v souladu se zákonem GENIUS",
+          "summary": "Podle novinářky Eleanor Terrett newyorský finanční regulátor NYDFS finalizoval regulaci stablecoinů tak, aby odpovídala zákonu GENIUS Act, který vstoupí v účinnost za 19 dní. Úřad chce svůj rámec předložit k federální certifikaci a očekává zrychlené posouzení podle sekce 4(c)(7) zákona.",
+          "source": {
+            "name": "@EleanorTerrett (Eleanor Terrett)",
+            "url": "https://x.com/EleanorTerrett/status/2138294760280297746"
+          },
+          "published_at": "2026-12-30T16:22:53+01:00"
+        },
+        {
+          "title": "Pět amerických úřadů včetně NSA a NIST tlačí na rychlejší přechod k postkvantové kryptografii",
+          "summary": "Podle Eleanor Terrett vydalo pět úřadů včetně NSA a NIST navazující doporučení k varování z 2. prosince a žádá rychlejší odklon od kryptografie, na které stojí Bitcoin, Ethereum a Solana, kvůli nedávným průlomům AI laboratoří. NIST upravil své směrnice k některým rozšířeným kryptografickým algoritmům.",
+          "source": {
+            "name": "@EleanorTerrett (Eleanor Terrett)",
+            "url": "https://x.com/EleanorTerrett/status/2138462029442629739"
+          },
+          "published_at": "2026-12-31T03:27:33+01:00"
+        },
+        {
+          "title": "Soud zamítl snahu Googlu, Mety a TikToku zablokovat kalifornský zákon o návykových funkcích",
+          "summary": "Podle Techmeme (s odkazem na Reuters) federální soudce zamítl návrh Googlu, Mety a TikToku na zablokování kalifornského zákona, který omezuje návykové funkce pro uživatele mladší 16 let. Zákon má platit od 1. ledna.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2138422571309859226"
+          },
+          "published_at": "2026-12-31T00:50:45+01:00"
+        },
+        {
+          "title": "Snapchat zaplatí 350 milionů dolarů v dalším urovnání s americkými státy",
+          "summary": "Podle Politico zaplatí Snapchat 350 milionů dolarů v rámci druhého velkého urovnání sociálních sítí s americkými státy. Jde o další krok v tlaku států na sociální platformy.",
+          "source": {
+            "name": "@politico (POLITICO)",
+            "url": "https://x.com/politico/status/2138327437972795514"
+          },
+          "published_at": "2026-12-30T18:32:44+01:00"
+        },
+        {
+          "title": "Trump podepsal zákaz sázek na úmrtí na predikčních trzích",
+          "summary": "Podle Politico podepsal prezident Trump zákaz sázek na smrt na predikčních trzích. Jde o regulační zásah do rychle rostoucího odvětví predikčních trhů.",
+          "source": {
+            "name": "@politico (POLITICO)",
+            "url": "https://x.com/politico/status/2138317680268497112"
+          },
+          "published_at": "2026-12-30T17:53:57+01:00"
+        },
+        {
+          "title": "Trump vetoval bipartijní úpravy zákona o povolovacích řízeních",
+          "summary": "Podle Politico prezident Trump vetoval bipartijní opravy přelomového zákona o povolovacích řízeních. Úpravy schválené oběma stranami tak nevstoupí v platnost, pokud Kongres veto nepřehlasuje.",
+          "source": {
+            "name": "@politico (POLITICO)",
+            "url": "https://x.com/politico/status/2138384576187691038"
+          },
+          "published_at": "2026-12-30T22:19:46+01:00"
+        },
+        {
+          "title": "EU od 30. prosince vymáhá přísná pravidla proti odlesňování",
+          "summary": "Podle POLITICO Europe začala EU 30. prosince uplatňovat přísná nová pravidla proti odlesňování navzdory silnému odporu firem a vlád kvůli dopadům na mezinárodní obchod.",
+          "source": {
+            "name": "@POLITICOEurope (POLITICOEurope)",
+            "url": "https://x.com/POLITICOEurope/status/2138218707100795161"
+          },
+          "published_at": "2026-12-30T11:20:40+01:00"
+        },
+        {
+          "title": "Singapur: kybernetický incident v Maybank způsobily slabiny v autentizaci aplikace",
+          "summary": "Singapurská centrální banka MAS a agentura CSA uvedly, že nedávný kybernetický incident v Maybank Singapore vznikl kvůli slabinám v procesu autentizace vlastní aplikace internetového bankovnictví banky.",
+          "source": {
+            "name": "@MAS_sg (MAS)",
+            "url": "https://x.com/MAS_sg/status/2138473548322840920"
+          },
+          "published_at": "2026-12-31T04:13:19+01:00"
+        },
+        {
+          "title": "Britský regulátor FCA za rok 2026: 24 konečných rozhodnutí a pokuty přes 20 milionů liber",
+          "summary": "FCA shrnula letošní vymáhání: 24 konečných rozhodnutí (Final Notices), 10 odsouzení, finanční sankce přes 20 milionů liber a obvinění šesti osob. Úřad uvádí, že bude v postupu proti finanční kriminalitě pokračovat.",
+          "source": {
+            "name": "@TheFCA (Financial Conduct Authority)",
+            "url": "https://x.com/TheFCA/status/2138289171361919030"
+          },
+          "published_at": "2026-12-30T16:00:40+01:00"
+        }
+      ]
+    },
+    {
+      "id": "aicorp",
+      "items": [
+        {
+          "title": "NYT: SpaceX přes rok tajně používala modely Anthropicu k tréninku Groku",
+          "summary": "Podle New York Times (přes Techmeme) SpaceX více než rok skrytě využívala modely Anthropicu k tréninku Groku; po stížnosti Anthropicu v listopadu projekty ukončila a přístup přerušila. Zpráva podle Reuters přispěla k poklesu amerických akcií.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2138300548839596498"
+          },
+          "published_at": "2026-12-30T16:45:53+01:00"
+        },
+        {
+          "title": "Dario Amodei: bezpečnost bude pro Anthropic v novém roce nejvyšší prioritou",
+          "summary": "Šéf Anthropicu Dario Amodei napsal, že firma v posledních měsících přesouvá část svých nejlepších lidí na bezpečnost a v novém roce z ní dělá nejvyšší prioritu. Navazuje tím na svůj text We Must Pace the Frontier, Part 2.",
+          "source": {
+            "name": "@DarioAmodei (Dario Amodei)",
+            "url": "https://x.com/DarioAmodei/status/2138418069097906601"
+          },
+          "published_at": "2026-12-31T00:32:52+01:00"
+        },
+        {
+          "title": "The Information: Oracle si půjčí až 16 mld. dolarů od Broadcomu na čipy Jalapeño od OpenAI",
+          "summary": "Podle exkluzivní zprávy The Information si Oracle půjčí až 16 miliard dolarů od Broadcomu, aby koupil čipy Jalapeño vyvinuté OpenAI. Jde podle zdroje o první obchod, kde OpenAI dokázala zajistit financování nákupu svých čipů.",
+          "source": {
+            "name": "@theinformation (The Information)",
+            "url": "https://x.com/theinformation/status/2138395362062741854"
+          },
+          "published_at": "2026-12-30T23:02:38+01:00"
+        },
+        {
+          "title": "The Information: Fluidstack, partner Anthropicu pro výstavbu za 50 mld. dolarů, ztrácí pozici",
+          "summary": "Podle The Information sledují ve Fluidstacku, který Anthropic vybral pro výstavbu datových center za 50 miliard dolarů, jak klíčoví partneři uzavírají dohody s Anthropicem bez něj. Předcházely tomu zmeškané termíny, rostoucí náklady a problémy na stavbách.",
+          "source": {
+            "name": "@theinformation (The Information)",
+            "url": "https://x.com/theinformation/status/2138364539062149324"
+          },
+          "published_at": "2026-12-30T21:00:09+01:00"
+        },
+        {
+          "title": "Hackeři získali kód modelů Gemini 4 Hydrogen a Carbon",
+          "summary": "Podle The Verge získali hackeři kopie kódu modelů Gemini 4 Hydrogen a Carbon, rozsah odcizeného zůstává nejasný. Podle CNBC Google označil incident za podstatný (material), ale nevysvětlil proč.",
+          "source": {
+            "name": "@verge (The Verge)",
+            "url": "https://x.com/verge/status/2138283987571188221"
+          },
+          "published_at": "2026-12-30T15:40:04+01:00"
+        },
+        {
+          "title": "Musk: nový model Groku překonává na některých inženýrských testech všechny veřejné modely, beta Grok 5",
+          "summary": "Elon Musk uvedl, že nový model Groku na některých reálných inženýrských benchmarcích Tesly a SpaceX překonává všechny veřejně vydané špičkové modely, a pojmenoval ho Grok 5. Betu zpřístupnil omezenému okruhu uživatelů. Jde o tvrzení samotného Muska.",
+          "source": {
+            "name": "@elonmusk (Elon Musk)",
+            "url": "https://x.com/elonmusk/status/2138440381725319215"
+          },
+          "published_at": "2026-12-31T02:01:31+01:00"
+        },
+        {
+          "title": "Alibaba vydala sérii hlasových modelů Qwen-Audio-4",
+          "summary": "Tým Qwen z Alibaby vydal sérii Qwen-Audio-4 se třemi specializovanými modely pro řeč v reálném čase, rozpoznávání a syntézu. Model Live je nativně plně duplexní pro hlasovou interakci v reálném čase a spolupráci agentů.",
+          "source": {
+            "name": "@Alibaba_Qwen (Qwen)",
+            "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687"
+          },
+          "published_at": "2026-12-31T04:00:21+01:00"
+        },
+        {
+          "title": "Čínské čipové firmy XTX a CVA Innovation při vstupu na burzu v Hongkongu vzrostly o víc než 100 %",
+          "summary": "Podle Bloombergu (přes Techmeme) výrobce pamětí XTX posílil při debutu v Hongkongu o 114 % a návrhář AI čipů CVA Innovation o 110 %. Hongkong tak uzavírá nejsilnější rok pro IPO od roku 2010.",
+          "source": {
+            "name": "@Techmeme (Techmeme)",
+            "url": "https://x.com/Techmeme/status/2138379975057428857"
+          },
+          "published_at": "2026-12-30T22:01:29+01:00"
+        },
+        {
+          "title": "Microsoft AI: v roce 2026 vydal 28 modelů",
+          "summary": "Microsoft AI ve shrnutí roku uvedl, že v roce 2026 vydal 28 modelů a dostal se na první místo veřejných žebříčků v editaci obrázků a rozpoznávání řeči, přičemž snížil náklady.",
+          "source": {
+            "name": "@MicrosoftAI (Microsoft AI)",
+            "url": "https://x.com/MicrosoftAI/status/2138366350355468442"
+          },
+          "published_at": "2026-12-30T21:07:21+01:00"
+        }
+      ]
+    },
+    {
+      "id": "aiprax",
+      "items": [
+        {
+          "title": "Studie MIT: AI souhlasí s 89 % tvrzení, která četla, ale sama je neschvaluje",
+          "summary": "Podle shrnutí Rohana Paula studie MIT ukazuje, že model souhlasí s 89 % tvrzení, která právě četl, ale na dotaz po vlastním úsudku je neschválí v žádném případě. Změna 16 interních hodnot přiměla model podporovat tvrzení, která by jinak označil za nepoznatelná.",
+          "source": {
+            "name": "@rohanpaul_ai (Rohan Paul)",
+            "url": "https://x.com/rohanpaul_ai/status/2138458871631069512"
+          },
+          "published_at": "2026-12-31T03:15:00+01:00"
+        },
+        {
+          "title": "Studie Yale a Google: jazykové modely o svých chybách vědí víc, než řeknou",
+          "summary": "Podle shrnutí Rohana Paula studie Yale a Googlu zjistila, že velké jazykové modely interně vědí o svých chybách v delších konverzacích víc, než dokážou říct. Modely v nich často ztrácejí kontext a protiřečí si, za možnou příčinu se považuje slabý sebemonitoring.",
+          "source": {
+            "name": "@rohanpaul_ai (Rohan Paul)",
+            "url": "https://x.com/rohanpaul_ai/status/2138451322227540145"
+          },
+          "published_at": "2026-12-31T02:45:00+01:00"
+        },
+        {
+          "title": "Perplexity CLI převezme rozpracované relace z Claude Code a Codexu",
+          "summary": "Šéf Perplexity Aravind Srinivas oznámil, že do Perplexity CLI lze nyní předat relace z Claude Code a Codexu včetně celé historie a kontextu.",
+          "source": {
+            "name": "@AravSrinivas (Aravind Srinivas)",
+            "url": "https://x.com/AravSrinivas/status/2138374730969432177"
+          },
+          "published_at": "2026-12-30T21:40:39+01:00"
+        },
+        {
+          "title": "Gary Marcus kritizuje omezení robotaxi Tesla Cybercab",
+          "summary": "Kritik AI Gary Marcus vyjmenoval omezení Cybercabu: maximální rychlost 50 mph, vyhýbání se dálnicím, žádný provoz pod 28 °F ani v silném dešti a geografické omezení na Austin, Dallas a Miami. Jde o názorový příspěvek, plnou autonomii označil za vtip.",
+          "source": {
+            "name": "@GaryMarcus (Gary Marcus)",
+            "url": "https://x.com/GaryMarcus/status/2138462041442513171"
+          },
+          "published_at": "2026-12-31T03:27:36+01:00"
+        },
+        {
+          "title": "Kai-Fu Lee: poměr lidí a AI pracovníků se obrátí z 9:1 na 1:9",
+          "summary": "Podle citace, kterou sdílel Rohan Paul, šéf 01.AI Kai-Fu Lee předpovídá, že poměr lidí k AI pracovníkům se změní z dnešních 9:1 zhruba na 1:9 a odpovědní lidé budou řídit velké množství AI. Jde o prognózu, ne o fakta.",
+          "source": {
+            "name": "@rohanpaul_ai (Rohan Paul)",
+            "url": "https://x.com/rohanpaul_ai/status/2138462650291921315"
+          },
+          "published_at": "2026-12-31T03:30:01+01:00"
+        }
+      ]
+    },
+    {
+      "id": "ua",
+      "items": [
+        {
+          "title": "Začalo druhé ze tří svátečních příměří, předcházel mu ničivý ruský úder",
+          "summary": "Podle ISW potvrdili ukrajinští i ruští představitelé začátek druhého ze tří svátečních příměří, které platí od 23:01 kyjevského času 30. prosince. Ruské síly podle ISW před tím provedly další ničivý noční úder.",
+          "source": {
+            "name": "@TheStudyofWar (Institute for the Study of War)",
+            "url": "https://x.com/TheStudyofWar/status/2138421665927143747"
+          },
+          "published_at": "2026-12-31T00:47:09+01:00"
+        },
+        {
+          "title": "ISW: Putin se v telefonátu snažil přesvědčit Trumpa o své verzi situace na frontě",
+          "summary": "Podle ISW se Vladimir Putin při telefonátu s Donaldem Trumpem 30. prosince pokusil prosadit svou podle ISW smyšlenou verzi bojiště. Institut to řadí do dlouhodobé ruské kampaně kognitivní války.",
+          "source": {
+            "name": "@TheStudyofWar (Institute for the Study of War)",
+            "url": "https://x.com/TheStudyofWar/status/2138477748410515880"
+          },
+          "published_at": "2026-12-31T04:30:00+01:00"
+        },
+        {
+          "title": "Trump mluvil s Putinem před dalším svátečním příměřím",
+          "summary": "Podle Politico Donald Trump telefonoval s Vladimirem Putinem před začátkem dalšího svátečního příměří ve válce Ruska proti Ukrajině.",
+          "source": {
+            "name": "@politico (POLITICO)",
+            "url": "https://x.com/politico/status/2138293510868488325"
+          },
+          "published_at": "2026-12-30T16:17:55+01:00"
+        },
+        {
+          "title": "ISW: Rusko úmyslně útočí masivními údery těsně před a po krátkých příměřích",
+          "summary": "Podle ISW ruské síly záměrně vysílají masivní údery bezprostředně před a po krátkodobých příměřích, aby ukrajinští civilisté nezískali o svátcích skutečnou úlevu.",
+          "source": {
+            "name": "@TheStudyofWar (Institute for the Study of War)",
+            "url": "https://x.com/TheStudyofWar/status/2138446940555632810"
+          },
+          "published_at": "2026-12-31T02:27:35+01:00"
+        },
+        {
+          "title": "Kim Čong-un: KLDR bude Rusko dál plně podporovat i vojensky",
+          "summary": "Podle NEXTA prohlásil severokorejský vůdce na zasedání Nejvyššího lidového shromáždění, že KLDR bude Rusko nadále plně podporovat politicky i vojensky.",
+          "source": {
+            "name": "@nexta_tv (NEXTA)",
+            "url": "https://x.com/nexta_tv/status/2138477750620942378"
+          },
+          "published_at": "2026-12-31T04:30:01+01:00"
+        },
+        {
+          "title": "Ukrajinská ekonomika letos podle think-tanku poklesne víc, než se čekalo",
+          "summary": "Podle Euromaidan Press Rusko půl roku útočilo na závody a přístavy, které Ukrajině přinášejí exportní příjmy. Kyjevský think-tank odhaduje větší pokles ekonomiky, než se předpovídalo, a uvádí, že vývoz zboží v říjnu meziročně klesl o 24,1 %.",
+          "source": {
+            "name": "@EuromaidanPress (Euromaidan Press)",
+            "url": "https://x.com/EuromaidanPress/status/2138419370833408246"
+          },
+          "published_at": "2026-12-31T00:38:02+01:00"
+        },
+        {
+          "title": "Útok dronu v Chersonu zranil 12denní dítě",
+          "summary": "Podle citace sdílené účtem AndrewPerpetua zaútočily ruské síly kolem 20:20 dronem na byt v centru Chersonu, kde byla 12denní holčička. Ta utrpěla poranění tlakovou vlnou a otevřené poranění mozku. Informace pochází z ukrajinských zdrojů, nezávisle neověřeno.",
+          "source": {
+            "name": "@AndrewPerpetua (Andrew Perpetua)",
+            "url": "https://x.com/AndrewPerpetua/status/2138419674337697830"
+          },
+          "published_at": "2026-12-31T00:39:14+01:00"
+        },
+        {
+          "title": "Zelenskyj předal nejvyšší ukrajinské vyznamenání rodině učitele zabitého ruským dronem",
+          "summary": "Podle Euromaidan Press předal Volodymyr Zelenskyj 29. prosince Zlatou hvězdu, nejvyšší ukrajinské vyznamenání, rodině učitele Ihora Jefremova, kterého zabil ruský dron. Jefremov učil ve své rodné vesnici.",
+          "source": {
+            "name": "@EuromaidanPress (Euromaidan Press)",
+            "url": "https://x.com/EuromaidanPress/status/2138472214752080328"
+          },
+          "published_at": "2026-12-31T04:08:01+01:00"
+        },
+        {
+          "title": "Foreign Policy: Kremlův „plán C“ míří na rozbití evropské jednoty",
+          "summary": "Komentář Foreign Policy uvádí, že s Evropou jako hlavním podporovatelem Ukrajiny a bez vítězství na bojišti či dohody zprostředkované USA se Kreml snaží rozbít evropskou jednotu a zastavit pomoc. Jde o analytický text.",
+          "source": {
+            "name": "@ForeignPolicy (Foreign Policy)",
+            "url": "https://x.com/ForeignPolicy/status/2138455628947345634"
+          },
+          "published_at": "2026-12-31T03:02:07+01:00"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "Útlum čínského průmyslu pokračoval i v prosinci",
+          "summary": "Podle Nikkei Asia pokračoval v prosinci propad čínské tovární aktivity kvůli slabé poptávce.",
+          "source": {
+            "name": "@NikkeiAsia (Nikkei Asia)",
+            "url": "https://x.com/NikkeiAsia/status/2138483896287125928"
+          },
+          "published_at": "2026-12-31T04:54:26+01:00"
+        },
+        {
+          "title": "Čína zůstává závislá na zahraničních zařízeních pro výrobu čipů",
+          "summary": "Podle zprávy převzaté Economic Times a Straits Times ukazují záznamy, že Čína je stále závislá na zahraničním vybavení pro výrobu čipů, zatímco hrozí další americká omezení. The Economist dodává, že nová opatření zpočátku čínskou výrobu nejlepších čipů téměř nezasáhnou, ale masová produkce bude složitější.",
+          "source": {
+            "name": "@EconomicTimes (Economic Times)",
+            "url": "https://x.com/EconomicTimes/status/2138480172529758354"
+          },
+          "published_at": "2026-12-31T04:39:38+01:00"
+        },
+        {
+          "title": "Americké aerolinky žádají Trumpa, aby neuvalil 10% clo na brazilská letadla",
+          "summary": "Podle Economic Times vyzývají americké aerolinky Trumpovu administrativu, aby nezaváděla desetiprocentní cla na dovoz letadel z Brazílie.",
+          "source": {
+            "name": "@EconomicTimes (Economic Times)",
+            "url": "https://x.com/EconomicTimes/status/2138479808954950038"
+          },
+          "published_at": "2026-12-31T04:38:12+01:00"
+        },
+        {
+          "title": "Dluh indických domácností vzrostl na 45,9 % HDP",
+          "summary": "Podle Mintu vzrostl dluh indických domácností v březnu 2026 na 45,9 % HDP. Centrální banka RBI upozornila na nezajištěné půjčky, souběh více osobních úvěrů a rizika splácení hlavně u nízkopříjmových dlužníků.",
+          "source": {
+            "name": "@livemint (Mint)",
+            "url": "https://x.com/livemint/status/2138474457509572982"
+          },
+          "published_at": "2026-12-31T04:16:56+01:00"
+        },
+        {
+          "title": "Indie snížila cla na britskou whisky, pivo, rum a gin",
+          "summary": "Podle Economic Times Indie v rámci obchodní dohody s Británií snížila dovozní cla na britskou whisky, pivo, rum a gin.",
+          "source": {
+            "name": "@EconomicTimes (Economic Times)",
+            "url": "https://x.com/EconomicTimes/status/2138463106686951539"
+          },
+          "published_at": "2026-12-31T03:31:50+01:00"
+        },
+        {
+          "title": "Zpráva: zaměstnanec Nvidie byl údajně uplacen, aby přehlížel pašování čipů do Číny",
+          "summary": "Economic Times cituje zprávu, podle které byl zaměstnanec Nvidie „uplacen“, aby ignoroval důkazy o pašování čipů do Číny. Jde o nepotvrzené tvrzení médií.",
+          "source": {
+            "name": "@EconomicTimes (Economic Times)",
+            "url": "https://x.com/EconomicTimes/status/2138475101662458064"
+          },
+          "published_at": "2026-12-31T04:19:29+01:00"
+        },
+        {
+          "title": "Pentagon: Čína nacvičovala blokádu Tchaj-wanu a rozšířila jaderný arzenál",
+          "summary": "Podle ThePrint nová zpráva Pentagonu uvádí, že Čína nacvičovala blokádu Tchaj-wanu, rozšířila jaderný arzenál a provedla čistky ve vojenském vedení. Zpráva zmiňuje i Arunáčalpradéš, přehradu v Tibetu a podporu Pákistánu.",
+          "source": {
+            "name": "@ThePrintIndia (ThePrintIndia)",
+            "url": "https://x.com/ThePrintIndia/status/2138470232041685404"
+          },
+          "published_at": "2026-12-31T04:00:08+01:00"
+        }
+      ]
+    },
+    {
+      "id": "sci",
+      "items": [
+        {
+          "title": "V Mongolsku popsán nový dinosaurus Vividavenatrix pandonyx",
+          "summary": "Podle New Scientist nový druh dinosaura nalezený v Mongolsku zpochybňuje zavedené představy o vývoji délky končetin u dinosaurů blízce příbuzných ptákům.",
+          "source": {
+            "name": "@newscientist (New Scientist)",
+            "url": "https://x.com/newscientist/status/2138444193563279510"
+          },
+          "published_at": "2026-12-31T02:16:40+01:00"
+        },
+        {
+          "title": "Fosilie z Argentiny napovídají, z jakého tvora vzešli dinosauři",
+          "summary": "Podle Science pomohly kosti z argentinského národního parku Talampaya objasnit předky dinosaurů před asi 230 miliony let. Patřily metr dlouhému příbuznému nejranějších dinosaurů Lewisuchus admixtus.",
+          "source": {
+            "name": "@NewsfromScience (News from Science)",
+            "url": "https://x.com/NewsfromScience/status/2138462655706800468"
+          },
+          "published_at": "2026-12-31T03:30:02+01:00"
+        },
+        {
+          "title": "Některé geny si „pamatují“, že byly potřeba, a podruhé reagují rychleji",
+          "summary": "Podle New Scientist si určité geny dokážou zapamatovat, že byly v minulosti potřeba, a při opakované zátěži, například extrémním horku, reagují mnohem rychleji.",
+          "source": {
+            "name": "@newscientist (New Scientist)",
+            "url": "https://x.com/newscientist/status/2138456027825676638"
+          },
+          "published_at": "2026-12-31T03:03:42+01:00"
+        },
+        {
+          "title": "PNAS Nexus: neuronové sítě napodobily efekt jiné rasy při rozpoznávání tváří",
+          "summary": "Konvoluční neuronové sítě trénované na tvářích jedné rasy měly potíže rozpoznávat tváře jiné rasy, což odpovídá „Other-Race Effect“ u lidí. Podle studie to naznačuje, že vnímání tváří formuje zraková zkušenost.",
+          "source": {
+            "name": "@PNASNews (PNASNews)",
+            "url": "https://x.com/PNASNews/status/2138424981583282181"
+          },
+          "published_at": "2026-12-31T01:00:20+01:00"
+        },
+        {
+          "title": "New Scientist: AI v roce 2026 zdolávala stále těžší matematické problémy",
+          "summary": "Podle New Scientist padaly během roku 2026 umělé inteligenci matematické problémy rostoucí obtížnosti a tempo se zrychlovalo, až byl obor zahlcen. Další otřesy mohou přijít.",
+          "source": {
+            "name": "@newscientist (New Scientist)",
+            "url": "https://x.com/newscientist/status/2138449824349315425"
+          },
+          "published_at": "2026-12-31T02:39:03+01:00"
+        },
+        {
+          "title": "Nejsilnější sněžení za desetiletí v indickém Kašmíru: nejméně 25 mrtvých",
+          "summary": "Podle Reuters zemřelo po týdnu nejsilnějšího sněžení za desítky let v indické části Kašmíru nejméně 25 lidí. Za posledních 24 hodin bylo podle místních úřadů zachráněno přes tisíc uvízlých turistů a místních.",
+          "source": {
+            "name": "@ReutersScience (Reuters Science News)",
+            "url": "https://x.com/ReutersScience/status/2138425171715223628"
+          },
+          "published_at": "2026-12-31T01:01:05+01:00"
+        },
+        {
+          "title": "Anglo American dá 100 milionů dolarů postiženým výpustěmi z dolu Los Bronces",
+          "summary": "Podle Reuters poskytne Anglo American 100 milionů dolarů okamžité pomoci farmářům, firmám a lidem zasaženým nedávnými výpustěmi z měděného dolu Los Bronces v Chile.",
+          "source": {
+            "name": "@ReutersScience (Reuters Science News)",
+            "url": "https://x.com/ReutersScience/status/2138432612477657197"
+          },
+          "published_at": "2026-12-31T01:30:39+01:00"
+        }
+      ]
+    },
+    {
+      "id": "barca",
+      "items": [
+        {
+          "title": "Flick chce, aby byl rok 2027 rokem, na který se bude vzpomínat",
+          "summary": "Barcelona na katalánském účtu uvedla, že trenér Hansi Flick chce, aby byl rok 2027 rokem k zapamatování.",
+          "source": {
+            "name": "@FCBarcelona_cat (FC Barcelona)",
+            "url": "https://x.com/FCBarcelona_cat/status/2138334314991636904"
+          },
+          "published_at": "2026-12-30T19:00:03+01:00"
+        },
+        {
+          "title": "Barça se připravuje na první zápas roku 2027 proti Espanyolu",
+          "summary": "Klub zveřejnil, že tým je soustředěn na první duel roku 2027, derby s Espanyolem.",
+          "source": {
+            "name": "@fcbarcelona_br (FC Barcelona)",
+            "url": "https://x.com/fcbarcelona_br/status/2138405573091573976"
+          },
+          "published_at": "2026-12-30T23:43:12+01:00"
+        },
+        {
+          "title": "Romano: budoucnost Roberta Fernándeze je otevřená, Newcastle neuspěl s nabídkou",
+          "summary": "Podle Fabrizia Romana zůstává budoucnost Roberta Fernándeze před lednovým přestupovým oknem otevřená a zájem má několik klubů; Newcastle už s nabídkou neuspěl. Jde o přestupovou spekulaci, klub nic nepotvrdil.",
+          "source": {
+            "name": "@FabrizioRomano (Fabrizio Romano)",
+            "url": "https://x.com/FabrizioRomano/status/2138244869541814766"
+          },
+          "published_at": "2026-12-30T13:04:38+01:00"
+        }
+      ]
+    },
+    {
+      "id": "spurs",
+      "items": [
+        {
+          "title": "Legenda Spurs Chris Hughton získal Řád britského impéria",
+          "summary": "Tottenham gratuloval členovi své síně slávy Chrisi Hughtonovi, který byl v novoročních vyznamenáních oceněn titulem OBE za služby fotbalu.",
+          "source": {
+            "name": "@SpursOfficial (Tottenham Hotspur)",
+            "url": "https://x.com/SpursOfficial/status/2138412327158292864"
+          },
+          "published_at": "2026-12-31T00:10:03+01:00"
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "items": [
+        {
+          "title": "Sestava Artemis III dorazila na rampu, NASA nacvičí tankování",
+          "summary": "Podle NASA Artemis dorazila na startovní rampu „short stack“ mise Artemis III. Týmy na ní budou nacvičovat plnění centrálního stupně pohonnými látkami jako před startem.",
+          "source": {
+            "name": "@NASAArtemis (NASA Artemis)",
+            "url": "https://x.com/NASAArtemis/status/2138371040136884392"
+          },
+          "published_at": "2026-12-30T21:25:59+01:00"
+        },
+        {
+          "title": "Booster 25 prochází tlakovými zkouškami v Massey's",
+          "summary": "Podle NASASpaceflight prochází Super Heavy Booster 25 zkouškami v areálu SpaceX Massey's. Není jasné, pro který let je určen.",
+          "source": {
+            "name": "@NASASpaceflight (NSF - NASASpaceflight.com)",
+            "url": "https://x.com/NASASpaceflight/status/2138414605839835504"
+          },
+          "published_at": "2026-12-31T00:19:06+01:00"
+        },
+        {
+          "title": "Motorová sekce Boosteru 22 byla vylovena z Mexického zálivu",
+          "summary": "NASASpaceflight informoval, že motorová sekce Super Heavy Boosteru 22 byla vylovena z Mexického zálivu.",
+          "source": {
+            "name": "@NASASpaceflight (NSF - NASASpaceflight.com)",
+            "url": "https://x.com/NASASpaceflight/status/2138327104211079527"
+          },
+          "published_at": "2026-12-30T18:31:24+01:00"
+        },
+        {
+          "title": "Pentagon popsal čínské pokroky v orbitálním manévrování a vesmírných sítích",
+          "summary": "Podle SpaceNews Pentagon ve zprávě podrobně popsal čínský pokrok v manévrování na oběžné dráze a ve vesmírných sítích.",
+          "source": {
+            "name": "@SpaceNews_Inc (SpaceNews)",
+            "url": "https://x.com/SpaceNews_Inc/status/2138273978573582535"
+          },
+          "published_at": "2026-12-30T15:00:18+01:00"
+        },
+        {
+          "title": "Curiosity se stává jednou z nejdéle fungujících sond na Marsu",
+          "summary": "Podle Kosmonautix.cz se rover Curiosity dostává do čela tabulky dlouhověkých sond na Marsu.",
+          "source": {
+            "name": "@kosmonautixcz (Kosmonautix)",
+            "url": "https://x.com/kosmonautixcz/status/2138394820561567854"
+          },
+          "published_at": "2026-12-30T23:00:29+01:00"
+        },
+        {
+          "title": "NASA: Artemis III v roce 2027 otestuje dva komerční lunární landery",
+          "summary": "NASA v ohlédnutí za rokem uvedla, že mise Artemis III otestuje dva komerční lunární landery a že agentura chce udržet tempo průzkumu i v roce 2027.",
+          "source": {
+            "name": "@NASA (NASA)",
+            "url": "https://x.com/NASA/status/2138297002676863173"
+          },
+          "published_at": "2026-12-30T16:31:47+01:00"
+        }
+      ]
+    },
+    {
+      "id": "aviation",
+      "items": [
+        {
+          "title": "F-35B námořní pěchoty v Japonsku poprvé vyfocen s ostrými střelami LRASM",
+          "summary": "Podle The Aviationist byl letoun F-35B americké námořní pěchoty v Japonsku poprvé vyfotografován s ostrou protilodní střelou AGM-158C LRASM při rutinním nakládání munice.",
+          "source": {
+            "name": "@TheAviationist (The Aviationist)",
+            "url": "https://x.com/TheAviationist/status/2138403474760933408"
+          },
+          "published_at": "2026-12-30T23:34:52+01:00"
+        },
+        {
+          "title": "Ukrajinská F-16 má označení sestřelu Su-35",
+          "summary": "Podle The Aviationist byla ukrajinská F-16 po údržbě zachycena se značkou sestřelu Su-35 pod okrajem kabiny. Jde o fotografické pozorování, oficiální potvrzení sestřelu příspěvek neuvádí.",
+          "source": {
+            "name": "@TheAviationist (The Aviationist)",
+            "url": "https://x.com/TheAviationist/status/2138358823467499854"
+          },
+          "published_at": "2026-12-30T20:37:26+01:00"
+        },
+        {
+          "title": "Dvě tchajwanské F-16 se srazily při pojíždění v USA",
+          "summary": "Podle The Aviationist se dvě F-16 tchajwanského letectva srazily při pojíždění po výcvikové misi na základně Morris ANGB a byly poškozeny.",
+          "source": {
+            "name": "@TheAviationist (The Aviationist)",
+            "url": "https://x.com/TheAviationist/status/2138356269299953928"
+          },
+          "published_at": "2026-12-30T20:27:17+01:00"
+        },
+        {
+          "title": "WestJet dokončil přebarvení přes 30 letadel po Swoopu a Sunwingu",
+          "summary": "Podle AirlineGeeks WestJet v prosinci dokončil přelakování více než 30 letadel, která dříve provozovaly jeho bývalé dceřiné společnosti Swoop a Sunwing.",
+          "source": {
+            "name": "@AirlineGeeks (AirlineGeeks)",
+            "url": "https://x.com/AirlineGeeks/status/2138371776233038186"
+          },
+          "published_at": "2026-12-30T21:28:55+01:00"
+        },
+        {
+          "title": "NTSB uctila oběti srážky nad Washingtonem",
+          "summary": "Předsedkyně NTSB Homendy se na letišti ve Wichitě (@FlyICT) spolu se senátorem Jerrym Moranem, kongresmanem Ronem Estesem a dalšími zúčastnila pietní akce za oběti srážky letadel u letiště DCA.",
+          "source": {
+            "name": "@NTSB (NTSB)",
+            "url": "https://x.com/NTSB/status/2138366031672352866"
+          },
+          "published_at": "2026-12-30T21:06:05+01:00"
+        }
+      ]
+    }
+  ]
+}
