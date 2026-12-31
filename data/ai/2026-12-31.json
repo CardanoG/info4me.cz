@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:35:13+01:00",
+  "items": [
+    {
+      "publisher": "Microsoft",
+      "title": "Microsoft AI: shrnutí roku 2026 pro modely MAI",
+      "summary": "Microsoft AI ve výročním přehledu uvádí, že rok 2026 byl pro modely MAI rokem pokroku se zaměřením na dostupnější špičkovou AI. Podle textu přepíše model pro přepis řeči hodinu zvuku za méně než šest sekund zhruba za 10 centů. Kódovací model prý dosahuje 98 % výkonu GPT-6.1 Sol v benchmarku zhruba za 40 % ceny a editor obrázků je podle Artificial Analysis první při pětinových nákladech oproti GPT Image 2.6 Sunburst. Modely MAI podle Microsoftu v GitHub Copilotu využívá asi 3 miliony vývojářů a v Dragon Copilot zajišťují asi 10 milionů klinických konverzací měsíčně.",
+      "url": "https://microsoft.ai/news/mai-2026-year-in-review/"
+    }
+  ]
+}
